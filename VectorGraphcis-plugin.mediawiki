@@ -20,9 +20,9 @@ As I primarily use Linux on Arm64, I will describe the process for that platform
 * Make a place (e.g. mkdir ~/OpenSmalltalk; cd ~/OpenSmalltalk)
 * git clone --depth 1 https://OpenSmalltalk/opensmalltalk-vm oscogvm
 * cd oscogvm/build.<yourPlatform>/squeak.<vmkind>.spur
-::cd oscogvm/build.linux64ARMv8/squeak.stack.spur
-::If not arm64, you can use "cog" in place of "stack"
-::Note: file HowToBuild
+cd oscogvm/build.linux64ARMv8/squeak.stack.spur
+If not arm64, you can use "cog" in place of "stack"
+Note: file HowToBuild
 * mkdir ~/OpenSmalltalk/oscogvm/platforms/Cross/plugins/VectorEnginePlugin
 * cp <WhereYouMadeIt>/VectorEngintPlugin.c ~/OpenSmalltalk/oscogvm/platforms/Cross/plugins/VectorEnginePlugin
 * edit plugins.ext to add a new line at the end (after SHA2Plugin \) with the single line VectorEnginePlugin
