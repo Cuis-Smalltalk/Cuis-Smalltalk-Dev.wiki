@@ -6,23 +6,25 @@ The basic steps are to [A] Generate the VectorEnginePlugin.c code using a Cuis s
 
 As I primarily use Linux on Arm64, I will describe the process for that platform.
 
-===[A] Generate VectorEnginePlugin.c===
+## [A] Generate VectorEnginePlugin.c
 * On a fresh Cuis image, update to latest.
 * Feature require: 'VectorEnginePlugin'.
 * Open a Browser and find Class VectorEnginePlugin.
 * Select the Class Comment text and execute it:
- VectorEnginePlugin
-    translateInDirectory: DirectoryEntry currentDirectory
-    doInlining: true
-* You can now quit the image and should find file "VectorEnginePlugin.c"
 
-===[B] Build an OpenSmalltalk VM===
+    VectorEnginePlugin
+       translateInDirectory: DirectoryEntry currentDirectory
+       doInlining: true
+
+* You can now quit the image and should find file "VectorEnginePlugin.c
+
+## [B] Build an OpenSmalltalk VM
 * Make a place (e.g. mkdir ~/OpenSmalltalk; cd ~/OpenSmalltalk)
 * git clone --depth 1 https://OpenSmalltalk/opensmalltalk-vm oscogvm
 * cd oscogvm/build.<yourPlatform>/squeak.<vmkind>.spur
-<ref>cd oscogvm/build.linux64ARMv8/squeak.stack.spur
-   If not arm64, you can use "cog" in place of "stack"
-   Note: file HowToBuild</ref>
+cd oscogvm/build.linux64ARMv8/squeak.stack.spur
+    If not arm64, you can use "cog" in place of "stack"
+    Note: file HowToBuild
 * mkdir ~/OpenSmalltalk/oscogvm/platforms/Cross/plugins/VectorEnginePlugin
 * cp <WhereYouMadeIt>/VectorEngintPlugin.c  ~/OpenSmalltalk/oscogvm/platforms/Cross/plugins/VectorEnginePlugin
 * edit plugins.ext to add a new line at the end (after SHA2Plugin \)
