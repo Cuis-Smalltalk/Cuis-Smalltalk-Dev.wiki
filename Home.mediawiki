@@ -7,5 +7,7 @@ For a gentle introduction to Cuis-Smalltalk, you should visit its [https://githu
 * Building the [[VectorGraphcis plugin]]
 
 ===Programming Cook Book===
-Small technical tips when programming with Cuis-Smalltalk.
-* [[Set the Author name and initial with code]]
+Small programming tips with Cuis-Smalltalk.
+* Set the [[Author name and initial programmatically]]
+
+===Morph Cook Book===
