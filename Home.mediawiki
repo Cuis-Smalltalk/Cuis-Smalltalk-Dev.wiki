@@ -5,3 +5,7 @@ For a gentle introduction to Cuis-Smalltalk, you should visit its [https://githu
 
 ===Virtual Machine===
 * Building the [[VectorGraphcis plugin]]
+
+===Programming Cook Book===
+Small technical tips when programming with Cuis-Smalltalk.
+* [[Set the Author name and initial with code]]
