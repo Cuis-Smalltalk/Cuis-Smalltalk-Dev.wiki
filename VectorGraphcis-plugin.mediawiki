@@ -39,7 +39,7 @@ Assume $CUIS = ~/Cuis-Smalltalk/Cuis-Smalltalk-Dev
 
 _in the library directory_
 
-  ./squeak $CUIS/Cuis5.0-<whatever>.image
+  ./squeak $CUIS/Cuis5.0-4689.image
 
 * In Cuis, execute the code:
  Feature require: 'SVG'.
