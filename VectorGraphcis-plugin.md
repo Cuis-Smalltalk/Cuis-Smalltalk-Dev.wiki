@@ -12,9 +12,9 @@ As I primarily use Linux on Arm64, I will describe the process for that platform
 * Open a Browser and find Class VectorEnginePlugin.
 * Select the Class Comment text and execute it:
 
-    VectorEnginePlugin
-       translateInDirectory: DirectoryEntry currentDirectory
-       doInlining: true
+> VectorEnginePlugin
+>     translateInDirectory: DirectoryEntry currentDirectory
+>     doInlining: true
 
 * You can now quit the image and should find file "VectorEnginePlugin.c
 
