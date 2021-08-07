@@ -101,7 +101,7 @@ programs that solve the most diverse issue. Do you want to know how much free sp
 How many wireless network your computer can see? Run a R script to make a fantastic plot? These and thousands
 other things are possible once you are able to leverage the power of Unix from Cuis. 
 
-* [[Run a program and get all its output]]
+* TO-COMPLETE [[Run a program and get all its output]]
 
 * [[Run a program, don't mind the output]]
 
