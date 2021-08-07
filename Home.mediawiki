@@ -15,6 +15,9 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * [[Install and run Cuis in Windows]]
 * [[Install and run Cuis in the Mac]]
 * [[Install and run Cuis in Linux]]
+* [[Run Cuis in the Web Browser]]
+* [[Run Cuis in a ARM platform, RPi, BeagleBone and similar]]
+* [[Run Cuis in a remote server]]
 
 == Cuis in its environment ==
 
@@ -31,9 +34,11 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 
 = Programming Cookbook=  
 
-== Thigs unique to Cuis and/or Smalltalk ==
+== Things unique to Cuis and/or Smalltalk ==
 
 Here are all the things that are totally unknown for anybody who never programmed in Smalltalk.
+
+* [[First things first: 1+1 and "Hello World"]]
 
 * [[How do I create my own Class with some methods inside it?]]
 
