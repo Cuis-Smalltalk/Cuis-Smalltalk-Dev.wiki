@@ -61,6 +61,17 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Time and date == 
 
+* [[Get the current date and time]]
+
+* [[Format date and time as you like most]]
+
+* [[Date and time algebra]]
+
+* [[Get DateAndTime as Unix epoch]]
+
+* [[Get DateAndTime in a different country]]
+
+
 == Files ==
 
 == .... ==
@@ -72,6 +83,8 @@ Here are all the things that are totally unknown for anybody who never programme
 == The Web ==
 
 == Databases ==
+
+== Run external programs ==
 
 == .... ==
 
