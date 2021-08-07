@@ -50,7 +50,23 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Numbers == 
 
+== Collections ==
+
+== Dictionaries ==
+
+== Time and date == 
+
 == Files ==
+
+== .... ==
+
+== JSON ==
+
+== Regular Expressions ==
+
+== The Web ==
+
+== Databases ==
 
 == .... ==
 
