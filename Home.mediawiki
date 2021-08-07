@@ -1,8 +1,33 @@
-==Welcome to the Cuis-Smalltalk-Dev wiki!==
+= Welcome to the Cuis-Smalltalk-Dev wiki!= 
+
 Here you find technical information and notes about Cuis-Smalltalk.
 
-For a gentle introduction to Cuis-Smalltalk, you should visit its [https://github.com/Cuis-Smalltalk/Learning-Cuis Learning-Cuis] web page and/or read [https://github.com/Cuis-Smalltalk/TheCuisBook The Cuis Book].
+For a gentle and structured introduction to Cuis-Smalltalk, you should visit its [https://github.com/Cuis-Smalltalk/Learning-Cuis Learning-Cuis] web page and/or read [https://github.com/Cuis-Smalltalk/TheCuisBook The Cuis Book].
 
+* The content of this Wiki is **open**, in the sense that every article is **independent** and may be written by a different author. 
+* Authors are invited to **sign** their document, at the end. Maybe also with their initials in the topic link.
+* Being all this **experimental** Nicola asks you not to change the chapter structure nor the articles order. This will be changed by Nicola or Hilaire, or Ken and whoever may want to do it, but let's agree about it in the mailing list. Chaos lurks behind the corner.
+* Topics order is intended to go from easy to difficult. From frequently necessary to rarely necessary. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for subchapters and articles. 
+
+= Install, start up... Cuis and its environment = 
+
+== Installation and start up ==
+* [[Install and run Cuis in Windows]]
+* [[Install and run Cuis in the Mac]]
+* [[Install and run Cuis in Linux]]
+
+== Cuis in its environment ==
+
+* [[What is a .image file?]]
+* [[What is a .changes file?]]
+* [[What is a .user.changes file?]]
+* [[What is a .log file?]]
+
+=== Scripting ===
+
+* [[Do ENV variable affects cuis ?]]
+* [[How do I pass a sting to be executed by Cuis when it boots ?]]
+* [[How do I pass a file to be executed by Cuis when it boots ?]]
 
 = Programming Cookbook=  
 
