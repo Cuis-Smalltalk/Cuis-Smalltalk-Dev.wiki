@@ -3,11 +3,31 @@ Here you find technical information and notes about Cuis-Smalltalk.
 
 For a gentle introduction to Cuis-Smalltalk, you should visit its [https://github.com/Cuis-Smalltalk/Learning-Cuis Learning-Cuis] web page and/or read [https://github.com/Cuis-Smalltalk/TheCuisBook The Cuis Book].
 
-===Virtual Machine===
+= Virtual Machine=
 * Building the [[VectorGraphcis plugin]]
 
-===Programming Cook Book===
-Small programming tips with Cuis-Smalltalk.
+= Programming Cookbook=  
+
+== Thigs unique to Cuis and/or Smalltalk ==
+
+Here are all the things that are totally unknown for anybody who never programmed in Smalltalk.
+
+* [[How do I create my own Class with some methods inside it?]]
+
+* [[How do I create my package and store my work into a file ?]]
+
+* [[My project needs to add a method to another package, how do I do it ?]]
+
+== Strings == 
+
+== Numbers == 
+
+== Files ==
+
+== .... ==
+
+== Scripting Cuis or with Cuis ==
+
 * Set the [[Author name and initial programmatically]]
 
-===Morph Cook Book===
+= Morph Cookbook= 
