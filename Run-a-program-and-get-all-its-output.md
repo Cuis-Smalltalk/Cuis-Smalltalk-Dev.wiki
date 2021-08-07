@@ -9,7 +9,7 @@ Feature require: 'CommandShell'.
 
 **Problem-1**. I want to know how much free space you still have in the disk.
 
-**Solution**. Easy done, once I know from the Linux shell you can get that information with `df -h`.
+**Solution**. Easy done, once I know from the Linux shell I can get that information with `df -h`.
 
 ```
 p _ PipeableOSProcess command: 'df -h'. 
