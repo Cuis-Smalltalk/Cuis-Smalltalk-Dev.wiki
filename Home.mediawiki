@@ -8,6 +8,7 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * Authors are invited to **sign** their document, at the end. Maybe also with their initials in the topic link.
 * Being all this **experimental** Nicola asks you not to change the chapter structure nor the articles order. This will be changed by Nicola or Hilaire, or Ken and whoever may want to do it, but let's agree about it in the mailing list. Chaos lurks behind the corner.
 * **Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles. 
+* **Exercises**. Authors are invited to leave a set of exercises at the end of  each page. Where it makes sense.
 
 = Install, start up... Cuis and its environment = 
 
