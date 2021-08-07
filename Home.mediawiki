@@ -16,8 +16,9 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * [[Install and run Cuis in the Mac]]
 * [[Install and run Cuis in Linux]]
 * [[Run Cuis in the Web Browser]]
-* [[Run Cuis in a ARM platform, RPi, BeagleBone and similar]]
-* [[Run Cuis in a remote server]]
+* [[Run Cuis in a ARM platform, RPi, BeagleBone and similar. (Linux)]]
+* [[Run Cuis in a remote server. (Linux) ]]
+* [[Run Cuis on the metal, no Operating System]]
 
 == Cuis in its environment ==
 
