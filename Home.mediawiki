@@ -98,9 +98,18 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == .... ==
 
-== Scripting Cuis or with Cuis ==
+== Scripting Cuis  ==
+
+This section is about setting Cuis to start up in the way you like it, on any image you may want to boot.
 
 * Set the [[Author name and initial programmatically]]
+* [[Set your preferred font size]]
+* [[Stop the system from asking to save the image on pressing Cuis World->Quit]]
+
+== Scripting with Cuis ==
+
+Is it possible to make Unix scripts with Cuis? Does it makes sense? This section explores these subject.
+
 
 = Morph Cookbook= 
 
