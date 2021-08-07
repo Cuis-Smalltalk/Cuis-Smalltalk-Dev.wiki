@@ -102,9 +102,9 @@ Here are all the things that are totally unknown for anybody who never programme
 
 This section is about setting Cuis to start up in the way you like it, on any image you may want to boot.
 
-* Set the [[Author name and initial programmatically]]
+* TO-CHECK Set the [[Author name and initial programmatically]]
 * [[Set your preferred font size]]
-* [[Stop the system from asking to save the image on pressing Cuis World->Quit]]
+* TO-CHECK [[Stop the system from asking to save the image on pressing Cuis World->Quit]]
 
 == Scripting with Cuis ==
 
