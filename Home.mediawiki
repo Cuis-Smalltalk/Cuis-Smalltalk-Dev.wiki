@@ -59,7 +59,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Dictionaries ==
 
-== Time and date == 
+== Date and time == 
 
 * [[Get the current date and time]]
 
@@ -67,9 +67,11 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[Date and time algebra]]
 
-* [[Get DateAndTime as Unix epoch]]
+* [[Get the current time with the highest precision]]
 
-* [[Get DateAndTime in a different country]]
+* [[Get date and time as Unix epoch]]
+
+* [[Get date and time in a different country]]
 
 
 == Files ==
