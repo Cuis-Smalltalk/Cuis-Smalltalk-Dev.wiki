@@ -7,3 +7,5 @@ Preferences veryBigFonts
 
 To see how to set other available sizes explore the Class Preferences. 
 
+-------
+NM on 7-Aug-2021. Cuis image Cuis5.0-4738.
