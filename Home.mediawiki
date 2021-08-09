@@ -20,6 +20,7 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * [[Run Cuis in a ARM platform, RPi, BeagleBone and similar. (Linux)]]
 * [[Run Cuis in a remote server. (Linux) ]]
 * [[Run Cuis on the metal: without Operating System]]
+* [[How to load the most recent changes Juan made to Cuis-Smalltalk-Dev]]
 
 == Cuis in its environment ==
 
