@@ -1,0 +1,18 @@
+Date
+====
+One can obtain the current date like this::
+
+  Date today
+
+Time
+====
+The time of the day can be obtained like this::
+
+  Time now
+
+Both Date and Time in one go
+============================
+A timestamp including the time and the date can obtained
+like this::
+
+  DateAndTime now
