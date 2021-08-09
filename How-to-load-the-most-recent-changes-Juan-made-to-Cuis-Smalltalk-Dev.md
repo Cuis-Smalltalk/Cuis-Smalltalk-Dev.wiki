@@ -9,7 +9,14 @@ $> ./sqcogspur64linuxht/squeak Cuis-Smalltalk-Dev/Cuis5.0-4738.image
 ```
 
 You see your image is "Cuis5.0-4738.image".
-Now look into Cuis-Smalltalk-Dev/CoreUpdates, in my case I see 
+
+Now when you update your local repository to fetch the latest Cuis ChangeSet (.cs files):
+
+``` 
+$> ./pullAllRepos.sh 
+```
+
+and look into Cuis-Smalltalk-Dev/CoreUpdates, in my case I see:
 ```
  4735-Comments-JuanVuletich-2021Aug04-19h01m-jmv.001.cs.st
  4736-Morphic-Cleanup-JuanVuletich-2021Aug04-19h02m-jmv.001.cs.st
