@@ -1,18 +1,22 @@
 Date
 ====
-One can obtain the current date like this::
+One can obtain the current date, represented as an instance of `Date`_, like this::
 
   Date today
 
 Time
 ====
-The time of the day can be obtained like this::
+The time of the day, as an instance of `Time`_, can be obtained like this::
 
   Time now
 
 Both Date and Time in one go
 ============================
-A timestamp including the time and the date can obtained
+A timestamp including the time and the date -- an instance of `DateAndTime`_ -- can obtained
 like this::
 
   DateAndTime now
+
+.. _Date: https://cuis-smalltalk.github.io/#/Kernel-Chronology?id=date
+.. _Time: https://cuis-smalltalk.github.io/#/Kernel-Chronology?id=time
+.. _DateAndTime: https://cuis-smalltalk.github.io/#/Kernel-Chronology?id=dateandtime
