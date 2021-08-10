@@ -2,3 +2,5 @@
 
 **Solution**. Open a Browser, in the cleasses list pane select the Class where you wish to add all the accessor methods. That is, select **BankAccount**. Then, right click it, a pull down window appears, got to the end of it and select `more`. In the new window select `create inst var accessors`. Voila'! all your methods should be done.
 
+----------
+NM 10-Aug-2021. Tested in Cuis5.0-4738.image.
