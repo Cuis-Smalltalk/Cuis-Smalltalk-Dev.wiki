@@ -10,4 +10,5 @@ printOn: arg1
 
 Voila, now if you print a user you will see something like `aUser-2132`. This very practical when you are listing several user objects, for the example in the inspector. 
 
-
+--------
+NM 10-Aug-2021. Tested Cuis5.0-4738.image
