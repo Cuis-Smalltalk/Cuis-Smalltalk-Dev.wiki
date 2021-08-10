@@ -20,6 +20,7 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * [[Run Cuis in a ARM platform, RPi, BeagleBone and similar. (Linux)]]
 * [[Run Cuis in a remote server. (Linux) ]]
 * [[Run Cuis on the metal: without Operating System]]
+* [[How to keep Cuis updated]]
 * [[How to load the most recent changes Juan made to Cuis-Smalltalk-Dev]]
 
 == Cuis in its environment ==
@@ -57,13 +58,19 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Numbers == 
 
-== About a general Class ==
+== About a general Class and Object ==
 
 * [[Discover in what package a Class lives]]
 
 == Collections ==
 
+* [[OrderedCollection a.k.a. List]]
+
+* [[Array]] 
+
 == Dictionaries ==
+
+* [[Dictionary a.k.a. Hash Table]]
 
 == Date and time == 
 
@@ -127,6 +134,11 @@ This section is about setting Cuis to start up in the way you like it, on any im
 == Scripting with Cuis ==
 
 Is it possible to make Unix scripts with Cuis? Does it makes sense? This section explores these subject.
+
+== Delivering an application written in Cuis ==
+
+This sections explores ways in which you can have other people, non programmers, use the 
+your latest application. 
 
 
 = Morph Cookbook= 
