@@ -101,6 +101,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[Read/Write a binary file]]
 
+* [[Where is the image file? Where is the VM?]]
 
 == .... ==
 
