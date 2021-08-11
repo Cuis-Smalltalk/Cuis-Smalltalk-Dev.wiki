@@ -13,9 +13,9 @@ DirectoryEntry smalltalkImageDirectory.
 DirectoryEntry vmDirectory.				
 ```
 
-* Let's move one directory up in the tree, that is we want to go to `/home/p/prog`
+* Let's get the directory `/home/p/` father
 ```
-DirectoryEntry currentDirectory parent.   
+'/home/p' asDirectoryEntry parent.      "=> /home "
 ```
 
 * Let's see what is inside a certain directory, say it is my home '/home/p/'
