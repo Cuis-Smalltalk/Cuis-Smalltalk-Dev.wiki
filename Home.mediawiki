@@ -93,7 +93,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[How to Read or Write a text file]]
 
-* [[Find the current directory, list it, and move in the directories tree]]
+* [[Find the current directory, list it and move in the directory tree]]
 
 * [[Check things on a pathname. Is there anything? Is it a file? Is it writable? ... ]]
 
