@@ -7,12 +7,6 @@ DirectoryEntry currentDirectory .      "=> /home/p/prog/smalltalk "
 This means that if I now ask Cuis to write a file telling it a *relative pathname* e.g. `myTest.txt` it will be written
 into `/home/p/prog/smalltalk/myTest.txt`. 
 
-* For Cuis it is important to know the position of the image and the VM
-```
-DirectoryEntry smalltalkImageDirectory. 		
-DirectoryEntry vmDirectory.				
-```
-
 * Let's get the directory `/home/p/` father
 ```
 '/home/p' asDirectoryEntry parent.      "=> /home "
@@ -28,9 +22,14 @@ DirectoryEntry vmDirectory.
 '/var/log' asDirectoryEntry directories . 
 ```
 
+* Let's see only files inside `/var/log` 
+```
+'/var/log' asDirectoryEntry files. 
+```
 
+**Exercise-1**. Determine if you have more files or directories inside your `/var/log`.
 
-
+**Exercies-2**. Count how many directories you have under your home and all its sub-directories. 
 
 ---------
 NM on 11-Aug-2021. Tested in Cuis5.0-4738.image.
