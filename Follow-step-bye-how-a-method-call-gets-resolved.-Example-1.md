@@ -1,6 +1,6 @@
 **Problem**. What happens when we send a message to an object? How the system decide what other messages to send? 
 
-**Solution**. In this example we show what happens when we send the message **on:** to a **PositionableStream** class.
+**Solution**. In this example we show what happens when we send the message `on:` to a **PositionableStream class**.
 
 * First let's see the code of the method
 ```
