@@ -2,7 +2,7 @@
 
 **Solution**. 
 Place this into you startup script file. 
-``` 
+```Smalltalk
 Preferences disable: #askForSaveOnQuit.
 ```
 
