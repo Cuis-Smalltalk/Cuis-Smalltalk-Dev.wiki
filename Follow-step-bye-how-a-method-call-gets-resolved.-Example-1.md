@@ -11,7 +11,7 @@ PositionableStream class >> on: arg1
 * `self` here is the **PositionableStream class**
 * `basicNew` is not in its methods so it will be looked into its superclasses methods
 *  who are the superclasses ? these:
-```
+```smalltalk
 PositionableStream class. "=> PositionableStream class "
 PositionableStream class superclass. "=> Stream class "
 PositionableStream class superclass superclass. "=> Object class "
