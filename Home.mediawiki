@@ -107,7 +107,12 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == .... ==
 
-== JSON ==
+== Uncategorized useful features ==
+
+* [[How to hash a string]]
+
+* [[Convert to Base64]]
+
 
 == Regular Expressions ==
 
