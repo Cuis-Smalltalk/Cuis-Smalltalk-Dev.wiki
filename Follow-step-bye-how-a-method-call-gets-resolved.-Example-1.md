@@ -3,7 +3,7 @@
 **Solution**. In this example we show what happens when we send the message `on:` to a **PositionableStream class**.
 
 * First let's see the code of the method
-```
+```smalltalk
 PositionableStream class >> on: arg1
    self basicNew on: arg1
 ````
