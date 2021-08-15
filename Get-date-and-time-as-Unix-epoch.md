@@ -6,6 +6,7 @@ DateAndTime now unixTimeSeconds .    "=> 1629056092 "
 ```
 
 **Exercise**. Get the same number running the Linux `date` command as an external program.  
+**Exercise**. Read the method `DateAndTime#unitTimeSeconds`.
 
 ------
 NM on 15-Aug-2021. Tested in Cuis5.0-4738.image
