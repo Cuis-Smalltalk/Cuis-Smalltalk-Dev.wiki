@@ -61,6 +61,11 @@ v explore .
 ```
 
 ### Iterate over elements of a list for side effects
+```smalltalk
+tmp _ 0 . 
+#(10 20 30) do: [ :x | tmp _ tmp + x ] .
+tmp.     "=> 60 "
+```
 
 ### map. Apply an operation to all elements of a list and build a new list with the results
 ```smalltalk
