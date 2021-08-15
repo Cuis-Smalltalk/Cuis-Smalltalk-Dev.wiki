@@ -42,6 +42,8 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 
 Here are all the things that are totally unknown for anybody who never programmed in any Smalltalk.
 
+* **READ THIS !** [[How can I make X ? Learn to fish in Smalltalk ]]
+
 * [[First things first: 1+1 and "Hello World"]]
 
 * [[You want something to get done? Ask an object to do it!]]
