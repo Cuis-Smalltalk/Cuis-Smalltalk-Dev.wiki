@@ -54,8 +54,6 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[My project needs to add a method to another package, how do I do it ?]]
 
-== Basic data structures: Strings, Numbers and Symbols ==
-
 == About a general Class and Object ==
 
 * [[Create automatically all accessor for your new Class]]
@@ -63,7 +61,9 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Discover in what package a Class lives]]
 * [[Follow step bye how a method call gets resolved. Example-1]]
 
-== Popular data structures ==
+== Data Structures ==
+
+* Fundamentals: [[numbers, strings and symbols]]
 
 * STARTED. [[The things you may call a List]]
 
