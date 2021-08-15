@@ -5,7 +5,7 @@
 $> ./sqcogspur64linuxht/squeak ./Cuis-Smalltalk-Dev/Cuis5.0-4738.image -d "Preferences veryBigFonts." 
 ```
 
-**Note**. We will see in another recipe how we can lever this string feature too book
+**Note**. We will see in another recipe how we can lever this string feature to boot
 Cuis with a very big chunk of configuration code without defining and extra script file. 
 
 -----
