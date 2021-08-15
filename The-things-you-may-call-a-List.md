@@ -19,6 +19,9 @@ In the following, to keep the language compact I will talk about *lists*, but yo
 there is no *list* in Smalltalk. Also, I will use the variable `v` to store intermediate results
 just because it looks better than `l`, which I often confuse with `1` (one). 
 
+**CAVEAT**. We are not going to cover here examples of all possible methods you can use on lists. 
+Use the **Terse Guide** to see more possibilities and of course the Browser at the relevant Class.
+
 ### Make a list 'by hand', equivalent of `v = [1,2,3]` in Python/Ruby and others.
 ```smalltalk
 v _ #(1 2 3).    "=>  #(1 2 3) "
