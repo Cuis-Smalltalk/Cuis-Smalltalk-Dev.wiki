@@ -46,6 +46,18 @@ look now, leverage Smalltalk integrated graphical user interface.
 v explore . 
 ````
 
+### Check if a list contains an element 
+
+### Return all elements of a list satisfying a property
+
+### Iterate over elements of a list for side effects
+
+### map. Apply an operation to all elements of a list and build a new list with the results
+
+### Find the index of the first element satisfying a property 
+
+### Retur the list of all indexes of elements satisfying a property 
+
 ------
 NM started on 15-Aug-2021. Examples done in Cuis5.0-4738.image
 
