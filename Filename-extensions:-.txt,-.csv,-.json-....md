@@ -2,7 +2,7 @@
 decoration you could also omit (Linux/Unix). How do I extract the extension from a filename?
 
 **Solution**. by example
-```
+```smalltalk
 '/home/p/foo.bar' asFileEntry nameWithoutExtension .    " =>  'foo' "
 '/home/p/foo.bar' asFileEntry extension.                 "=>  'bar' "
 '/home/p/foo.bar.bazar' asFileEntry extension.           "=> 'bazar' "
