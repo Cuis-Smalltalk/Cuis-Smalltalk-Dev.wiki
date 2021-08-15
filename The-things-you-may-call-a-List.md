@@ -8,7 +8,8 @@ nearest to it in our language is the class **OrderedCollection**.
 There is one thing that may confuse you so let's get it straight from the beginning. Python, Ruby, Lisp-likes
 have a way to type in List directly. In Smalltalk when we type in an object that looks like a list the
 system store it as an **Array**. But no worries, *Array* and *OrderedCollection* are both descendants
-of **SequenceableCollection** so many operations work on both data structure.
+of **SequenceableCollection** so many operations work on both data structure and you can easily
+convert one into another. 
 
 In the following, to keep the language compact I will talk about *list*, but you have been warned,
 there is no *list* in Smalltalk. Also, I will use the variable `v` to store intermediate results
