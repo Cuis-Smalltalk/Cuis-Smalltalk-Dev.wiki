@@ -48,13 +48,26 @@ v explore .
 
 ### Check if a list contains an element 
 
+### Find the first element of the list satisfying a property 
+```smalltalk
+#(1 2 3 4 5 6) detect: [:a | a > 3] ifNone: nil.        "=>  4 "
+#(1 2 3 4 5 6) detect: [:a | a > 10] ifNone: nil.     "=> nil "
+```
+
 ### Return all elements of a list satisfying a property
+```smalltalk
+#(1 2 3 4 5 6) select: [:a | a > 3] .    "=> #(4 5 6) "
+#(1 2 3 4 5 6) select: [:a | a > 10] .  "=> #() "
+```
 
 ### Iterate over elements of a list for side effects
 
 ### map. Apply an operation to all elements of a list and build a new list with the results
+```smalltalk
+#(1 2 3) collect: [:el | 2 * el ] .   "=> #(2 4 6) "
+```
 
-### Find the index of the first element satisfying a property 
+
 
 ### Retur the list of all indexes of elements satisfying a property 
 
