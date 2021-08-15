@@ -29,7 +29,7 @@ or
 v _ {1+2. 123. 7/2. 'hello'.}. " #(3 123 7/2 'hello') "
 v class.                       " Array "
 ```
-Observe that in this second case the list has been made with the results of the evaluation a *sequence of 
+Observe that in this second case the list has been made with the results of the evaluation of a *sequence of 
 commands*.
 
 ### Make a list, programmatically
