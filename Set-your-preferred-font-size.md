@@ -2,7 +2,7 @@
 
 **Solution**. Put this in your script file.
 ```Smalltalk
-Preferences veryBigFonts
+Preferences veryBigFonts.
 ```
 
 To see how to set other available sizes explore the Class Preferences. 
