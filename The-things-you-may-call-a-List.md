@@ -50,7 +50,7 @@ look now, leverage Smalltalk integrated graphical user interface.
 v explore . 
 ````
 
-### Check if a list contains an element 
+### TODO. Check if a list contains an element 
 
 ### Find the first element of the list satisfying a property 
 ```smalltalk
@@ -76,9 +76,9 @@ tmp.       "=> 60 "
 #(1 2 3) collect: [:el | 2 * el ] .      "=> #(2 4 6) "
 ```
 
+### ...
 
-
-### Retur the list of all indexes of elements satisfying a property 
+### TODO Return the list of all indexes of elements satisfying a property 
 
 ------
 NM started on 15-Aug-2021. Examples done in Cuis5.0-4738.image
