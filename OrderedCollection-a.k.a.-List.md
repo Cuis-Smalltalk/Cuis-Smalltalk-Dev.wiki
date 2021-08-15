@@ -11,7 +11,10 @@ oc1 _ OrderedCollection new.  "=>  an OrderedCollection() "
 oc1 add: 1.
 oc1 add: 'foo bar'. 
 oc2 _ OrderedCollection new. 
-oc2 add: 'tizio' . oc2 add: 'caio'. oc2 add: 'sempronio'. 
+oc2 add: 'tizio' . 
+oc2 add: 'caio'. 
+oc2 add: 'sempronio'. 
+" now add a list to a list ! "
 oc1 add: oc2. 
 oc1         "=> an OrderedCollection(1 'foo bar' an OrderedCollection('tizio' 'caio' 'sempronio')) "
 ```
@@ -53,7 +56,8 @@ This last way permits you to make a list with the result of the evalution of a l
 
 
 
-
+-------
+NM Started on 15-Aug-2021. Tested in Cuis5.0-4738.image
 
 
 
