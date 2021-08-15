@@ -28,9 +28,9 @@ Now you should see this.
 * OR, You can press ***Ctrl+Shift+'*** and the result gets surrounded into ```"..."```, that means it is commented, you can keep it there like that, it is going to be ignored by Cuis. 
 
 ### Exercises
-* Compute '7 * 3'. No suprises
-* Compute '123423412123123123 * 78787877878787787878'. It does it! Your pocket calculator can't do that!
-* Compute '2 + 3 * 4'. Hey this is wrong !!! No worries, we will see the login behind this in another section.
+* Compute `7 * 3`. No suprises
+* Compute `123423412123123123 * 78787877878787787878`. It does it! Your pocket calculator can't do that!
+* Compute `2 + 3 * 4`. Hey this is wrong !!! No worries, we will see the reason behind this in another section.
 
 
 
