@@ -1,29 +1,29 @@
 **CAVEAT**. This recipe is cooked in a Linux system. In a different OS pathnames can look different.
 
 * Where are we? What is the *current working directory* ?
-```
+```smalltalk
 DirectoryEntry currentDirectory .      "=> /home/p/prog/smalltalk "
 ```
 This means that if I now ask Cuis to write a file telling it a *relative pathname* e.g. `myTest.txt` it will be written
 into `/home/p/prog/smalltalk/myTest.txt`. 
 
 * Let's get the directory `/home/p/` father
-```
+```smalltalk
 '/home/p' asDirectoryEntry parent.      "=> /home "
 ```
 
 * Let's see what is inside a certain directory, say it is my home '/home/p/'
-```
+```smalltalk
 '/home/p' asDirectoryEntry children.
 ```
 
 * Let's see only the directories inside `/var/log`
-```
+```smalltalk
 '/var/log' asDirectoryEntry directories . 
 ```
 
 * Let's see only files inside `/var/log` 
-```
+```smalltalk
 '/var/log' asDirectoryEntry files. 
 ```
 
