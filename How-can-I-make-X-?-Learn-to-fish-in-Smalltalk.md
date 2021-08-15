@@ -13,13 +13,13 @@ into the documentation thorough simple examples. But then, you must use the Brow
 [RTFM](https://en.wikipedia.org/wiki/RTFM) of Unix tradition? In Smalltalk is the same,
 we could say **RTFBrowser** ;)
 
-**Fact-4**. When you are in trouble ask in the mailing list. People will be willing to help
+**Fact-4**. When you are in trouble ask in the [mailing list](cuis-dev@lists.cuis.st). People will be willing to help
 you, but be prepared to do some digging into the Browser.
 
 **Fact-5**. The GUI is completely explorable, that is, if you press a button in the GUI you
-can esily discover what it the equivalent command to give in the Workspace to achieve the 
-same effect. Indeed, in Smalltalk, there is not distinction between the GUI and the language,
-it is a singble being.
+can easily discover what is the equivalent command to give in the Workspace to achieve the 
+same effect. Indeed, in Smalltalk, there is no distinction between the GUI and the language,
+it is a single being.
 
 **Fact-6**. If you are new to programming start from the [Cuis Smalltalk Book](https://github.com/Cuis-Smalltalk/TheCuisBook)! The Cookbook here is directed more to people who had already some exposure to programming.
 
