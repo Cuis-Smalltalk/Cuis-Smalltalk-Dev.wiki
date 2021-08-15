@@ -3,27 +3,27 @@ This is a beautiful strucutre where you can put stuff in, also of different kind
 search the list. It grows by itself its size to fit your requests. It is really handy.
 
 In Cuis, and in Smalltalk in general, we don't have a data structure named *list*. The thing that is 
-nearest to it in our language is the class **OrderedCollection**. 
+nearest to it is the class **OrderedCollection**. 
 
 There is one thing that may confuse you so let's get it straight from the beginning. Python, Ruby, Lisp-likes
-have a way to type in List directly. In Smalltalk when we type in an object that looks like a list the
+have a way to type in lists directly. In Smalltalk when we type in an object that looks like a list the
 system store it as an **Array**. But no worries, *Array* and *OrderedCollection* are both descendants
 of **SequenceableCollection** so many operations work on both data structure and you can easily
 convert one into another. 
 
-In the following, to keep the language compact I will talk about *list*, but you have been warned,
+In the following, to keep the language compact I will talk about *lists*, but you have been warned,
 there is no *list* in Smalltalk. Also, I will use the variable `v` to store intermediate results
 just because it looks better than `l`, which I often confuse with `1` (one). 
 
 ### Make a list 'by hand', equivalent of `v = [1,2,3]` in Python/Ruby and others.
 ```smalltalk
 v _ #(1 2 3).    "=>  #(1 2 3) "
-v class. " Array "
+v class.         " Array "
 ```
 or 
 ```smalltalk
 v _ {1+2. 123. 7/2. 'hello'.}. " #(3 123 7/2 'hello') "
-v class. " Array "
+v class.                       " Array "
 ```
 Observe that in this second case the list has been made with the results of the evaluation a *sequence of 
 commands*.
@@ -37,7 +37,7 @@ v add: 'foo bar'.
 v2 _ OrderedCollection new. 
 v2 add: 'tizio' . oc2 add: 'caio'. oc2 add: 'sempronio'. 
 v add: v2. 
-v  "=> an OrderedCollection(1 'foo bar' an OrderedCollection('tizio' 'caio' 'sempronio')) "
+v                           "=> an OrderedCollection(1 'foo bar' an OrderedCollection('tizio' 'caio' 'sempronio')) "
 ```
 ### The Smalltalk way to see a list
 Comparing to Python and Ruby representatio of the list you would say that we are really bad. Well,
@@ -51,25 +51,25 @@ v explore .
 ### Find the first element of the list satisfying a property 
 ```smalltalk
 #(1 2 3 4 5 6) detect: [:a | a > 3] ifNone: nil.        "=>  4 "
-#(1 2 3 4 5 6) detect: [:a | a > 10] ifNone: nil.     "=> nil "
+#(1 2 3 4 5 6) detect: [:a | a > 10] ifNone: nil.       "=> nil "
 ```
 
 ### Return all elements of a list satisfying a property
 ```smalltalk
-#(1 2 3 4 5 6) select: [:a | a > 3] .    "=> #(4 5 6) "
-#(1 2 3 4 5 6) select: [:a | a > 10] .  "=> #() "
+#(1 2 3 4 5 6) select: [:a | a > 3] .     "=> #(4 5 6) "
+#(1 2 3 4 5 6) select: [:a | a > 10] .    "=> #() "
 ```
 
 ### Iterate over elements of a list for side effects
 ```smalltalk
 tmp _ 0 . 
 #(10 20 30) do: [ :x | tmp _ tmp + x ] .
-tmp.     "=> 60 "
+tmp.       "=> 60 "
 ```
 
 ### map. Apply an operation to all elements of a list and build a new list with the results
 ```smalltalk
-#(1 2 3) collect: [:el | 2 * el ] .   "=> #(2 4 6) "
+#(1 2 3) collect: [:el | 2 * el ] .      "=> #(2 4 6) "
 ```
 
 
