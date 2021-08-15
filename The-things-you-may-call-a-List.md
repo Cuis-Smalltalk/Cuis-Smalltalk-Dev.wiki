@@ -44,7 +44,7 @@ v add: v2.
 v                           "=> an OrderedCollection(1 'foo bar' an OrderedCollection('tizio' 'caio' 'sempronio')) "
 ```
 ### The Smalltalk way to see a list
-Comparing to Python and Ruby representatio of the list you would say that we are really bad. Well,
+Comparing to Python and Ruby representation of the list you would say that we are really bad. Well,
 look now, leverage Smalltalk integrated graphical user interface.
 ```smalltalk 
 v explore . 
