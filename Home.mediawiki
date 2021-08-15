@@ -123,7 +123,11 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Regular Expressions ==
 
-== The Web ==
+== Networking and the Web ==
+
+* [[How to ping a computer]]
+
+* [[How to discover the IP of a given hostname]]
 
 * [[How to get a webpage content]]
 
@@ -132,12 +136,12 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Run external programs ==
 
-If you run Cuis in Linux/Unix, at to some extent also in the Mac, can use thousands of already written shell 
-programs that solve the most diverse issue. Do you want to know how much free space is available on the disk? 
-How many wireless network your computer can see? Run a R script to make a fantastic plot? These and thousands
+If you run Cuis in Linux/Unix, at to some extent also in the Mac, you can use thousands of already written shell 
+programs that solve the most diverse issues. Do you want to know how much free space is available on the disk? 
+How many wireless networks your computer can see? Run a R script to make a fantastic plot? These and thousands
 other things are possible once you are able to leverage the power of Unix from Cuis. 
 
-* TO-COMPLETE [[Run a program and get all its output]]
+* [[Run a program and get all its output]]
 
 * [[Run a program, don't mind the output]]
 
