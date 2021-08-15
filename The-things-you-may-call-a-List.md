@@ -1,8 +1,8 @@
-Many other programming languages as Python, Ruby, Lisp-like etc. you will find a structure called **list**. 
+In many other programming languages as Python, Ruby, Lisp-like etc. you will find a structure called **list**. 
 This is a beautiful strucutre where you can put stuff in, also of different kinds, you can remove stuff,
 search the list. It grows by itself its size to fit your requests. It is really handy.
 
-In Cuis, and in Smalltalk in general, we don't have a data structure named *list*. The things that is 
+In Cuis, and in Smalltalk in general, we don't have a data structure named *list*. The thing that is 
 nearest to it in our language is the class **OrderedCollection**. 
 
 There is one thing that may confuse you so let's get it straight from the beginning. Python, Ruby, Lisp-likes
@@ -45,7 +45,8 @@ look now, leverage Smalltalk integrated graphical user interface.
 v explore . 
 ````
 
-
+------
+NM started on 15-Aug-2021. Examples done in Cuis5.0-4738.image
 
  
 
