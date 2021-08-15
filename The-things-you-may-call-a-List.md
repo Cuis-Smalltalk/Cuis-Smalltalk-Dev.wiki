@@ -1,0 +1,54 @@
+Many other programming languages as Python, Ruby, Lisp-like etc. you will find a structure called **list**. 
+This is a beautiful strucutre where you can put stuff in, also of different kinds, you can remove stuff,
+search the list. It grows by itself its size to fit your requests. It is really handy.
+
+In Cuis, and in Smalltalk in general, we don't have a data structure named *list*. The things that is 
+nearest to it in our language is the class **OrderedCollection**. 
+
+There is one thing that may confuse you so let's get it straight from the beginning. Python, Ruby, Lisp-likes
+have a way to type in List directly. In Smalltalk when we type in an object that looks like a list the
+system store it as an **Array**. But no worries, *Array* and *OrderedCollection* are both descendants
+of **SequenceableCollection** so many operations work on both data structure.
+
+In the following, to keep the language compact I will talk about *list*, but you have been warned,
+there is no *list* in Smalltalk. Also, I will use the variable `v` to store intermediate results
+just because it looks better than `l`, which I often confuse with `1` (one). 
+
+### Make a list 'by hand', equivalent of `v = [1,2,3]` in Python/Ruby and others.
+```smalltalk
+v _ #(1 2 3).    "=>  #(1 2 3) "
+v class. " Array "
+```
+or 
+```smalltalk
+v _ {1+2. 123. 7/2. 'hello'.}. " #(3 123 7/2 'hello') "
+v class. " Array "
+```
+Observe that in this second case the list has been made with the results of the evaluation a *sequence of 
+commands*.
+
+### Make a list, programmatically
+```smalltalk
+v _ OrderedCollection new.  "=>  an OrderedCollection() "
+v add: 1.
+v add: 'foo bar'. 
+"let's go higher, put another list into the list"
+v2 _ OrderedCollection new. 
+v2 add: 'tizio' . oc2 add: 'caio'. oc2 add: 'sempronio'. 
+v add: v2. 
+v  "=> an OrderedCollection(1 'foo bar' an OrderedCollection('tizio' 'caio' 'sempronio')) "
+```
+### The Smalltalk way to see a list
+Comparing to Python and Ruby representatio of the list you would say that we are really bad. Well,
+look now, leverage Smalltalk integrated graphical user interface.
+```smalltalk 
+v explore . 
+````
+
+
+
+ 
+
+
+
+
