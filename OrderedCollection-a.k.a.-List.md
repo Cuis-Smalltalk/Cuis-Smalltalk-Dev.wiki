@@ -2,6 +2,10 @@ If you come from other programming languages as Python, Ruby, Lisp etc. you will
 with the concept of a **List**. A wonderful data structure where you can add and remove stuff
 of very different kind. The nearest class we have in Cuis for that is the **OrderedCollection**.
 
+**CAVEAT**. In the sequel, to make things easier will use a sloppy language. I will say always
+**list** but there is not concept of list in Cuis. It will be in any case always a subclass
+of **SequenceableCollection**.
+
 ### Make an ordered collection way-1
 ```smalltalk
 oc1 _ OrderedCollection new.  "=>  an OrderedCollection() "
