@@ -6,8 +6,6 @@ Place this into you startup script file.
 Preferences disable: #askForSaveOnQuit.
 ```
 
-This feature should become operative in a few days.
-
 
 ---------
 NM on 7-Aug-2021. Current Image Cuis5.0-4738.
