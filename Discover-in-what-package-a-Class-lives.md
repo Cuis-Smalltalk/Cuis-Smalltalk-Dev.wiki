@@ -2,7 +2,7 @@
 
 **Solution**. Let's do it with an example. I load the package **Sound**, to have some external class to study
 `Feature require: 'Sound'.`  then go looking for the package of the class SoundSystem and its position on the filesystem with:
-```
+```smalltalk
 SoundSystem package.                       "=>  a CodePackage(Sound 1.23) "
 SoundSystem package packageDirectoryName . "=> '/home/p/prog/smalltalk/Cuis-Smalltalk-Dev/Packages/Features/' "
 ```
