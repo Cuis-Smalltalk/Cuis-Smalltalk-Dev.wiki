@@ -11,6 +11,10 @@ system store it as an **Array**. But no worries, *Array* and *OrderedCollection*
 of **SequenceableCollection** so many operations work on both data structure and you can easily
 convert one into another. 
 
+**Exercise**. Open the Browser and check what messages an object of class *SequenceableColletion* can understand. 
+
+**Exercise**. Open a Browser and confirm that *SequenceableCollection* is an ancestor of both *Array* and *OrderedCollection*.
+
 In the following, to keep the language compact I will talk about *lists*, but you have been warned,
 there is no *list* in Smalltalk. Also, I will use the variable `v` to store intermediate results
 just because it looks better than `l`, which I often confuse with `1` (one). 
