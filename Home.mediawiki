@@ -111,7 +111,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Uncategorized useful features ==
 
-* [[Dump and restore JSON data strings]]
+* TO-COMPLETE [[Dump and restore JSON data strings]]
 
 * [[How to hash a string]]
 
@@ -124,6 +124,9 @@ Here are all the things that are totally unknown for anybody who never programme
 == Regular Expressions ==
 
 == The Web ==
+
+* [[How to get a webpage content]]
+
 
 == Databases ==
 
