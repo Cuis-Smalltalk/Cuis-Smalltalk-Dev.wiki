@@ -32,7 +32,7 @@ or
 v _ {1+2. 123. 7/2. 'hello'.}. " #(3 123 7/2 'hello') "
 v class. " Array "
 ```
-This last way permits you to make a list with the result of the evalution of a list of parameters.
+This last way permits you to make a list with the result of the evaluation of a *sequence of commands*.
 
 **Attention**. Observe `v` now is an **Array**, not an **OrderedCollection**. 
 
