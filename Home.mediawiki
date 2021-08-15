@@ -66,13 +66,11 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Follow step bye how a method call gets resolved. Example-1]]
 
 
-== Collections ==
+== Popular data structures ==
 
 * STARTED. [[The things you may call a List]]
 
 * [[Array]] 
-
-== Dictionaries ==
 
 * [[Dictionary a.k.a. Hash Table]]
 
