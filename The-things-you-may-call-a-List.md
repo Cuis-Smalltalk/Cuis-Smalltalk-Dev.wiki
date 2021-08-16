@@ -55,7 +55,7 @@ v explore .
 
 ### TODO. Check if a list contains an element 
 
-### Find the first element of the list satisfying a property 
+### Return the first element of the list satisfying a property 
 ```smalltalk
 #(1 2 3 4 5 6) detect: [:a | a > 3] ifNone: nil.        "=>  4 "
 #(1 2 3 4 5 6) detect: [:a | a > 10] ifNone: nil.       "=> nil "
