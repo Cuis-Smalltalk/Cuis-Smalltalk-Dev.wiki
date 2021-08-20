@@ -32,7 +32,7 @@ Note: file HowToBuild
 * Answer "y" to the prompt "clean?"
 This last should result in a message "Libraries have been installed in"
 * cd to installed-in location, e.g.
-~/OpenSmalltalk/oscogvm/products/sqstackspur64ARMv8linuxht/lib/squeak/5.0-*
+~/OpenSmalltalk/oscogvm/products/sqcogspur64ARMv8linuxht/lib/squeak/5.0-*
 * ls should show a "squeak" executable and support libs, e.g. VectorEnginePlugin.so
 
 ===[C] Test ===
