@@ -1,5 +1,11 @@
 As a person who know more than one programming language you will certainly fall more then once 
-on these. The important is to be aware of it. 
+on these. 
+
+**Code Phylosophy**. In the languages belonging to the C tradition, as Python and at the peak in Perl, you usually write
+some code according to some schemes then, when it looks good, you try it out and hope the 
+interpreter/compiler will not complain and understand what you mean. Forget about it! Smalltalk it is not
+like that. As in Lisp, when you type in your code you know exactly how the 
+Smalltalk core is going to read it, the rules are trivial. 
 
 * `2 + 3 * 4` here is `20` not `14`. Parsing rules here are simpler than algebra, same kind of messages are 
 executed strictly left to right. `+` and `*` are what we call *binary messages*, they have no special treatment 
