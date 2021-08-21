@@ -29,5 +29,6 @@ Some messages get executed before the other according to very simple rules.
   * There aren't special characters in Smalltalk strings, `\n` and the like of C tradition have no special meaning.
    * You can go **newline** when you are typing in a string. 
    * If you need to type a `'` character inside a string write it like this `''`. 
-
+* **Short circuits**. `and:` and the like, do short circuit but the way to achieve it is this ``A and: [B]``. 
+* There is no **switch** statement.
 
