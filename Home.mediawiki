@@ -56,6 +56,8 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[My project needs to add a method to another package, how do I do it ?]]
 
+* [[Traps and pitfalls for polyglot developers]] 
+
 == About a general Class and Object ==
 
 * [[Create automatically all accessor for your new Class]]
