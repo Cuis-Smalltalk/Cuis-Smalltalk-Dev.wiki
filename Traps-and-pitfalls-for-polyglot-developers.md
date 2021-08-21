@@ -21,7 +21,7 @@ are the same.
 * **Whitespaces** are insignificant. You can put SPACE, TAB, NEWLINE wherever you wish, this does not change your code meaning, only its readability. 
 * There is only one syntax for **comments**: `" .... "`. Nested comments aren't recommended. 
 * There is only one syntax for **strings** literals: `' .... '`. 
-  * There aren't special characters in Smalltalk strings, `\n` and the like of C trasdition have no special meaning.
+  * There aren't special characters in Smalltalk strings, `\n` and the like of C tradition have no special meaning.
    * You can go **newline** when you are typing in a string. 
    * If you need to type a `'` character inside a string write it like this `''`. 
 
