@@ -10,7 +10,7 @@ Some messages get executed before the other according to very simple rules.
   * first are executed **unary** messages,
   * then **binary** messages,
   * finally **keyword** messages.
-  * Messages of the same kind (unary, binary or keyword) are executed strictly left to right.
+  * Messages of the same kind are executed strictly left to right.
   * You can change the evaluation order putting `(...)` around a part of code. 
     What is inside a `(...)` gets executed 
     with precedence higher than *unary* messages.   
