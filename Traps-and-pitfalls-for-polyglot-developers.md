@@ -15,9 +15,8 @@ Some messages get executed before the other according to very simple rules.
     What is inside a `(...)` gets executed 
     with precedence higher than *unary* messages. 
 * Every statement must end with `.` , it is compulsory as `;` in C.
-*  `=` here is NOT assignment. It it **equality** testig, for assignment we use `_`.
-* `==` is **identity** testing not equality. That is it does not check if two objects are equal, it checks if the
-are the same. 
+*  `=` is a message for **equality** testig, NOT *assignment*. for assignment we use `_`.
+* `==` is a message for **identity** testing not *equality*. That is it does not check if two objects are equal, it checks if they are the same. 
 * **Whitespaces** are insignificant. You can put SPACE, TAB, NEWLINE wherever you wish, this does not change your code meaning, only its readability. 
 * There is only one syntax for **comments**: `" .... "`. Nested comments aren't recommended. 
 * There is only one syntax for **strings** literals: `' .... '`. 
