@@ -32,6 +32,6 @@ Some messages get executed before the other according to very simple rules.
    * If you need to type a `'` character inside a string write it like this `''`. 
 * **Short circuits**. `and:` and the like, do short circuit but the way to achieve it is this ``A and: [B]``. 
 * There is no **switch** statement. See *LaLonde[1990] vol.1, pg.207* for an implementation.
-* Wanna know all the ways you can type in objects? See `Help -> Terse Guide -> Literals`. 
+* Wanna know all the ways you can type in objects? Don't try&pray, see `Help -> Terse Guide -> Literals`. 
 
 
