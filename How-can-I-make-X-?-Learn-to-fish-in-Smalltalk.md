@@ -14,12 +14,14 @@ into the documentation thorough simple examples. But then, you must use the Brow
 we could say **RTFBrowser** ;)
 
 **Fact-4**. When you are in trouble ask in the [mailing list](cuis-dev@lists.cuis.st). People will be willing to help
-you, but be prepared to do some digging into the Browser.
+you, but be prepared to do some digging into the Browser. You can **search past posts** in the mailing list with Google. 
+For example, suppose you look for posts related to `morph`, then Google this: `morph  site://lists.cuis.st/mailman/archives/cuis-dev/`.
+
 
 **Fact-5**. The GUI is completely explorable, that is, if you press a button in the GUI you
 can easily discover what is the equivalent command to give in the Workspace to achieve the 
 same effect. Indeed, in Smalltalk, there is no distinction between the GUI and the language,
-it is a single being.
+it is a single being. 
 
 **Fact-6**. If you are new to programming start from the [Cuis Smalltalk Book](https://github.com/Cuis-Smalltalk/TheCuisBook)! The Cookbook here is directed more to people who had already some exposure to programming.
 
