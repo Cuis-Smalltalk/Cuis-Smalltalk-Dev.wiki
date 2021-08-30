@@ -34,4 +34,11 @@ Some messages get executed before the other according to very simple rules.
 * There is no **switch** statement. See *LaLonde[1990] vol.1, pg.207* for an implementation.
 * Wanna know all the ways you can type in objects? Don't try&pray, see `Help -> Terse Guide -> Literals`. 
 
+## Fail Examples ##
+
+* In a Workspace. It seems and an assignemt, but ... 
+```
+oc = OrderedCollection new. 
+oc add: 1. 
+```
 
