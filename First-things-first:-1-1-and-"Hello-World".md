@@ -4,7 +4,7 @@ I an empty area of the screen do **LeftClik**, a menu will appear, select **Open
 
 Now you should see this. 
 
---- TODO PUT IMAGE ----
+<img src="https://euriscom.it/data/cuis-cookbook/a-cuis-workspace.png" width=40%>
 
 ### Computing 1+1
 * Click into the Workspace window
