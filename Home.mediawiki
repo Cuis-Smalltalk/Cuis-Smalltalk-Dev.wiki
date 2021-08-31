@@ -112,7 +112,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Uncategorized useful features ==
 
-* TO-COMPLETE [[Dump and restore JSON data strings]]
+* [[Dump and restore JSON data strings]]
 
 * [[How to hash a string]]
 
