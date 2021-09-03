@@ -5,10 +5,17 @@ you to work with *aStream* when you would think you could just pass in *aString*
 **Problem**. I need to convert a string containing an hex number into a decimal one. I found `Integer#readFrom:` but 
 damn, it requires aStream as input.
 
-**Solution**. Follow the recipe below.
+**Solution**. Follow the recipe below, it is not difficult when you know how to make a String be a Stream. 
 ```smalltalk
 s1 _ 'D79BC6684BB6214D4D01' .
-Integer readFrom: (ReadStream on: s1 from: 1 to: (s1 size)) base: 16.     "=> 1018182335908661403929857 "
+
+"make s1 be a Stream "
+stm1 _ ReadStream on: s1 from: 1 to: (s1 size).
+stm1 class.                                   "=>  ReadStream "
+
+"do what you wanted to do"
+Integer readFrom: stm1 base: 16.    "=>  1018182335908661403929857 "
+
 ```
 
 --------
