@@ -26,14 +26,17 @@ js1 print.
 **Solution**. By example. Using the output of previous problem.
 
 ```smalltalk
-jo1 _ Json readFromString: js1. 
+jo1 _ Json readFrom: (ReadStream on: js1). 
 jo1 class.                         "=> Array "
 (jo1 at: 1) class.                 "=> JsonObject "
 jo1 at: 1.                         "=>  a JsonObject('quantita'->'1' 'codice'->'111.653.735' ) "
 (jo1 at: 1) at: 'codice'.          "=> '111.653.735' "
 ```
 
-TODO. incorporate `readFromString` into Cuis-Smalltalk-Dev.
+--------
+Dr. Nicola Mingotti. Last updated 03-Sep-2021. Tested in Cuis-5.0-4815.image . 
+
+
 
 
 
