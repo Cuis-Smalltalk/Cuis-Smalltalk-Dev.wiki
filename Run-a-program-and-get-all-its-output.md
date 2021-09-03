@@ -35,6 +35,7 @@ vmhgfs-fuse                         1.9T  588G  1.3T  32% /mnt/dropbox
 ```
 
 **Exercise-1**. Get your Linux kernel version. Google around to discover the appropriate shell command.
+
 **Exercise-2**. Inspect the content of variable `p`, you will see other interesting stuff there.
 
 
