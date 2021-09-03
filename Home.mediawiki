@@ -75,7 +75,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[Dictionary a.k.a. Hash Table]]
 
-=== Streams ===
+== Streams ==
 
 * [[Make a stream from a string]]
 
