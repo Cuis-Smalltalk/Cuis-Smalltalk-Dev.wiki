@@ -30,7 +30,7 @@ s1 asArray .       "=> #($h $e $l $l $o $  $w $o $r $l $d) "
 * By default String in CuisSmalltalk as sequence of **Latin1** characters, each of them is encoded in 1 byte.
 You can see the raw byte representation of the Characters in a string as 
 ```smalltalk
-s1 asByteArray . " #[104 101 108 108 111 32 119 111 114 108 100] "
+s1 asByteArray . "=>  #[104 101 108 108 111 32 119 111 114 108 100] "
 ```
 
 
