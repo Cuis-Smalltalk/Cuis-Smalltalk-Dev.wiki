@@ -33,6 +33,7 @@ Some messages get executed before the other according to very simple rules.
 * **Short circuits**. `and:` and the like, do short circuit but the way to achieve it is this ``A and: [B]``. 
 * There is no **switch** statement. See *LaLonde[1990] vol.1, pg.207* for an implementation.
 * Wanna know all the ways you can type in objects? Don't try&pray, see `Help -> Terse Guide -> Literals`. 
+* **Case matters**. Example, a Class vairable first letter must be upcase. 
 
 ## Fail Examples ##
 
