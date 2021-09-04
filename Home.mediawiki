@@ -71,6 +71,12 @@ Here are all the things that are totally unknown for anybody who never programme
 
 === Strings ===
 * [[What Strings are made of and how]]
+* [[String escape]]
+* [[String formatting with format:]]
+* [[String formatting with printf:]]
+* [[String splitting]]
+* [[String search]]
+* [[String replace]]
 
 === Collections ===
 * STARTED. [[The things you may call a List]]
