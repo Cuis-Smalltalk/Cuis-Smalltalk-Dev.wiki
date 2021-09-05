@@ -35,6 +35,9 @@ Some messages get executed before the other according to very simple rules.
 * There is no **switch** or **case** statement. See *LaLonde[1990] vol.1, pg.207* for an implementation.
 * Wanna know all the ways you can type in objects? Don't try&pray, see `Help -> Terse Guide -> Literals`. 
 * **Case matters**. Example, a Class vairable first letter must be upcase. 
+* Smalltalk is not Emacs nor Vim. It is very practical if you have available a **large screen**. 
+  I find useful to have always 3 Browsers open and 1 Workspace. 
+  With a 15'' MacBook I am at the limit of usability but still I can work well.
 
 ## Fail Examples ##
 
