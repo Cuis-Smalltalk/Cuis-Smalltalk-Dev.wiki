@@ -46,7 +46,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[First things first: 1+1 and "Hello World"]]
 
-* How can I type in a basic object from the Workspace? [[literals]]
+* How can I type in a basic object ? Know the [[literals]] !
 
 * [[You want something to get done? Ask an object to do it!]]
 
