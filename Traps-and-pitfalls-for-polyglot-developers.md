@@ -38,6 +38,7 @@ Some messages get executed before the other according to very simple rules.
 * Smalltalk is not Emacs nor Vim. It is very practical if you have available a **large screen**. 
   I find useful to have always 3 Browsers open and 1 Workspace. 
   With a 15'' MacBook I am at the limit of usability but still I can work well.
+* Smalltalk has its own **Scheduler** and **Processes** because it was born to be an operating system.
 
 ## Fail Examples ##
 
