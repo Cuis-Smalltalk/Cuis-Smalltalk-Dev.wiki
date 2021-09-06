@@ -37,7 +37,7 @@ line2' "
 * Formatting a number in scientific notation: `%e`, `%E`, `%g`. 
 ```smalltalk
 "?scientifig notation -- broken ?" 
-'3 decimals: %e' printf: 123345.1234.  " '3 decimals: 123345.1' "
+'scientific: %e' printf: 123345.1234.  " '3 decimals: 123345.1' "
 ```
 * Formatting a long number splitting it on thousands `%'`.
 * Align a string the center of a fixed space. (this is not available in C but it would be nice to have)
