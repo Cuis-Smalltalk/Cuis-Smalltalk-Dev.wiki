@@ -163,9 +163,9 @@ other things are possible once you are able to leverage the power of Unix from C
 
 This section is about setting Cuis to start up in the way you like it, on any image you may want to boot.
 
-* ON-NEXT-IMAGE Set the [[Author name and initial programmatically]]
+* [[Author name and initial programmatically]]
 * [[Set your preferred font size]]
-* ON-NEXT-IMAGE [[Stop the system from asking to save the image on pressing Cuis World->Quit]]
+* [[Stop the system from asking to save the image on pressing Cuis World->Quit]]
 
 == Scripting with Cuis ==
 
