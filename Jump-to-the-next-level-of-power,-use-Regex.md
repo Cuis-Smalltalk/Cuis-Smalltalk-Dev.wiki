@@ -45,3 +45,8 @@ rex subexpression: 1.       " =>  '09:34'       # first element is always the wh
 rex subexpression: 2.       " =>  '09'           # then there are groups... "
 rex subexpression: 3.       " =>  '34'                                              "
 ```
+
+-----
+Dr. Nicola Mingotti updated this on 06-Sep-2021. Examples were run in a Cuis a bit older than Cuis5.0-4834.image.
+
+
