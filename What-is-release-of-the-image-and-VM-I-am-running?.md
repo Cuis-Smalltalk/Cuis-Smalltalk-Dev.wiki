@@ -13,7 +13,7 @@ From those output you read my running image is **Cuis5.0-4834.image** and my VM 
 
 
 -----
-Dr. Nicola Mingotti last updated on 06-Sep-2021. Tested in ... the image name you see above ;)
+Dr. Nicola Mingotti last updated on 06-Sep-2021. Tested in ... the image you see above ;)
 
 
 
