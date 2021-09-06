@@ -1,7 +1,8 @@
 
 **Problem**. How do I make a string containing the current date and time with a format I like ? 
 
-**Solution**. Just follow this example. I use `Printf` package here because it let me state I want in output, for exameple, a integer printed with 2 digits padding it with zeroes at the beginning. 
+**Solution**. Just follow this example. I use `Printf` package here because it lets me state I want in output an integer 
+printed with 2 digits padding it with zeroes if necessary. 
 
 ```Smalltalk
 Feature require: 'Printf'
@@ -26,6 +27,12 @@ d0 _ DateAndTime now.
 **Exercise**. Get in output the current time in 12h format, that e.g. '10:00 AM'. 
 
 **Exercise**. Try to use `String>>format:` instead of `String:printf:` and see what happens.
+
+
+--------------
+Dr. Nicola Mingotti last update 06-Sep-2021. Tested in Cuis5.0-4834.image.
+
+
 
 
 
