@@ -2,18 +2,11 @@
 **Problem**. Every time you make a change into Cuis code you are asked to insert your credentials. 
 After a while this becomes a bit boring so you may want to script it out of your way.
 
-**Solution**. Put this code in your startup script.
+**Solution**. Put this code in your startup script, with your name and initials !
 
 ```Smalltalk
- Utilities classPool at: #AuthorName  put: 'John Wilson'.
- Utilities classPool at: #AuthorInitials put: 'JWI'. 
-```
-
-Probably in the next images we will be able to do it also as:
-
-```Smalltalk
-Utilities setAuthorName: 'John Wilson' initials: 'JWI' .
+ Utilities setAuthorName: 'Nicola Mingotti' initials: 'NM'.  
 ```
 
 --------
-NM on 07-Aug-2021. Current image: Cuis5.0-4738.
+Dr. Nicola Mingotti updated on 06-Sep-2021. Tested in Cuis5.0-4834.image.
