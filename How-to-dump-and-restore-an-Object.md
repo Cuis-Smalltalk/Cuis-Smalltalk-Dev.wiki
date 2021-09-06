@@ -8,8 +8,8 @@
   * +] Very easy 
   * +] The dump is human readable 
   * -] It is not intended to dump cyclic structures
-  * -] The internal variables of Object are stored by position, not by name. If change the class ObjectFoo and try
-       to recover the dump you will make a mess.
+  * -] The internal variables of ObjectFoo are stored by position, not by name. If you change the class ObjectFoo and then try
+       to recover and old dump you will make a mess.
 
 * **Solution-2**. `ReferenceStream>>dumpOnFile:`
   * -] more complex, it spits out a binary file
