@@ -65,6 +65,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[Create automatically all accessor for your new Class]]
 * [[Change the way an Object is printed]]
+* [[How to dump and restore an Object]]
 * [[Discover in what package a Class lives]]
 * [[Follow step bye how a method call gets resolved. Example-1]]
 
@@ -126,6 +127,13 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Read/Write a binary file]]
 
 * [[Where is the image file? Where is the VM?]]
+
+== Processes ==
+
+* [[Smalltalk processes are not Unix processes]]
+* [[Se a list of running processes]]
+* [[Run a new process]]
+* [[Kill a process]]
 
 == .... ==
 
