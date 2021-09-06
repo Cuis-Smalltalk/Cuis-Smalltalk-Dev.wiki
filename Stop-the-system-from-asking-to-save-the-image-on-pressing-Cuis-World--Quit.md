@@ -2,10 +2,10 @@
 
 **Solution**. 
 Place this into you startup script file. 
-```Smalltalk
-Preferences disable: #askForSaveOnQuit.
+```Smalltalk                                            
+Preferences disable: #checkLostChangesOnStartUp.                                                         
+Preferences disable: #askConfirmationOnQuit.        
 ```
 
-
 ---------
-NM on 7-Aug-2021. Current Image Cuis5.0-4738.
+Dr. Nicola Mingotti updated on 06-Sep-2021. Tested in Cuis5.0-4834.image
