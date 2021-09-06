@@ -18,10 +18,10 @@ Feature require:'Printf'
 ". print a floating point with as many decimals you wish"
 '3 decimals: %.3f' printf: 123.456789.    " '3 decimals: 123.456' "
 
-". fixed length strings "
+". fixed length strings, good for tables "
 '%15s %15s %10s' printf: {'Name'. 'Last name'. 'mail'} " '           Name       Last name       mail' "
 
-". fixed length strings, align left "
+". fixed length strings, align left, good for tables "
 '%-15s %-15s %-10s' printf: {'Name'. 'Last name'. 'mail'}. " 'Name            Last name       mail      ' "
 
 ". classic newline "
