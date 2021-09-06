@@ -80,6 +80,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[String splitting]]
 * [[String search]]
 * [[String replace]]
+* [[Show me the string, but max N. characters]]
 
 === Collections ===
 * STARTED. [[The things you may call a List]]
