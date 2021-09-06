@@ -75,11 +75,11 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[String search]]
 * [[String replace]]
 * [[Show me the string, but max N. characters]]
-* [[Jump to the next level of power, use Regex]]
 * [[Dump and restore JSON data strings]]
 * [[How to hash a string]]
 * [[Convert to Base64]]
 * [[Convert strings from/to Utf8]]
+* [[Jump to the next level of power, use Regex]] . Last in the list for complexity, but should be first for power, don't overlook this.
 
 === Collections ===
 * [[The things you may call a List]] -- STARTED
