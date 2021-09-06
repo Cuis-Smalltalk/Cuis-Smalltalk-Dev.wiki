@@ -1,17 +1,45 @@
 **CAVEAT**. This recipe has been cooked in **Linux**. It may work in the Mac. It will not work as it is in Windows.
 
-To run external processes in Cuis with ease you need to load these external packages, let's do it now. 
+
+**Problem**. I want to know how much free space I still have in my disks. This is half done 
+if I know that in Linux I can get that info with `df -h`.
+
+* **Solution-1**. This is the easiest solution. 
+  * +] Requires only `OSProcess`, which is in the BaseSystem
+  * +] Quite short to type in
+  * +/-] It is **synchronous** with your code. This can be good and bad. When this commands end, the commands after it 
+get executed. For the bad part read on. 
+  * -] It your program to run takes a long time your Cuis is going to **lock** untill it has finished.
+  * -] It is not obvious how to get an important piece of information which is the **exit code**.
 
 ```smalltalk
 Feature require: 'OSProcess'. 
-Feature require: 'CommandShell'. 
+
+UnixProcess waitForCommandOutput: 'df -h'. 
+" 'Filesystem                 Size  Used Avail Use% Mounted on
+udev                       906M     0  906M   0% /dev
+tmpfs                      186M  788K  186M   1% /run
+/dev/mapper/vg01--vg-root   38G   16G   21G  43% /
+tmpfs                      930M   24K  930M   1% /dev/shm
+tmpfs                      5.0M     0  5.0M   0% /run/lock
+/dev/sda2                  237M   99M  126M  45% /boot
+/dev/sda1                  511M  8.3M  503M   2% /boot/efi
+tmpfs                      186M   28K  186M   1% /run/user/111
+tmpfs                      186M   24K  186M   1% /run/user/1000
+' "
 ```
 
-**Problem-1**. I want to know how much free space I still have in my disks.
 
-**Solution**. Easy done, once I know from the Linux shell I can get that information with `df -h`.
-
+* **Solution-2**. More powerful.
+  * -] Requires `CommandShell` which is an **external package** 
+  * -] `CommandShell` is not fully working in Cuis
+  * +] This way does **not lock** you system
+  * +] You get the **exit code**.
 ```smalltalk
+
+Feature require: 'OSProcess'. 
+Feature require: 'CommandShell'. 
+
 p _ PipeableOSProcess command: 'df -h'. 
 out _ p output .                 " store the output somewhere, you can do it only once. "
 p processProxy pid.              "=> 112011 "
@@ -40,6 +68,6 @@ vmhgfs-fuse                         1.9T  588G  1.3T  32% /mnt/dropbox
 
 
 --------
-NM 15-Aug-2021. Cuis version. Cuis5.0-4738.
+NM o6-Sep-2021. Cuis version...
 
 
