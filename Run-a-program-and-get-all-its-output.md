@@ -69,6 +69,6 @@ vmhgfs-fuse                         1.9T  588G  1.3T  32% /mnt/dropbox
 
 
 --------
-NM o6-Sep-2021. Cuis version...
+NM 06-Sep-2021. Cuis version...
 
 
