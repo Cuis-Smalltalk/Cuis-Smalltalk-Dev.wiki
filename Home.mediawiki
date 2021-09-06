@@ -44,21 +44,13 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 Here are all the things that are totally unknown for anybody who never programmed in any Smalltalk.
 
 * [[How can I make X ? Learn to fish in Smalltalk ]]
-
 * [[First things first: 1+1 and "Hello World"]]
-
 * How can I type in a basic object ? Know the [[literals]] !
-
 * [[You want something to get done? Ask an object to do it!]]
-
 * [[How do I define a function?]]
-
 * [[How do I create my own Class with some methods inside it?]]
-
 * [[How do I create my package and store my work into a file ?]]
-
 * [[My project needs to add a method to another package, how do I do it ?]]
-
 * [[Traps and pitfalls for polyglot developers]] 
 
 == About a general Class and Object ==
@@ -82,12 +74,11 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[String search]]
 * [[String replace]]
 * [[Show me the string, but max N. characters]]
+* [[Jump to the next level of power, use Regexp]]
 
 === Collections ===
 * STARTED. [[The things you may call a List]]
-
 * [[Array]] 
-
 * [[Dictionary a.k.a. Hash Table]]
 
 == Streams ==
@@ -98,34 +89,22 @@ Here are all the things that are totally unknown for anybody who never programme
 == Date and time == 
 
 * [[Get the current date and time]]
-
 * [[Format date and time as you like most]]
-
 * [[Date and time algebra]]
-
 * [[Get the current time with the highest precision]]
-
 * [[Get date and time as Unix epoch]]
-
 * [[Get date and time in a different country]]
-
 * [[Measure how much time it takes to run a code block]]
 
 
 == Files and directories ==
 
 * [[How to Read or Write a text file]]
-
 * [[Find the current directory, list it and move in the directory tree]]
-
 * [[Filename extensions: .txt, .csv, .json ... ]]
-
 * [[Check things on a pathname. Is there anything? Is it a file? Is it writable? ... ]]
-
 * [[Delete files and directories]]
-
 * [[Read/Write a binary file]]
-
 * [[Where is the image file? Where is the VM?]]
 
 == Processes ==
@@ -140,16 +119,10 @@ Here are all the things that are totally unknown for anybody who never programme
 == Uncategorized useful features ==
 
 * [[Dump and restore JSON data strings]]
-
 * [[How to hash a string]]
-
 * [[Convert to Base64]]
-
 * [[Convert strings from/to Utf8]]
 
-
-
-== Regular Expressions ==
 
 == Networking and the Web ==
 
