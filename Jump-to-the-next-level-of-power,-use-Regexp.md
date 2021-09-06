@@ -37,7 +37,6 @@ Feature require: 'Regex'.
 * Grouping in regex
 ```smalltalk
 str _ 'Today is 05-Aug, it is about 09:34, and we are near Verona. ' . 
-str class. 
 rex _ '(\d+)\:(\d+)'  asRegex . 
 rex class.                  " => RxMatcher "
 rex search: str.            " =>  true            # true, a match has been found. "
