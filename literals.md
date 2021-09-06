@@ -1,4 +1,5 @@
-* This page is taken from TerseGuide -> Literals. If find it practical to have it also in the Cookbook. 
+* This page content is taken from TerseGuide -> Literals. 
+* There is some extra formatting, there might be additions in the future. 
 
 ```Smalltalk
 b _ true.			"true pseudo-variable"
