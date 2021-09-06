@@ -2,10 +2,13 @@
 **Problem**. How can I print out a text table? How can I format numbers with only 2 decimals? How can I pad a number to fixed with putting zeros in front of it? 
 
 **Solution**. These and more little everyday problems can be solved with `String>>printf:` . See the examples below. 
+
 ```smalltalk
+"to use :printf you must load this package"
+Feature require:'Printf'
+```
 
-Feature require: 'Printf'. 
-
+```smalltalk
 ". print an integer"
 'a number : %d' printf: 123.  " 'a number : 123' "
 
