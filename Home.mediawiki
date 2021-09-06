@@ -29,6 +29,7 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * [[What is a .changes file?]]
 * [[What is a .user.changes file?]]
 * [[What is a .log file?]]
+* [[What is release of the image and VM I am running?]]
 
 === Scripting ===
 
