@@ -131,7 +131,7 @@ Here are all the things that are totally unknown for anybody who never programme
 == Processes ==
 
 * [[Smalltalk processes are not Unix processes]]
-* [[Se a list of running processes]]
+* [[See the list of running processes]]
 * [[Run a new process]]
 * [[Kill a process]]
 
