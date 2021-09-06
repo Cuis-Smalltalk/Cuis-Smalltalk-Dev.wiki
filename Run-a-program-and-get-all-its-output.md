@@ -35,6 +35,7 @@ tmpfs                      186M   24K  186M   1% /run/user/1000
   * -] `CommandShell` is not fully working in Cuis
   * +] This way does **not lock** you system
   * +] You get the **exit code**.
+  * +] Short to type
 ```smalltalk
 
 Feature require: 'OSProcess'. 
