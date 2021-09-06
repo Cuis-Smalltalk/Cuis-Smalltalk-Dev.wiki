@@ -3,6 +3,9 @@
 
 **Solution**. These and more little everyday problems can be solved with `String>>printf:` . See the examples below. 
 ```smalltalk
+
+Feature require: 'Printf'. 
+
 ". print an integer"
 'a number : %d' printf: 123.  " 'a number : 123' "
 
