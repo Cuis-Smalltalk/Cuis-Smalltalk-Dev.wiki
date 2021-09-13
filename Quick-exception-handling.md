@@ -1,4 +1,4 @@
-**Problem**. You have a code block that may fail but you don't want to open the Debugger when it fails, instead you want to do run a plan-B in those cases. 
+**Problem**. You have a code block that may fail but you don't want to open the Debugger when it fails, instead you want to run a plan-B in those cases. 
 
 **Solution**. In the following example the code block containing a division will fail for sure, when it fails we want to return `nil` and write a message into the `Transcript`. 
 ```
