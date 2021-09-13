@@ -145,6 +145,8 @@ programs that solve the most diverse issues. Do you want to know how much free s
 How many wireless networks your computer can see? Run a R script to make a fantastic plot? These and thousands
 other things are possible once you are able to leverage the power of Unix from Cuis. 
 
+You could perform this kind of operations with the module `OSProcess` included in Cuis but I find it more practical to use the external package `CommandShell` so for the moment my examples will be based on that.
+
 * [[Run a program and get all its output]]
 * [[Run a program, don't mind the output]]
 * [[Don't lock your system, fork your calls]]
