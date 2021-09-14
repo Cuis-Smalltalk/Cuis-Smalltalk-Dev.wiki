@@ -1,5 +1,64 @@
 **CAVEAT**. This recipe has been cooked in **Linux**. It may work in the Mac. It will not work as it is in Windows.
 
+**CAVEAT-2**. There are 2 ways to run external commands. Using `OSProcess` which is a included in Cuis, or using `CommandShell` which is an external library. `OSProcess` is more general but it more difficult to use. I will give here some snippets using both of them, the user will decide what suit best his needs. 
+
+**CAVEAT-3**. If you run your external command synchronously your code will be easier to read but ... 
+
+## With `OSProcess` 
+
+### Run a command to get the output, no input, sync
+Get the current date using Linux `date` command.
+
+```smalltalk
+d _ Delay forMilliseconds: 50.
+in _ nil.
+out _ '/tmp/test.out' asFileEntry forceWriteStream .
+err _  '/tmp/test.err' asFileEntry forceWriteStream .
+proc _ UnixProcess forkJob: '/usr/bin/date' 
+                              arguments: nil environment: nil 
+ 				descriptors: {in. out. err.}.
+[proc runState == #complete] whileFalse: [d wait].				
+proc pid.
+oExit _ proc 	exitStatus . 		
+oOut _ out contents. 
+oErr _ err contents. 			
+{in. out. err} do: [ :f | f ifNotNil: [ f close ] ].
+'exitCode: {1}, output: {2}' format: {oExit. oOut withBlanksTrimmed .}
+
+"=> 'exitCode: 0, output: Tue 14 Sep 16:23:10 CEST 2021' "
+```
+
+### Run a command through the shell to get the output, no input, sync 
+Get the first 3 lines of output of `ls` in the current directory. That is run in `bash` the 
+command `ls -l | head -n 3`. 
+
+```smalltalk
+d _ Delay forMilliseconds: 50.
+in _ nil.
+out _ '/tmp/test.out' asFileEntry forceWriteStream .
+err _  '/tmp/test.err' asFileEntry forceWriteStream .
+proc _ UnixProcess forkJob: '/usr/bin/bash' 
+                              arguments: {'-c'. 'ls -l | head -n 3'} 
+	                      environment: nil 
+ 				descriptors: {in. out. err.}.
+[proc runState == #complete] whileFalse: [d wait].				
+proc pid.
+oExit _ proc 	exitStatus . 		
+oOut _ out contents. 
+oErr _ err contents. 			
+{in. out. err} do: [ :f | f ifNotNil: [ f close ] ].
+'exitCode: %d\noutput: %s' printf: {oExit. oOut withBlanksTrimmed } .  
+"=> 'exitCode: 0
+output: total 3808
+drwxrwx---  3 p p    4096 Aug 18 12:54 AMQP
+drwxrwx---  3 p p    4096 Aug 18 12:54 Cairo' "
+```
+
+
+
+
+
+## With `CommandShell`
 
 **Problem**. I want to know how much free space I still have in my disks. This is half done 
 if I know that in Linux I can get that info with `df -h`.
