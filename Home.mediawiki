@@ -7,8 +7,7 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * The content of this Wiki is **open**, in the sense that every article is **independent** and may be written by a different author. 
 * Authors are invited to **sign** their document, at the end. Maybe to write also the date and the Cuis image the precedure was tested on.
 * Being all this **experimental** Nicola asks you not to change the chapter structure nor the articles order. This will be changed by Nicola or Hilaire, or Ken and whoever may want to do it, but let's agree about it in the mailing list. Chaos lurks behind the corner.
-* **Reliability**. Nicola (me) is writing this notes while learning Cuis. Some of what I write may not be
-the best way to solve the problem or it may not even be correct. Be patient, double check! Since I use these recpies myself I am going to improve them in time. 
+* **Reliability**. Nicola (me) is writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem or it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time. 
 * **Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles. 
 * **Exercises**. Authors are invited to leave a set of exercises at the end of  each page. Where it makes sense.
 
