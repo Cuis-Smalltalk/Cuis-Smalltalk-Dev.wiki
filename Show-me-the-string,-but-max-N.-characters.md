@@ -4,7 +4,7 @@ In another programming language this may not be such an interesting function but
 
 **Solution**. There is a builtin `String>>contractTo:` that perform this simple operation for us, we don't need to re-define it ourselves.
 
-```
+```smalltalk
 "A foobar long string. "
 s _ 'sdf asdf asdfqwer qwe asd asdf asdf asdf asdf asdf asdf 123 123 1 '.
 
