@@ -7,7 +7,7 @@ Sometimes your file contains stuff which is not intended to be interpreted as a 
 
 **Problem**. I want to have a quite good random number and I know than most Unix systems provide a file `/dev/urandom` where I can read as many as I want. Please see your operating system documentation of the file to know how it works. This is a classic example of a binary stream, when I read from `/dev/urandom` I am supposed to read byte per byte, e.g. it would make not much sense to try to read a line. Also, this example is nice because you are not supposed to read in all the file, since this file has no end! You must read only a certain amount of it.
 
-**Solution**. Follow the sequence of commands below to see how you can read from `\dev\urandom` as a binary stream. 
+**Solution**. Follow the sequence of commands below to see how you can read from `/dev/urandom` as a binary stream. 
 ```smalltalk
 "Make a ReadStream from a file"
 rs _ '/dev/urandom' asFileEntry readStream. 
