@@ -95,7 +95,6 @@ output: 12' "
 if I know that in Linux I can get that info with `df -h`.
 
 * **Solution-1**. This is the easiest solution. 
-  * +] Requires only `OSProcess`, which is in the BaseSystem
   * +] Quite short to type in
   * +/-] It is **synchronous** with your code. This can be good and bad. When this commands end, the commands after it 
 get executed. For the bad part read on. 
@@ -121,8 +120,6 @@ tmpfs                      186M   24K  186M   1% /run/user/1000
 
 
 * **Solution-2**. More powerful.
-  * -] Requires `CommandShell` which is an **external package** 
-  * -] `CommandShell` is not fully working in Cuis
   * +] This way does **not lock** you system
   * +] You get the **exit code**.
   * +] Short to type
