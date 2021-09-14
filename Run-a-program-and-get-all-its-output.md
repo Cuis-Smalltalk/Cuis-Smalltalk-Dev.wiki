@@ -91,6 +91,10 @@ output: 12' "
 
 ## With `CommandShell`
 
+```smalltalk
+Feature require: 'CommandShell'.
+```
+
 **Problem**. I want to know how much free space I still have in my disks. This is half done 
 if I know that in Linux I can get that info with `df -h`.
 
@@ -102,8 +106,7 @@ get executed. For the bad part read on.
   * -] It is not obvious how to get an important piece of information which is the **exit code**.
 
 ```smalltalk
-Feature require: 'OSProcess'. 
-
+ 
 UnixProcess waitForCommandOutput: 'df -h'. 
 " 'Filesystem                 Size  Used Avail Use% Mounted on
 udev                       906M     0  906M   0% /dev
@@ -124,9 +127,6 @@ tmpfs                      186M   24K  186M   1% /run/user/1000
   * +] You get the **exit code**.
   * +] Short to type
 ```smalltalk
-
-Feature require: 'OSProcess'. 
-Feature require: 'CommandShell'. 
 
 p _ PipeableOSProcess command: 'df -h'. 
 out _ p output .                 " store the output somewhere, you can do it only once. "
