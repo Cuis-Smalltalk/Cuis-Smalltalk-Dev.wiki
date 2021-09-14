@@ -153,11 +153,7 @@ You can perform this kind of operations with the module `OSProcess` included in 
 * [[Traps and pitfalls specific to running external programs]]
 * [[Run a program with OSProcess]]
 * [[Run a program with CommandShell]]
-* [[Run a program and get all its output]]
-* [[Run a program, don't mind the output]]
-* [[Don't lock your system, fork your calls]]
 
-* Pipes
 
 == .... ==
 
