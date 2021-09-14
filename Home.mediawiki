@@ -107,12 +107,14 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Files and directories ==
 
-* [[How to Read or Write a text file]]
+* [[How to Read or Write a text file]] (no streams, only strings)
+* [[How to Read or Write a text file with a Stream]]
 * [[Find the current directory, list it and move in the directory tree]]
 * [[Filename extensions: .txt, .csv, .json ... ]]
 * [[Check things on a pathname. Is there anything? Is it a file? Is it writable? ... ]]
 * [[Delete files and directories]]
 * [[Read/Write a binary file]]
+* [[Get the list of open files]]
 * [[Where is the image file? Where is the VM?]]
 
 == Processes ==
