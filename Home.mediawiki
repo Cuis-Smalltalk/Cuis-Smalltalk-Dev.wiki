@@ -148,6 +148,9 @@ other things are possible once you are able to leverage the power of Unix from C
 
 You could perform this kind of operations with the module `OSProcess` included in Cuis but I find it more practical to use the external package `CommandShell` so for the moment my examples will be based on that.
 
+* [[Traps and pitfalls specific to running external programs]]
+* [[Run a program with OSProcess]]
+* [[Run a program with CommandShell]]
 * [[Run a program and get all its output]]
 * [[Run a program, don't mind the output]]
 * [[Don't lock your system, fork your calls]]
