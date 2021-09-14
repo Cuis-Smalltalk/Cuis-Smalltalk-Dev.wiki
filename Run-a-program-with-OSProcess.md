@@ -1,6 +1,6 @@
 
 ### Run a command to get the output, no input, sync
-Get the current date using Linux `date` command.
+**Example**. Get the current date using Linux `date` command.
 
 ```smalltalk
 d _ Delay forMilliseconds: 50.
@@ -21,8 +21,11 @@ oErr _ err contents.
 "=> 'exitCode: 0, output: Tue 14 Sep 16:23:10 CEST 2021' "
 ```
 
+
+
 ### Run a command through the shell to get the output, no input, sync 
-Get the first 3 lines of output of `ls` in the current directory. That is run in `bash` the 
+
+**Example**. Get the first 3 lines of output of `ls` in the current directory. That is run in `bash` the 
 command `ls -l | head -n 3`. 
 
 ```smalltalk
@@ -47,8 +50,11 @@ drwxrwx---  3 p p    4096 Aug 18 12:54 AMQP
 drwxrwx---  3 p p    4096 Aug 18 12:54 Cairo' "
 ```
 
+
 ### As before, but pass input through `stdin`
-We are going to count the number of charaters of what is sent through `stdin` via `wc -c`. 
+
+**Example**. We are going to count the number of charaters of what is sent through `stdin` via `wc -c`. 
+
 ```smalltalk
 d _ Delay forMilliseconds: 50.
 '/tmp/test.in' asFileEntry fileContents: 'Hello World!'.
