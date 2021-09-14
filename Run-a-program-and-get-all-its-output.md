@@ -8,7 +8,8 @@
 * If you pass pathnames they should be quoted or a white space can bring you unexpected results.
 * In Smalltalk we write strings with `'...'` and in the Bash shell the same character is used
 for quoting without interpolation, you will soon discover escaping your command can be not trivial.
-* Given the previous points I would reccomend never to run `rm` or any destructive command. Shit happens.
+* Given the previous points I would reccomend never to run `rm` or any destructive command. Mistakes and the
+unexpected do happen.
 * If part of your input to she shell command is taken from a user input form (e.g. a web page)
 consider bad guys exist and they try to inject executable code in the forms, just for fun. Imagine this, you asked the user to give you a mail address and you would like to give that string to the `mail` command. But the user instead wrote `$(cd ; rm -rf *)`, say goodbye to your home directory.
  
