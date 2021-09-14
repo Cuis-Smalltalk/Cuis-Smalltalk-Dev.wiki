@@ -43,6 +43,9 @@ rs close.
 
 ## TODO: Writing a binary file 
 
+To remember here is that `writeStream` asks confirmation if the file already exists, to
+have no question asked use `forceWriteStream`. 
+
 -----------------
 Dr. Nicola Mingotti last updated this on 3-Sep-2021. Examples where run in Cuis-5.0-4815.image. 
 
