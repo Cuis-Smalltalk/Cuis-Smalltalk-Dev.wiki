@@ -63,8 +63,8 @@ out _ '/tmp/test.out' asFileEntry forceWriteStream .
 err _  '/tmp/test.err' asFileEntry forceWriteStream .
 proc _ UnixProcess forkJob: '/usr/bin/bash' 
                               arguments: {'-c'. 'wc -c'} 
-	                       environment: nil 
- 				descriptors: {in. out. err.}.
+	                      environment: nil 
+ 			      descriptors: {in. out. err.}.
 [proc runState == #complete] whileFalse: [d wait].				
 proc pid.
 oExit _ proc 	exitStatus . 		
