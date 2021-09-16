@@ -177,7 +177,11 @@ This sections explores ways in which you can have other people, non programmers,
 your latest application. 
 
 
-= Morph Cookbook= 
+= Morphic Cookbook= 
+
+[[ Basic operation with Morphs ]]
+[[ Drawing and pictures with the ImageMorph ]]
+
 
 = Virtual Machine=
 * Building the [[VectorGraphcis plugin]]
