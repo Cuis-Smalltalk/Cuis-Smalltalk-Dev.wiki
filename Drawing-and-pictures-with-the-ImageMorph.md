@@ -1,5 +1,11 @@
 * A morph that let you see bitmap images in Cuis is the **ImageMorph**. When you open it it shows by default
-our mascotte, the *cuis*.  ... TODO 
+our mascotte, the *cuis*. 
+```smalltalk
+im _ ImageMorph new.
+im openInHand . 
+```
+
+<img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-cuis.png" width=20%>
 
 * The object where you actually do the drawing a **Form**. An ImageMorph contains a Form. 
 
