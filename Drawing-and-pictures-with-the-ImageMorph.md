@@ -10,6 +10,9 @@ i0 _ ImageMorph new image: f0.
 i0 openInHand . 
 ```
 
+<img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-1.png" width=20%>
+
+
 * let's draw a black rectangle, pixel by pixel. We draw in the **Form** and then we ask an update on the **ImageMorph**.
 ```smalltalk
 ". draw a black rectangle "
@@ -20,6 +23,8 @@ i0 openInHand .
 i0 redrawNeeded .	
 ```
 
+<img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-2.png" width=20%>
+
 * now let's draw a red circle, in the center of the Form, again, pixel by pixel.
 ```smalltalk
 1 to: 200 do: [ :x |
@@ -28,4 +33,4 @@ i0 redrawNeeded .
 		f0 colorAt: x@y put: Color red ] ] ].
 i0 redrawNeeded .	
 ```
-
+<img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-3.png" width=20%>
