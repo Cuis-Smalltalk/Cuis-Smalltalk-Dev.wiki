@@ -1,3 +1,13 @@
+* A morph that let you see bitmap images in Cuis is the **ImageMorph**. When you open it it shows by default
+our mascotte, the *cuis*.  ... TODO 
+
+* The object where you actually do the drawing a **Form**. An ImageMorph contains a Form. 
+
+* **Exercise**. Use the Browser, locate where the Cuis image is stored, is it in a file?
+
+* You can load other images into an ImageMorph ... TODO
+
+
 * Build an empty ImageMorph 
 ```smalltalk	
 ". prepare an all White form "
