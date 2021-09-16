@@ -52,9 +52,6 @@ i0 openInHand .
 		f0 colorAt: x@y put: Color black ] ] ].
 i0 redrawNeeded .	
 ```
-------
-Dr. Nicola Mingotti wrote this on 16-Sep-2021 in Cuis5.0-4834-32.image running in BeagleBone Black. 
-
 
 <img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-2.png" width=20%>
 
@@ -67,3 +64,8 @@ Dr. Nicola Mingotti wrote this on 16-Sep-2021 in Cuis5.0-4834-32.image running i
 i0 redrawNeeded .	
 ```
 <img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-3.png" width=20%>
+
+
+------
+Dr. Nicola Mingotti wrote this on 16-Sep-2021 in Cuis5.0-4834-32.image running in BeagleBone Black. 
+
