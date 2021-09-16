@@ -11,8 +11,17 @@ im openInHand .
 
 * **Exercise**. Use the Browser, locate where the Cuis image is stored, is it in a file?
 
-* You can load other images into an ImageMorph ... TODO
+* You can load other images into an ImageMorph, here the classic *Lena* image. I have 
+*Lena* image as a `.png` file. Cuis needs an external package to be able to read this 
+and other graphical file formats **Graphics-Files-Additional**, be sure to load it. 
+*Post Scriptum*. My image is in `/root`, I know, this is bad, I am testing *Cuis* in the 
+*BeagleBone Black*, it does not really matter it I am using `root` here ;)
+```smalltalk
+Feature require: 'Graphics-Files-Additional'. 
+ImageMorph new image: (Form fromFileNamed: '/root/lena.png'); openInHand .
+```
 
+<img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-lena.png" width=20%>
 
 * Build an empty ImageMorph 
 ```smalltalk	
