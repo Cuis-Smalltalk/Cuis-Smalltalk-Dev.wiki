@@ -181,7 +181,8 @@ your latest application.
 
 * [[ Basic operations with Morphs ]]
 * [[ Drawing and pictures with the ImageMorph ]]
-
+* [[ Application. Convert a color image to black and white ]]
+* [[ Application. Show contours in an image ]]
 
 = Virtual Machine=
 * Building the [[VectorGraphcis plugin]]
