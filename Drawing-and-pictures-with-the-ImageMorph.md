@@ -1,3 +1,6 @@
+
+## Open an existing image
+
 * A morph that let you see bitmap images in Cuis is the **ImageMorph**. When you open it it shows by default
 our mascotte, the *cuis*. 
 ```smalltalk
@@ -22,6 +25,8 @@ ImageMorph new image: (Form fromFileNamed: '/root/lena.png'); openInHand .
 ```
 
 <img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-lena.png" width=20%>
+
+## Build your own bitmap image 
 
 * Build an empty ImageMorph 
 ```smalltalk	
