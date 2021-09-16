@@ -66,6 +66,9 @@ i0 redrawNeeded .
 <img src="https://euriscom.it/data/cuis-cookbook/cuis-draw-3.png" width=20%>
 
 
+* **Exercise**. Make a black diagonal line running from the top left corer to the bottom right of the previous image.
+* **Exercise**. Convert all white points in the previous image to gray.
+
 ------
 Dr. Nicola Mingotti wrote this on 16-Sep-2021 in Cuis5.0-4834-32.image running in BeagleBone Black. 
 
