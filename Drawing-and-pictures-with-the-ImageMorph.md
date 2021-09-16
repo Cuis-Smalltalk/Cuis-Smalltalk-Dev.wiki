@@ -1,0 +1,31 @@
+* Build an empty ImageMorph 
+```smalltalk	
+". prepare an all White form "
+f0 _ Form extent: 200@200 depth: 16. 
+1 to: 200 do: [ :x |
+	1 to: 200 do: [ :y | f0 colorAt: x@y put: Color white ] ].
+". Make an image with that Form "
+i0 _ ImageMorph new image: f0. 
+". Open the ImageMorph and your hand and put it where you like "
+i0 openInHand . 
+```
+
+* let's draw a black rectangle, pixel by pixel. We draw in the **Form** and then we ask an update on the **ImageMorph**.
+```smalltalk
+". draw a black rectangle "
+1 to: 200 do: [ :x |
+	1 to: 200 do: [ :y | 
+		((x < 50) and: [y < 50]) ifTrue: [ 
+		f0 colorAt: x@y put: Color black ] ] ].
+i0 redrawNeeded .	
+```
+
+* now let's draw a red circle, in the center of the Form, again, pixel by pixel.
+```smalltalk
+1 to: 200 do: [ :x |
+	1 to: 200 do: [ :y | 
+		((x - 100) squared + (y - 100) squared) < (10 squared)  ifTrue: [ 
+		f0 colorAt: x@y put: Color red ] ] ].
+i0 redrawNeeded .	
+```
+
