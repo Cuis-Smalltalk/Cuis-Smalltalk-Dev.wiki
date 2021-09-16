@@ -179,8 +179,8 @@ your latest application.
 
 = Morphic Cookbook= 
 
-[[ Basic operation with Morphs ]]
-[[ Drawing and pictures with the ImageMorph ]]
+* [[ Basic operations with Morphs ]]
+* [[ Drawing and pictures with the ImageMorph ]]
 
 
 = Virtual Machine=
