@@ -26,14 +26,15 @@ Color blue red. " 0.0117647061124444 "
 Color black . " (Color r: 0.000 g: 0.000 b: 0.000) "
 Color white. "(Color r: 1.000 g: 1.000 b: 1.000)" 
 ```
-Ok, it seems all pretty easy a color stength is a value between 0 and 1. 
-So we will take the average strength of all colours and convert it to a white strength value.
+Ok, it seems all pretty easy, a color strength on each pixel is a value between 0 and 1 of reg, green and blue.
+So we will take the average strength of red, green and blue and convert it to a white strength value (a grey level).
 Observe that white will remain white. 
 
 * Let's take out the Form, remember, you work pixel by pixel on Forms. Also we need to know the bitmap dimensions.
 ```smalltalk
 ". extract the form " 
 f2 _ im2 form.
+". extract the form dimensions"
 f2 extent . " 225@225 "
 ```
 
@@ -52,7 +53,7 @@ f2 extent . " 225@225 "
 ```smalltalk
 im2 redrawNeeded .
 ```
-... voila' the result !
+... voila' the result. It is quite surprising a such trivial approach produced a decent outcome!
 
 <img src="https://euriscom.it/data/cuis-cookbook/cuis-applic-convert-bw-1.png" width=40%>
 
