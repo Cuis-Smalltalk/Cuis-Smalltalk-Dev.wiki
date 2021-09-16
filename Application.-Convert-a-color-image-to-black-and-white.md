@@ -57,6 +57,14 @@ im2 redrawNeeded .
 
 <img src="https://euriscom.it/data/cuis-cookbook/cuis-applic-convert-bw-1.png" width=40%>
 
+<pre>
+.
+.
+</pre>
+
+<p style="margin-top:50px"> <b>Exercise</b>. Make it in a red filter, like this: </p>
+
+<img src="https://euriscom.it/data/cuis-cookbook/cuis-applic-convert-bw-3.png" width=40%>
 
 
 --------
