@@ -6,8 +6,8 @@
 
 * It is not very snappy, be prepared to wait long times.
 
-* When you load Cuis the first time it comes with only the *.image* and *.changes* . To load all the 
-base Cuis directories as Documentation, Features, Core-updates etc. you need to run this.
+* When you load *CuisJS* the first time it comes with only the *.image* and *.changes* files. To load all the 
+base Cuis directories as *Documentation*, *Features*, *Core-updates* etc. you need to run the following snippet.
 **ATTENTION**, this is going to take about 10 minutes to complete. 
 
 ```smalltalk
@@ -30,22 +30,23 @@ in sync with *SqueakJS* but ideally I will in the future.
 then it runs *SqueakJS* passing 3 files: '*.image', '*.changes' and 'CuisJS.pck.st'.
 
 * I added a primitive to *SqueakJS* (number **902**) to let me load text files from the server. 
-The primitive calls the Javascript function **. 
+The primitive loads the script *primitive-902.js* and, on success, calls the function *getCuisTextFiles()*.
+Don't be fooled by the name, all the files I load are text files. 
 
-* 'CuisJS.pck.st' is a helper package to collect useful functions for CuisJS.
+* 'CuisJS.pck.st' is a helper package to collect useful functions for CuisJS. It is 
+the only package aware of the new primitives i define, for example.
 
-* 'CuisJS.pck.st' knows how to load the Cuis directories as zipped + base64 encoded files.
-The base64 is to let me load binary stuff as if they were text, to use the same method
-to load code and data. 
 
 * 'CuisJS.pck.st' calls, when needed the script '
 
 
-## Issues
+## Issues & limitations 
 
 * If a new directory is added into *Cuis-Smalltalk-Dev*, or its subdirectories, this change will not be 
 automatically reflected in CuisJS, because the directory structure was hardcoded in Javascript.
 
+* The the moment the image version number is hardcoded into the HTML file *cuis.html* , it require Nicola
+manual intervention if the image version number change.
 
 
 -------
