@@ -27,7 +27,13 @@ in sync with *SqueakJS* but ideally I will in the future.
 ## How does it work ?
 
 * With your browser you load the page: *cuis.html*. That  loads **jQuery** and **SqueakJS**,
-then it runs *SqueakJS* passing 3 files: '*.image', '*.changes' and 'CuisJS.pck.st'.
+then it runs *SqueakJS* passing there files:
+  * *Cuis-XXX.image*
+  * *Cuis-XXX.changes* 
+  * *Cuis-XXX.sources*
+  * *CuisJS.pck.st* . My helper package.
+  * *Compression.pck.st* . Needed because I what to decompress stuff coming from the server.
+  * *'UnsavedChangesTo-Compression-NM.001.cs.st'* . A correction to *Compression* that was not working fine.
 
 * I added a primitive to *SqueakJS* (number **902**) to let me load text files from the server. 
 The primitive loads the script *primitive-902.js* and, on success, calls the function *getCuisTextFiles()*.
@@ -44,7 +50,7 @@ the only package aware of the new primitives i define, for example.
 automatically reflected in *CuisJS*, because the directory structure was hardcoded in Javascript
 file `primitive-902.js`. 
 
-* The image version number is hardcoded into the HTML file `cuis.html` , it require Nicola
+* The image version number is hardcoded into the HTML file `cuis.html` , it requires Nicola
 manual intervention if the image version number change.
 
 
