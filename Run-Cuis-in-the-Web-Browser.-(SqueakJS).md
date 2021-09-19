@@ -15,37 +15,36 @@ Feature require: 'CuisJS'.
 CuisJS installDataDirs.
 ```
 
-* If you **Save the image** you can then visit CuisJS and have it running with all files
+* If you **Save the image** you can then visit *CuisJS* and have it running with all files
 and directories in less then 1 minute !
 
 * This version of Cuis will be always in sync with Juan repository. If possible I will try
 to check for updates every 5 minutes. 
 
-* *CuisJS* is virtual machine is **SqueakJS** with a few primitives more (just one now). For the moment I will not try to keep
+* *CuisJS* virtual machine is **SqueakJS** with a few primitives more (just one now). For the moment I will not try to keep
 in sync with *SqueakJS* but ideally I will in the future. 
 
 ## How does it work ?
 
-* With your browser you load a the page *cuis.html*. That  loads **jQuery** and **SqueakJS**,
+* With your browser you load the page: *cuis.html*. That  loads **jQuery** and **SqueakJS**,
 then it runs *SqueakJS* passing 3 files: '*.image', '*.changes' and 'CuisJS.pck.st'.
 
 * I added a primitive to *SqueakJS* (number **902**) to let me load text files from the server. 
 The primitive loads the script *primitive-902.js* and, on success, calls the function *getCuisTextFiles()*.
-Don't be fooled by the name, all the files I load are text files. 
+Don't be fooled by the name, all the files I load are text files, binary are encoded to *Base64*. This
+helped me reduce the amount of code to write.
 
-* 'CuisJS.pck.st' is a helper package to collect useful functions for CuisJS. It is 
+* 'CuisJS.pck.st' is a helper package to collect useful functions for *CuisJS*. It is 
 the only package aware of the new primitives i define, for example.
-
-
-* 'CuisJS.pck.st' calls, when needed the script '
 
 
 ## Issues & limitations 
 
 * If a new directory is added into *Cuis-Smalltalk-Dev*, or its subdirectories, this change will not be 
-automatically reflected in CuisJS, because the directory structure was hardcoded in Javascript.
+automatically reflected in *CuisJS*, because the directory structure was hardcoded in Javascript
+file `primitive-902.js`. 
 
-* The the moment the image version number is hardcoded into the HTML file *cuis.html* , it require Nicola
+* The image version number is hardcoded into the HTML file `cuis.html` , it require Nicola
 manual intervention if the image version number change.
 
 
