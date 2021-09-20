@@ -131,18 +131,6 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[Quick exception handling]], equivalent of Python `try ... except`
 
-== Networking and the Web ==
-
-* [[How to ping a computer]]
-* [[How to discover the IP of a given hostname]]
-* [[How to get a webpage content]]
-
-
-== Databases ==
-
-* [[Talk to PostgreSQL]]
-* [[Talk to MongoDB]]
-* [[Talk to SQlite]] 
 
 == Run external programs ==
 
@@ -157,6 +145,19 @@ You can perform this kind of operations with the module `OSProcess` included in 
 * [[Run a program with OSProcess]]
 * [[Run a program with CommandShell]]
 
+
+== Networking and the Web ==
+
+* [[How to ping a computer]]
+* [[How to discover the IP of a given hostname]]
+* [[How to get a webpage content]]
+
+
+== Databases ==
+
+* [[Talk to PostgreSQL]]
+* [[Talk to MongoDB]]
+* [[Talk to SQlite]] 
 
 == .... ==
 
