@@ -12,6 +12,8 @@ te _ TextEditor openTextEditor .
 te model actualContents asString .     =>  'echo "hello, i''m nicola, who are you?"'    
 ```
 * Voila', you have your string automatically escaped, notice the doulbe $' character in i''m nicola. 
+* Some time ago I made a [video tutorial](https://youtu.be/clJIJnQ5vQ4) about this with a much worst string.
+There the procedure is a bit different, it was specific for Squeak.
 
 ------
 Dr. Nicola Mingotti firt wrote this on 21-Sep-2021. Tested in Cuis5.0-4834.image
