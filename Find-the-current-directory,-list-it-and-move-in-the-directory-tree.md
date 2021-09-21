@@ -7,9 +7,15 @@ DirectoryEntry currentDirectory .      "=> /home/p/prog/smalltalk "
 This means that if I now ask Cuis to write a file telling it a *relative pathname* e.g. `myTest.txt` it will be written
 into `/home/p/prog/smalltalk/myTest.txt`. 
 
-* Let's get the directory `/home/p/` father
+* **Move UP**. Let's get the directory `/home/p/` father
 ```smalltalk
 '/home/p' asDirectoryEntry parent.      "=> /home "
+```
+
+* **Move DOWN**. Observe you can start the child directory name with or without trailing '$/'. 
+```smalltalk
+'/home/p' asDirectoryEntry / '/prog'     "=> /home/p/prog"
+'/home/p' asDirectoryEntry / 'prog'     "=> /home/p/prog"
 ```
 
 * Let's see what is inside a certain directory, say it is my home '/home/p/'
