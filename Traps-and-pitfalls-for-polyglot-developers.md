@@ -47,4 +47,6 @@ Some messages get executed before the other according to very simple rules.
 oc = OrderedCollection new. 
 oc add: 1. 
 ```
+* **1 char makes the bug**. Once I wrote `DateAndTime new` instead of `DateAndTime now`, it took me a while to find it. Observe this 
+case is nasty because: 1) both message names do exist 2) they both produce the same kind of output.
 
