@@ -117,7 +117,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Delete files and directories]]
 * [[Read/Write a binary file]]
 * [[Create a new non-existing file name]]
-* [[Using file locks]] 
+* [[Using file locks]] -- TODO
 * [[Get the list of open files]]
 * [[Get the directory where a Class (its Package) is stored]]
 * [[Where is the image file? Where is the VM?]]
