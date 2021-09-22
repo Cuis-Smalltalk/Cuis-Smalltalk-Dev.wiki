@@ -56,4 +56,4 @@ printOn: aStream
         aStream nextPutAll: self class name;
                 nextPut: $-; nextPutAll: self name.  
 ```
-Then I tried to run `FooBar new` => CRASH. It took me a few hours to understand it but the explanation is, when I call `printOn` you see I call `self name`. But since I forgot to define the method `FooBar#name`, what was called is `Objetc#name` and that, after a few intermediate calls lands intoc alling: `printOn` ! (**Exercise**. use the Browser and check this is true) So, we can never exit the `printOn` method.
+Then I tried to run `FooBar new` => CRASH. It took me a few hours to understand it but the explanation is, when I call `printOn` you see I call `self name`. But since I forgot to define the method `FooBar#name`, what was called is `Objetc#name` and that, after a few intermediate calls lands into calling: `printOn` ! (**Exercise**. use the Browser and check this is true) So, we can never exit the `printOn` method.
