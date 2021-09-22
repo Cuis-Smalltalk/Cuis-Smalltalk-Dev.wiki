@@ -50,3 +50,10 @@ oc add: 1.
 * **1 char makes the bug**. Once I wrote `DateAndTime new` instead of `DateAndTime now`, it took me a while to find it. Observe this 
 case is nasty because: 1) both message names do exist 2) they both produce the same kind of output.
 
+* **forget an accessor** bringing a **method call loop**, system hangs. I defined a Class `FooBar` which had an *instance variable* `name`. For some reason I forgot to write the read accessor for that variable. Then I defined a custom print representation for `FooBar` as
+```smalltalk
+printOn: aStream
+        aStream nextPutAll: self class name;
+                nextPut: $-; nextPutAll: self name.  
+```
+Then I tried to run `FooBar new` => CRASH. It took me a few hours to understand it but the explanation is, when I call `printOn` you see I call `self name`. But since I forgot to define the method `FooBar#name`, what was called is `Objetc#name` and that, after a few intermediate calls lands intoc alling: `printOn` ! (**Exercise**. use the Browser and check this is true) So, we can never exit the `printOn` method.
