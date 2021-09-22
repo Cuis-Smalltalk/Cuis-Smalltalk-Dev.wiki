@@ -42,7 +42,7 @@ Some messages get executed before the other according to very simple rules.
 
 ## Fail Examples ##
 
-* In a Workspace. It seems and an assignemt, but ... 
+* **assignment** It seems and an assignment, but ... look it twice. 
 ```
 oc = OrderedCollection new. 
 oc add: 1. 
