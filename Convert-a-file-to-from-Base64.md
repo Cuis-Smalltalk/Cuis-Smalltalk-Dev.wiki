@@ -13,7 +13,15 @@ ClBLAQIeAwoAAAAAAEZcOFMAAAAAAAAAAAAAAAAIABgAAAAAAAAAEADtQQAAAAB0ZXN0RGlyL1VU
 ```bash
 $> base64 foo.dat > foo.dat.b64
 ```
-* In Cuis you do: **TODO**
+* In Cuis you do: 
+```smalltalk
+inFile _ '/home/p/foo.dat'.
+file64 _ '/home/p/foo.dat.b64'. 
+rs1 _ inFile asFileEntry readStream useBytes.
+rs2 _ file64 asFileEntry forceWriteStream .
+Base64MimeConverter mimeEncode: rs1 to: rs2.  
+rs1 close. rs2 close.
+```
 
 ### Decode a Base64 file into binary 
 * You can do this in Linux with 
