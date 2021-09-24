@@ -136,7 +136,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Quick exception handling]], equivalent of Python `try ... except`
 * [[Run a method every 2 hours or every day at 15:00]], equivalent to Unix cron
 * [[Zip and unZip files and directories]]
-
+* [[Convert a file to/from Base64]]
 
 == Run external programs ==
 
