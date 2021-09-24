@@ -44,7 +44,10 @@ helped me reduce the amount of code to write.
 the only package aware of the new primitives i define, for example.
 
 
-## Issues & limitations 
+## Issues & limitations & TODO
+
+* If updating the repository I can remove 'UnsavedChangesTo-Compression-NM.001.cs.st', Juan 
+  uploaded it to Cuis-Smalltalk-Dev.
 
 * Load Cuis files and dirs in the same directory where there is the image. Now they are one level below. This
 could create problems. (mailing Juan 23-Sep-2021).
