@@ -1,0 +1,34 @@
+* One of the use of base64 file is to convert binary files into text files. 
+* This is an example of what you get if you watch inside a base64 file
+```
+UEsDBAoAAAAAAEZcOFMAAAAAAAAAAAAAAAAIABwAdGVzdERpci9VVAkAA5ObTWHPn01hdXgLAAEE
+6AMAAAToAwAAUEsDBAoAAAAAAERcOFMgMDo2BgAAAAYAAAARABwAdGVzdERpci90ZXN0MS50eHRV
+VAkAA4+bTWGIm01hdXgLAAEE6AMAAAToAwAAaGVsbG8KUEsDBAoAAAAAAElcOFOQoBAeBwAAAAcA
+AAARABwAdGVzdERpci90ZXN0Mi50eHRVVAkAA5qbTWGTm01hdXgLAAEE6AMAAAToAwAAaGVsbG8y
+ClBLAQIeAwoAAAAAAEZcOFMAAAAAAAAAAAAAAAAIABgAAAAAAAAAEADtQQAAAAB0ZXN0RGlyL1VU
+```
+
+### Encode a file into Base64 --- TODO
+* The Linux way of doing such conversion is:
+```bash
+$> base64 foo.dat > foo.dat.b64
+```
+* In Cuis you do: **TODO**
+
+### Decode a Base64 file into binary 
+* You can do this in Linux with 
+```bash
+$> base64 -d foo.dat.b64 > foo.dat 
+```
+* In Cuis you do: 
+```smalltalk
+file64 _ '/home/p/foo.dat.b64'. 
+outFile _ '/home/p/foo.dat'.
+rs1 _ file64 asFileEntry readStream.
+rs2 _ fileZip asFileEntry forceWriteStream useBytes.
+Base64MimeConverter mimeDecode: rs1 to: rs2.  
+rs1 close. rs2 close.
+```
+
+
+
