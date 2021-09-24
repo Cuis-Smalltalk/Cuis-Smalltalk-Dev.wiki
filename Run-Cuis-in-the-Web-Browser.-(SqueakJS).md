@@ -46,6 +46,9 @@ the only package aware of the new primitives i define, for example.
 
 ## Issues & limitations 
 
+* Load Cuis files and dirs in the same directory where there is the image. Now they are one level below. This
+could create problems. (mailing Juan 23-Sep-2021).
+
 * If a new directory is added into *Cuis-Smalltalk-Dev*, or its subdirectories, this change will not be 
 automatically reflected in *CuisJS*, because the directory structure was hardcoded in Javascript
 file `primitive-902.js`. 
@@ -53,6 +56,7 @@ file `primitive-902.js`.
 * The image version number is hardcoded into the HTML file `cuis.html` , it requires Nicola
 manual intervention if the image version number change.
 
+* There a way to load files *on demand* (see maling Vanessa 22-Sep-2010). 
 
 -------
 Dr. Nicola Mingotti started this page on 19-Sep-2021. I am testing CuisJS in Firefox under Linux mainly.
