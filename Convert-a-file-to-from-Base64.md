@@ -8,7 +8,7 @@ AAARABwAdGVzdERpci90ZXN0Mi50eHRVVAkAA5qbTWGTm01hdXgLAAEE6AMAAAToAwAAaGVsbG8y
 ClBLAQIeAwoAAAAAAEZcOFMAAAAAAAAAAAAAAAAIABgAAAAAAAAAEADtQQAAAAB0ZXN0RGlyL1VU
 ```
 
-### Encode a file into Base64 --- TODO
+### Encode a file into Base64
 * The Linux way of doing such conversion is:
 ```bash
 $> base64 foo.dat > foo.dat.b64
@@ -23,7 +23,7 @@ Base64MimeConverter mimeEncode: rs1 to: rs2.
 rs1 close. rs2 close.
 ```
 
-### Decode a Base64 file into binary 
+### Decode a Base64 file 
 * You can do this in Linux with 
 ```bash
 $> base64 -d foo.dat.b64 > foo.dat 
