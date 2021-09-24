@@ -1,4 +1,4 @@
-* One of the use of base64 file is to convert binary files into text files. 
+* One of the use of base64 file is to convert binary files into text files and, for example, send them via mail. 
 * This is an example of what you get if you watch inside a base64 file
 ```
 UEsDBAoAAAAAAEZcOFMAAAAAAAAAAAAAAAAIABwAdGVzdERpci9VVAkAA5ObTWHPn01hdXgLAAEE
