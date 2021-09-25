@@ -137,6 +137,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Run a method every 2 hours or every day at 15:00]], equivalent to Unix cron
 * [[Zip and unZip files and directories]] --- TODO, miss zipping
 * [[Convert a file to/from Base64]]
+* [[Deal with XML files]] -- STARTED 
 
 == Run external programs ==
 
