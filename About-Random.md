@@ -1,5 +1,7 @@
 Here I list several useful procedure related to randomness
 
+### Naive approach 
+
 * Get a random number between **1** and **10**.
 ```
 10 atRandom      "=> 8 "
@@ -14,4 +16,13 @@ Random next. " 0.3395170491838441 "
 ```smalltalk
 #(123 'a' 'hello' 51) atRandom .    "=> 'hello' "
 ```
+
+* Shuffle a list of elements 
+```smalltalk
+#(123 'a' 'hello' 51) shuffled . " #('hello' 'a' 51 123) "
+``` 
+
+### Let' get a bit more sophisticated 
+
+
 
