@@ -2,6 +2,10 @@ Here I list several useful procedure related to randomness
 
 ### Naive approach 
 
+* Being *naive* here means we are not making any questions about how the random number 
+are generated, what distribution they have, and if the sequence will be repeatable 
+at next *Cuis* boot. 
+
 * Get a random number between **1** and **10**.
 ```
 10 atRandom                                 "=> 8 "
