@@ -17,7 +17,7 @@ Here I list several useful procedure related to randomness
 Random next. " 0.3395170491838441 "
 ```
 
-* Get a random element from a list 
+* Choose a random element from a list 
 ```smalltalk
 #(123 'a' 'hello' 51) atRandom .         "=> 'hello' "
 ```
