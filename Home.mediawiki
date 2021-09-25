@@ -138,6 +138,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Zip and unZip files and directories]] --- TODO, miss zipping
 * [[Convert a file to/from Base64]]
 * [[Deal with XML files]] -- STARTED 
+* [[About Random]] 
 
 == Run external programs ==
 
