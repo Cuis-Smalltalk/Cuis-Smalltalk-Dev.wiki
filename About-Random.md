@@ -22,7 +22,7 @@ Random next. " 0.3395170491838441 "
 #(123 'a' 'hello' 51) shuffled . " #('hello' 'a' 51 123) "
 ``` 
 
-### Let' get a bit more sophisticated 
+### Let's get a bit more sophisticated 
 
 
 
