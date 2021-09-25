@@ -14,7 +14,7 @@ Here I list several useful procedure related to randomness
 
 * Get a random float between **[0,1[** 
 ```smalltalk
-Random next. " 0.3395170491838441 "
+Random next.                                "=> 0.3395170491838441 "
 ```
 
 * Choose a random element from a list 
