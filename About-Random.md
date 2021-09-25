@@ -4,7 +4,12 @@ Here I list several useful procedure related to randomness
 
 * Get a random number between **1** and **10**.
 ```
-10 atRandom      "=> 8 "
+10 atRandom                                 "=> 8 "
+```
+
+* Get a random number chosen from the sequence of integer (10, 11, 12, ..., 19, 20).
+```smalltalk
+(Interval from: 10 to: 20) atRandom .       "=> 11 "
 ```
 
 * Get a random float between **[0,1[** 
@@ -14,12 +19,12 @@ Random next. " 0.3395170491838441 "
 
 * Get a random element from a list 
 ```smalltalk
-#(123 'a' 'hello' 51) atRandom .    "=> 'hello' "
+#(123 'a' 'hello' 51) atRandom .         "=> 'hello' "
 ```
 
 * Shuffle a list of elements 
 ```smalltalk
-#(123 'a' 'hello' 51) shuffled . " #('hello' 'a' 51 123) "
+#(123 'a' 'hello' 51) shuffled .         "=> #('hello' 'a' 51 123) "
 ``` 
 
 ### Let's get a bit more sophisticated 
