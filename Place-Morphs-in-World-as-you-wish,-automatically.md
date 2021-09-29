@@ -17,6 +17,8 @@ b1 morphExtentInWorld .    "=> 1188@733 "
 
 The same procedure holds for all other Morphs you would like to move in the World.
 
+**TODO**. At the moment I am not able to open and pin automatically the OpenOpenMenu at the 
+top left corner of World. 
 
 --------
 Dr. Nicola Mingotti last updted this page on 29-Sep-2021. Tested in Cuis5.0-4871.image.
