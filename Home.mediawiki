@@ -190,6 +190,7 @@ your latest application.
 = Morphic Cookbook= 
 
 * [[ Basic operations with Morphs ]]
+* [[ Place Morphs in World as you wish, automatically ]]
 * [[ Drawing and pictures with the ImageMorph ]]
 * [[ Application. Convert a color image to black and white ]]
 * [[ Application. Show contours in an image ]]
