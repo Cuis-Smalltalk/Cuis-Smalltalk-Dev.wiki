@@ -1,0 +1,22 @@
+**Problem**. Every time I run Cuis I need to place again and again my Windows as I like most, there must be a better way.
+
+**Solution**. Find the position of a Morph in the World and change it, via code. Then put that code
+in the startup script. Here I show only how to find and change a Window (Morph) position.
+```smalltalk
+". open a new Browser, for example"
+b1 _ BrowserWindow openBrowser . 
+
+". move it where you like most, then watch its coordinate in the world"
+b1 morphPositionInWorld .  "=> 57.0@747.0 "
+b1 morphExtentInWorld .    "=> 1188@733 "
+
+". now close that browser"
+". open another browser at the desired position "
+(BrowserWindow openBrowser) morphPosition: 57@747 extent: 1188@733. 
+```
+
+The same procedure holds for all other Morphs you would like to move in the World.
+
+
+
+
