@@ -198,4 +198,8 @@ your latest application.
 = Virtual Machine=
 * Building the [[VectorGraphcis plugin]]
 
+= Applications built on Cuis =
+* [[DrGeo]] 
+
+
 
