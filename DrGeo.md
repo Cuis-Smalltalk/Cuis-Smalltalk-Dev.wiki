@@ -8,7 +8,7 @@
 ```smalltalk
 DrGeoSystem beDevelopment . 
 ```
-* The you can open a sketch with `DrGeo new` but I prefer this other way because it lets you
+* Then you can open a sketch with `DrGeo new` but I prefer this other way because it lets you
 draw immediately from the Workspace.
 ```
 s _ DrGeoSketch new. 
