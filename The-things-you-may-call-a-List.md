@@ -53,7 +53,10 @@ look now, leverage Smalltalk integrated graphical user interface.
 v explore . 
 ````
 
-### TODO. Check if a list contains an element 
+### Check if a list contains an element 
+```smalltalk
+#(1 2 3) includes: 2.     "=> true "
+```
 
 ### Return the first element of the list satisfying a property 
 ```smalltalk
