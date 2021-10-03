@@ -1,6 +1,6 @@
 ## Run the software ##
 * You can get DrGeo to run simply loading its package in Cuis.
-* The package can be found [here](https://bazaar.launchpad.net/~drgeo-developers/drgeo/trunk/files/head:/srcCuis)
+* The package can be found [here](https://github.com/hilaire/cuis-xp)
 * You need to import `DrGeo.pck.st`.
 
 ## First interactions 
