@@ -143,6 +143,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Deal with XML files]] -- STARTED 
 * [[About Random]] 
 * [[How to invoke the garbage collector]]
+* [[Adapt newline characters to Cuis standard]]  
 
 == Run external programs ==
 
