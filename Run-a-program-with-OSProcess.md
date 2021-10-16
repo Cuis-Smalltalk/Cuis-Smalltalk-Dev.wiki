@@ -10,7 +10,7 @@ out class.                       "=> String "
 out withBlanksTrimmed.           "=> '/home/p/prog/cuis-project' "
 ```
 
-### Simple/ Run a command and wait, only to get the exit code 
+### Simple. Run a command and wait, only to get the exit code 
 * sync
 * Main issue. **not frequently useful**.
 
