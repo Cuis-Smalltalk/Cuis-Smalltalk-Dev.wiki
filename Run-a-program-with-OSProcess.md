@@ -1,4 +1,10 @@
 
+All the sinppets in this page require you to run
+```smalltalk
+Feature require: 'OSProcess'.
+```
+
+
 ### Simple. Run a command and wait, only for the output 
 * sync
 * Main issue. **no exit code**.
