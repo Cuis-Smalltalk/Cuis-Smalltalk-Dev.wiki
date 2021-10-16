@@ -1,4 +1,26 @@
 
+### Simple. Run a command and wait, only for the output 
+* sync
+* Main issue. **no exit code**.
+
+**Example**. 
+```smalltalk
+out _ OSProcess outputOf: 'pwd'. 
+out class.                       "=> String "
+out withBlanksTrimmed.           "=> '/home/p/prog/cuis-project' "
+```
+
+### Simple/ Run a command and wait, only to get the exit code 
+* sync
+* Main issue. **not frequently useful**.
+
+**Example**
+```smalltalk
+out _ OSProcess waitForCommand: ' sh -c "exit 33" '. 
+out class.                        "=> ExternalUnixOSProcess "
+out exitCode .                    "=> 33 "
+```
+
 ### Run a command to get the output, no input, sync
 **Example**. Get the current date using Linux `date` command.
 
