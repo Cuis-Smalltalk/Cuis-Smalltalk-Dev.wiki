@@ -24,7 +24,7 @@ out withBlanksTrimmed.           "=> '/home/p/prog/cuis-project' "
 ```smalltalk
 out _ OSProcess waitForCommand: ' sh -c "exit 33" '. 
 out class.                        "=> ExternalUnixOSProcess "
-out exitCode .                    "=> 33 . ATTENTION. exitCode was proposed on 16 oct, not certain to get accepted."
+out exitCode .                    "=> 33 .   NOTE. exitCode was added on 16-oct-2021."
 ```
 
 ### Run a command to get the output, no input, sync
