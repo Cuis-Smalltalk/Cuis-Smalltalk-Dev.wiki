@@ -33,7 +33,7 @@ $> base64 -d foo.dat.b64 > foo.dat
 file64 _ '/home/p/foo.dat.b64'. 
 outFile _ '/home/p/foo.dat'.
 rs1 _ file64 asFileEntry readStream.
-rs2 _ fileZip asFileEntry forceWriteStream useBytes.
+rs2 _ outFile asFileEntry forceWriteStream useBytes.
 Base64MimeConverter mimeDecode: rs1 to: rs2.  
 rs1 close. rs2 close.
 ```
