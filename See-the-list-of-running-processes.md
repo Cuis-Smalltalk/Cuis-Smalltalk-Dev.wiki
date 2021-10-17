@@ -1,5 +1,5 @@
 
-* **way-1**. From the GUI you can do `World->Open->Process Browser` and vila', here a list of running processes.
+* **way-1**. From the GUI you can do `World->Open->Process Browser` and voilà, here is the list of running processes.
 
 * **way-2**. From code
 ```smalltalk
