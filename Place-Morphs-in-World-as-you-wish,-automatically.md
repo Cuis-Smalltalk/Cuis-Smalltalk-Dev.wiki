@@ -17,6 +17,18 @@ b1 morphExtentInWorld .    "=> 1188@733 "
 
 The same procedure holds for all other Morphs you would like to move in the World.
 
+**Solution 2** 
+* Bring up the world menu (left click in the background) 
+* Select `Save Image` 
+
+Next time you run Cuis all windows should be in exactly the same position with the same text and everything.
+
+Alternately 
+* Bring up the world menu (left click in the background) 
+* Select `Save Image As...` and give it a descriptive name
+
+Then the next time you run Cuis use that new image instead of the original and all of your windows should be intact.
+
 **TODO**. At the moment I am not able to open and pin automatically the OpenOpenMenu at the 
 top left corner of World. Re-Start testing from here:
 ```smalltalk
