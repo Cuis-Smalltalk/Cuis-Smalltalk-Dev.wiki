@@ -9,7 +9,7 @@ ClBLAQIeAwoAAAAAAEZcOFMAAAAAAAAAAAAAAAAIABgAAAAAAAAAEADtQQAAAAB0ZXN0RGlyL1VU
 ```
 
 ### Encode a file into new file Base64
-* The Linux way of doing such conversion is:
+* The Linux/MacOSX way of doing such conversion is:
 ```bash
 $> base64 foo.dat > foo.dat.b64
 ```
@@ -24,7 +24,7 @@ rs1 close. rs2 close.
 ```
 
 ### Decode a Base64 file into a new file
-* You can do this in Linux with 
+* You can do this in Linux/MacOSX with 
 ```bash
 $> base64 -d foo.dat.b64 > foo.dat 
 ```
