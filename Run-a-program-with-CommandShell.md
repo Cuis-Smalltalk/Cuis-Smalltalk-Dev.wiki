@@ -39,7 +39,7 @@ tmpfs                      186M   24K  186M   1% /run/user/1000
 p _ PipeableOSProcess command: 'df -h'. 
 out _ p output .                 " store the output somewhere, you can do it only once. "
 p processProxy pid.              "=> 112011 "
-p processProxy  exitStatus.      "=> 0 "
+p processProxy exitCode.         "=> 0 "
 out.                             "Ctrl+p, see the output" 
 "=>  
 'Filesystem                          Size  Used Avail Use% Mounted on
