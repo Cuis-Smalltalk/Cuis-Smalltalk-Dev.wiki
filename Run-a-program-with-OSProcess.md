@@ -40,7 +40,7 @@ proc _ UnixProcess forkJob: '/usr/bin/date'
  			      descriptors: {in. out. err.}.
 [proc runState == #complete] whileFalse: [d wait].				
 proc pid.
-oExit _ proc 	exitStatus . 		
+oExit _ proc 	exitCode . 		
 oOut _ out contents. 
 oErr _ err contents. 			
 {in. out. err} do: [ :f | f ifNotNil: [ f close ] ].
@@ -67,7 +67,7 @@ proc _ UnixProcess forkJob: '/usr/bin/bash'
  			      descriptors: {in. out. err.}.
 [proc runState == #complete] whileFalse: [d wait].				
 proc pid.
-oExit _ proc 	exitStatus . 		
+oExit _ proc 	exitCode . 		
 oOut _ out contents. 
 oErr _ err contents. 			
 {in. out. err} do: [ :f | f ifNotNil: [ f close ] ].
@@ -95,7 +95,7 @@ proc _ UnixProcess forkJob: '/usr/bin/bash'
  			      descriptors: {in. out. err.}.
 [proc runState == #complete] whileFalse: [d wait].				
 proc pid.
-oExit _ proc 	exitStatus . 		
+oExit _ proc 	exitCode . 		
 oOut _ out contents. 
 oErr _ err contents. 			
 {in. out. err} do: [ :f | f ifNotNil: [ f close ] ].
