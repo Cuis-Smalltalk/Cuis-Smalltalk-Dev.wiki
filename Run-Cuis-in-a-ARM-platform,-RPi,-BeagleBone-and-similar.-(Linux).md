@@ -11,7 +11,7 @@
   2. You would rightfully try to use as VM **squeak.cog.spur_linux32ARMv6_202003021730.tar.gz**, but this
     is broken unfortunately. I had success using the **latest build**, [here](https://github.com/OpenSmalltalk/opensmalltalk-vm/releases/download/latest-build/squeak.cog.spur_linux32ARMv6.tar.gz).
 
-* Here is a runnability proof ;)
+* Here is a runnability proof:
 
 <img src="https://euriscom.it/data/cuis-cookbook/cuis-running-in-BBB.png" width=80%>
 
