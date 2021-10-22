@@ -11,6 +11,7 @@ if I know that in Linux I can get that info with `df -h`.
   * +/-] It is **synchronous** with your code. This can be good and bad. When this commands end, the commands after it 
 get executed. For the bad part read on. 
   * -] It your program to run takes a long time your Cuis is going to **lock** untill it has finished.
+  * NOTE. This example uses a new interface functions introduced in 2021. 
 
 ```smalltalk
 p _ PipeableOSProcess waitForCommand: 'uname -a ' .
@@ -20,10 +21,9 @@ p outputAndError .   "=> #('Linux deb4 5.10.0-9-amd64 #1 SMP Debian 5.10.70-1 (2
 ```
 
 
-* **Solution-2**. More powerful.
+* **Solution-2**. As before but async
   * +] This way does **not lock** you system
-  * +] You get the **exit code**.
-  * +] Short to type
+  * -] You must check when execution ends yourself
 ```smalltalk
 
 p _ PipeableOSProcess command: 'df -h'. 
