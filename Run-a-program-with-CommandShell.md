@@ -11,22 +11,12 @@ if I know that in Linux I can get that info with `df -h`.
   * +/-] It is **synchronous** with your code. This can be good and bad. When this commands end, the commands after it 
 get executed. For the bad part read on. 
   * -] It your program to run takes a long time your Cuis is going to **lock** untill it has finished.
-  * -] It is not obvious how to get an important piece of information which is the **exit code**.
 
 ```smalltalk
- 
-UnixProcess waitForCommandOutput: 'df -h'. 
-" 'Filesystem                 Size  Used Avail Use% Mounted on
-udev                       906M     0  906M   0% /dev
-tmpfs                      186M  788K  186M   1% /run
-/dev/mapper/vg01--vg-root   38G   16G   21G  43% /
-tmpfs                      930M   24K  930M   1% /dev/shm
-tmpfs                      5.0M     0  5.0M   0% /run/lock
-/dev/sda2                  237M   99M  126M  45% /boot
-/dev/sda1                  511M  8.3M  503M   2% /boot/efi
-tmpfs                      186M   28K  186M   1% /run/user/111
-tmpfs                      186M   24K  186M   1% /run/user/1000
-' "
+p _ PipeableOSProcess waitForCommand: 'uname -a ' .
+p exitCode .         "=>  0 "
+p outputAndError .   "=> #('Linux deb4 5.10.0-9-amd64 #1 SMP Debian 5.10.70-1 (2021-09-30) x86_64 GNU/Linux
+' '') "
 ```
 
 
