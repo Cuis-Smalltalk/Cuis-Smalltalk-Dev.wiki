@@ -112,7 +112,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 * [[How to Read or Write a text file]] (no streams, only strings)
 * [[How to Read or Write a text file with a Stream]]
-* [[Read a file line by line]] . Or any general delimiter
+* [[Read a file line by line]] . Or any general delimiter. --TO-COMPLETE--
 * [[Find the current directory, list it and move in the directory tree]]
 * [[Filename extensions: .txt, .csv, .json ... ]]
 * [[Check things on a pathname. Is there anything? Is it a file? Is it writable? ... ]]
