@@ -40,6 +40,12 @@ Some messages get executed before the other according to very simple rules.
   With a 15'' MacBook I am at the limit of usability but still I can work well.
 * Smalltalk has its own **Scheduler** and **Processes** because it was created to run without an operating system.
 * If you define your own **equality** concept on any Class, redefining method **=**, then you need to define also a congruent **hash** function. *See "Smalltalk by example pg.56" for more info.*. 
+* In general there is **no commutativity** of operators, that is **a * b** is in general different from **b * a** and the reason for this is that the first message STAR is sent to object 'a', the second message STAR sent to obejct 'b'. Nobody ensures the two object classes have the same implementation for the method START, if they have an implementation at all. For example, try this:
+```
+dur _ Duration seconds: 2.
+dur * 2 . 
+2 * dur. 
+```
 
 ## Fail Examples ##
 
