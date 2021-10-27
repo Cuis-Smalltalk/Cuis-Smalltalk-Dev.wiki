@@ -74,7 +74,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Automatically escape a complex string]]
 * [[String formatting with format:]]
 * [[String formatting with printf:]]
-* [[A thousand ways to say new line]]
+* [[A thousand ways to say new line]] . Newline, to text find it fast
 * [[Trim white chars]]
 * [[String joining]]  
 * [[String splitting]]
