@@ -3,7 +3,7 @@
 
 **Solution**. In the week ending 22-Oct-2021 I [NM] tried to use the `StandardFileStream>>upTo:` method. It was a disaster. This method does not do what we want out of the box and it is in the ANSI standard, it is not a good idea to change it. We added a new method to Cuis to cope with this task on 27-Oct. See `StandardFileStream>>upTo:delimiterIsTerminator:`. When `delimiterIsTerminator` is set to `true` the method is perfect for reading log files and makes the task very easy and error free. Please see the test methods in package `BaseImageTests` for further details and comments.
 
-**Example**
+**Example-1**
 ```smalltalk
 
 " . create a file near the Image for tests and put in a fist line "
