@@ -52,7 +52,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[How do I create my own Class with some methods inside it?]]
 * [[What is a package? How do I create, load and unload one?]]
 * [[My project needs to add a method to somebody else Class, how do I do it ?]]
-* [[Traps and pitfalls for polyglot developers]] 
+* [[Traps and pitfalls for polyglot developers]] . If you know more programming languages this page is for you.
 
 == About a general Class and Object ==
 
