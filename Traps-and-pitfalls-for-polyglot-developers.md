@@ -1,11 +1,6 @@
 As a person who know more than one programming language you will certainly fall more then once 
 on these. 
 
-**Code Phylosophy**. In the languages belonging to the C tradition, as Python and at the peak in Perl, you usually write
-some code according to some template (i.e. you peek at a snippet from a book or a Web page) then you adapt it, when it looks good, you try it out and hope the 
-interpreter/compiler will not complain and understand what you mean. Forget about it! Smalltalk it is not
-like that. As in Lisp, when you type in your code you know exactly how the 
-Smalltalk core is going to read it, the rules are trivial. 
 
 * **In vivo dev**. Most of the time you will be modifying a running program. This is the extreme opposite of what
 you do in C and Perl. It is possible to achieve something similar if you run at least 2  threads in Ruby and Python.
@@ -14,13 +9,18 @@ a developer platform, not a programming language.
 
 * **My language is my world**. Take this Wittengstein quote very seriously. Smalltalk is similar to Lisp. It is a world
 in itself where Strings, Numbers, Windows etc. are fully recognized citizens. Your task is to extend this world in such a
-way that new beings will be recognized, and that is totally on your application. You can define Points2D, Line2D, etc. and
+way that new beings will be recognized, and that is totally on your application. You can define Point2D, Line2D, etc. and
 you will end up building a 2D Cad program. You define User, Account, Balance, etc. and you may end up writing a bank application.
 
 * **In your world you are God**. Like Ruby and Lisp and differently from Python, if you want to extend or modify the predefined
 behavior of, say, the String object, you are allowed to do it: fast and easy. You can do the most crazy things to the 
 base system, redefine what `=` means for Strings ? You can! But beware, the base system can stop working if you act unwisely.
 
+* **Be the Evaluator**. In the languages belonging to the C tradition, as Python and at the peak in Perl, you usually write
+some code according to some template (i.e. you peek at a snippet from a book or a Web page) then you adapt it, when it looks good, you try it out and hope the 
+interpreter/compiler will not complain and understand what you mean. Forget about it! Smalltalk it is not
+like that. As in Lisp, when you type in your code you know exactly how the 
+Smalltalk core is going to read it, the rules are trivial. 
 
 * `2 + 3 * 4` here is `20` not `14`. Parsing rules here are simpler than algebra, same kind of messages are 
 executed strictly left to right. `+` and `*` are what we call *binary messages*, they have no special treatment 
