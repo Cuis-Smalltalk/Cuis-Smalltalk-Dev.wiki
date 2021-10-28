@@ -82,7 +82,13 @@ tmp.       "=> 60 "
 #(1 2 3) collect: [:el | 2 * el ] .      "=> #(2 4 6) "
 ```
 
-### ...
+### remove. all elements from a list if they satisfy a property
+```smalltalk
+se _ Set new. 
+se add: 1.
+se add: 2. 
+se removeAllSuchThat: [:x | x == 2] . 
+```
 
 ### TODO Return the list of all indexes of elements satisfying a property 
 
