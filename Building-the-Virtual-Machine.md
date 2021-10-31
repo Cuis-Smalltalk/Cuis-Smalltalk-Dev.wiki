@@ -37,7 +37,7 @@ $> ./opensmalltalk-vm/products/sqcogspur64linuxht/squeak Cuis-Smalltalk-Dev/Cuis
 ## Case-3. Windows 
 
 ## Case-4. OpenBSD
-## Case-4-1. OpenBSD Intel 64bit, Smalltalk Cog Supr 64
+### Case-4-1. OpenBSD Intel 64bit, Smalltalk Cog Supr 64
 * Up to now i failed 
 * Tested in OpenBSD 7.0
 * It is necessary to install `bash` or rewrite the scripts that use it
