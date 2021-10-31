@@ -35,7 +35,24 @@ $> ./opensmalltalk-vm/products/sqcogspur64linuxht/squeak Cuis-Smalltalk-Dev/Cuis
 
 ## Case-3. Windows 
 
-## Case-4. *BSD
+## Case-4. OpenBSD
+## Case-4-1. OpenBSD Intel 64bit, Smalltalk Cog Supr 64
+* Up to now i failed 
+* Tested in OpenBSD 7.0
+* It is necessary to install `bash` or rewrite the scripts that use it
+```bash
+root $> pkg_add bash
+```
+* The procedure **could** be the same listed in 'Linux Intel 64bit, Smalltalk Cog Supr 64' because
+in the **mvm** script there is a special case just for `OpenBSD`.
+* **mvm** runs end exits with error code zero
+* **PROBLEM**. I get this error message when I try to run the VM with an image
+```
+Could not allocate JIT memory: not supported
+```
+
+
+
 
 
 
