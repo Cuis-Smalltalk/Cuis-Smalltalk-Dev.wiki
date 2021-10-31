@@ -8,6 +8,7 @@
 # Case-1. Linux 
 
 ## Case-1-1. Linux Intel 64bit, Smalltalk Cog Supr 64
+* Tested working on Debian 11 on 31-Oct-2021. Cloned latest VM and Cuis. 
 * You may want to read this, [HowToBuild](https://github.com/OpenSmalltalk/opensmalltalk-vm/blob/Cog/building/linux64x64/HowToBuild)
 * The naked procedure I used is this one, but you may need to install libraries in your system
 ```bash
