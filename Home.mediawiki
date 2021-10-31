@@ -203,6 +203,7 @@ your latest application.
 * [[ Application. Show contours in an image ]]
 
 = Virtual Machine=
+* [[Building the Virtual Machine]] 
 * Building the [[VectorGraphcis plugin]]
 
 = Applications built on Cuis =
