@@ -1,5 +1,6 @@
 
 ## Before you start
+* **ATTENTION**, If you have issues building the VM, in general, you should ask help in the VM mailing list! 
 * You should read, also a fast read, this document, just to have an idea. [Opensmalltalk README](https://github.com/OpenSmalltalk/opensmalltalk-vm/blob/Cog/README.md)
 * The procedure to build the VM depends on several factors as the hardware you are running on, the operating system, and
   last but not least the kind of VM you want to build (if this is not clear start from the first dot and do the readings).
