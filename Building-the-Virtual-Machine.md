@@ -14,8 +14,10 @@
 $> cd /home/p/prog/cuis-project
 $> git clone https://github.com/OpenSmalltalk/opensmalltalk-vm.git
 $> cd opensmalltalk-vm
+# . to run the first time the repository is cloned
+$> ./scripts/updateSCCSVersions 
 # . choosing this directory determines the kind of VM you will be building
-$> cd linux64x64/squeak.cog.spur/build
+$> cd build/linux64x64/squeak.cog.spur/build
 # . take a look at the list of plugins that will be built 
 $> less plugins.int
 $> less plugins.ext
