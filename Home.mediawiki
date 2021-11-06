@@ -205,6 +205,7 @@ your latest application.
 = Virtual Machine=
 * [[Building the Virtual Machine]] 
 * Building the [[VectorGraphcis plugin]]
+* [[Choosing between FFI and plugin]]
 
 = Applications built on Cuis =
 * [[DrGeo]] 
