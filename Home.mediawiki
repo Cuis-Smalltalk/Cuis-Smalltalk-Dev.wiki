@@ -211,12 +211,11 @@ your latest application.
 * [[DrGeo]] 
 
 = Essays =
-Essais are longer documents that explore a subject in a level of depth greater
-to a cookbook recipe. 
-* Any author feel free to add their title here. Please sign the 
-essay with your name, possibly also in the title. Ex. *Explore the compiler by Mr.J.White*.
-* The eassay is your little book, I [NM] am not going to modify your text. 
-* We may find a better and standard position for this documents in the future.
-* [[Understanding Cuis FFI]]
+* Essays are documents that explore a subject in a level of depth greater than a typical cookbook recipe. 
+* Any author feel free to add their title here. Please sign the essay with your name, possibly also in the title. Ex. *Understanding the random number generator by Mr.J.White*.
+* The essay is your little book, I [NM] am not going to modify your text. 
+* We may find a better and standard position for this kind documents in the future.
+== List of essays == 
+* [[Understanding FFI by.XXX.]] This eassay ... is about ... 
 
 
