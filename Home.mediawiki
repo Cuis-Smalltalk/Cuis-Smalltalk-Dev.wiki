@@ -211,6 +211,12 @@ your latest application.
 * [[DrGeo]] 
 
 = Essays =
+Essais are longer documents that explore a subject in a level of depth greater
+to a cookbook recipe. 
+* Any author feel free to add their title here. Please sign the 
+essay with your name, possibly also in the title. Ex. *Explore the compiler by Mr.J.White*.
+* The eassay is your little book, I [NM] am not going to modify your text. 
+* We may find a better and standard position for this documents in the future.
 * [[Understanding Cuis FFI]]
 
 
