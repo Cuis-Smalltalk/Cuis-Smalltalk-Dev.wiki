@@ -11,6 +11,8 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * **Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles. 
 * **Exercises**. Authors are invited to leave a set of exercises at the end of  each page. Where it makes sense.
 
+
+
 = Install, start up... Cuis and its environment = 
 
 == Installation and start up ==
@@ -217,5 +219,14 @@ your latest application.
 * We may find a better and standard position for this kind documents in the future.
 == List of essays == 
 * [[Understanding FFI by.XXX.]] This eassay ... is about ... 
+
+= TODO =
+
+These are reminders for [NM] about things to do in the Cookbook
+
+* Page about ';' -- '::' -- 'yourself'.
+* Video about creation of a minimal GUI
+* Video about creation of a minimal application, runnable from Linux command line
+* Video about creation of a minimal application, runnable from Windows GUI
 
 
