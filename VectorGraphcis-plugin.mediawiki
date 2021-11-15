@@ -1,4 +1,14 @@
-It does require background in building with C & Linux tools
+The good news is that the VectorEnginePlugin has been merged into the standard OpenSmalltalk build.
+
+To check if you have it, in a Workspace
+```smalltalk
+Feature require: 'SVG'.
+VectorEngineWithPlugin isPluginAvailable."--> true "
+```
+
+=== BUILDING - Historical Instructions ===
+
+Building the VectorEnginePlugin plugin does require background in building with C & Linux tools
 
 Until the VectorEnginePlugin is merged into the OpenSmalltalk release, you can build it if you build a Squeak VM.
 
