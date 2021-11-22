@@ -229,5 +229,6 @@ These are reminders for [NM] about things to do in the Cookbook
 * Video about creation of a minimal GUI
 * Video about creation of a minimal application, runnable from Linux command line
 * Video about creation of a minimal application, runnable from Windows GUI
-
+* Video about making Tests, and discovering how to use existing classes with them
+* Video-or-page about variables, especially class variables
 
