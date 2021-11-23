@@ -11,11 +11,11 @@ For all of them, the block parameter receives a stream on the file contents, and
 
 Let's see how these work in an example.
 
-## Problem 1
+### Problem
 
 Write data to a file in Comma Separated Values (CSV) form.
 
-## Solution
+### Solution
 
 Use *writeStreamDo:* to create a file, obtain a stream and use the stream api to write to the file:
 
@@ -44,11 +44,11 @@ bar,44
 baz,64
 ```
 
-## Problem 2
+### Problem
 
 Read the data back from our CSV file.
 
-## Solution
+### Solution
 
 Use *readStreamDo:* method to obtain a read stream on the file:
 
