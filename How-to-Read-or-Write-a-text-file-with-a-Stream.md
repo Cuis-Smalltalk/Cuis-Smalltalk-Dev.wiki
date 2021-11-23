@@ -1,5 +1,3 @@
-# Accessing files via a stream
-
 *FileEntry* class has four high-level methods for accessing a file using a stream:
 
 - *readStreamDo: aBlock* : read from file using a stream.
