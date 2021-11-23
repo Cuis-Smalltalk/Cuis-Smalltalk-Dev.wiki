@@ -113,6 +113,9 @@ Here are all the things that are totally unknown for anybody who never programme
 
 == Files and directories ==
 
+You should keep in mind that Smalltalk uses files but it is not based on files. I copy here
+part of a *Juan* mail to mailing list: "... The essential idea you need to be aware of when learning about all this is that Smalltalk uses files, but it is not file-based. What this means is that all the tools in the Smalltalk image (with the only exception of FileList and FileContentsBrowser) are NOT showing files, but **live objects**. The way them relate to files is usually not really important ...".
+
 * [[How to Read or Write a text file]] (no streams, only strings)
 * [[How to Read or Write a text file with a Stream]]
 * [[Read a file line by line]] . Or any general delimiter. 
