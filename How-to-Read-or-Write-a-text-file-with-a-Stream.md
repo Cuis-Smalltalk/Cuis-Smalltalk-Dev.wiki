@@ -56,7 +56,7 @@ Use *readStreamDo:* method to obtain a read stream on the file:
 
 data _ OrderedCollection new.
 
-'/home/marian/src/Cuis/test.csv' asFileEntry
+'data.csv' asFileEntry
 	readStreamDo: [:fileStream |
 		[fileStream atEnd] whileFalse: [ |line|
 			line _ fileStream nextLine.
