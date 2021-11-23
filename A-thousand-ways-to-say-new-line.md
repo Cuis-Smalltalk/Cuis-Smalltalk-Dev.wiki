@@ -10,6 +10,14 @@
 * ```'hello ' format: {Character lf. } .```
 * ```'hello \n' printf: {}.```
 
+### Using streams
+
+Use the #newLine message on streams:
+
+```Smalltalk
+String streamContents: [:s | s nextPutAll: 'hello'; newLine]
+```
+
 ### Let's see how our system encodes newlines characters 
 
 
