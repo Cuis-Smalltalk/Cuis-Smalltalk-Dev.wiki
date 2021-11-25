@@ -8,6 +8,10 @@ not a *FileEntry*, the file is not created, just a name for it.
 ('/tmp' asDirectoryEntry ) nextNameFor: 'stdout' extension: 'txt'.        "=>  'stdout.001.txt' "
 ```
 
+**Solution 2**. Use `#assureExistence` on the `FileEntry` or `DirectoryEntry`.
 
+```smalltalk
+'/tmp/stdout.001.txt' asFileEntry assureExistence.`"=>  /tmp/stdout.001.txt"
+```
 --------
 Dr. Nicola Mingotti first wrote this page on 20-Sep-2021. Tested in Cuis5.0-4834.image. 
