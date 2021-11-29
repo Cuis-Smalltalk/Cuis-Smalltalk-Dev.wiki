@@ -1,6 +1,7 @@
 **Problem**. Having to deal with a configuration file to run Cuis is a bit boring. It is easier if the configuration is embedded in the startup script. 
 
 ### Best solution found
+* **CAVEAT**. This works only in *Linux* and other *Unix* like systems. In *Windows* probably only if you have *Cygwin* or something equivalent.
 * This code comes from a BeableBone-AI, which is an ARM and uses a 32-bit image, **remember to adapt** at least the last line of the script.
 * There are a few nice things with this approach:
   * In comparison to the standard strategy of defining an **.st** for the the Smalltalk code and an **.sh** script to lunch Cuis, you define only one file which contains both the Smalltalk and the Shell code. Which is really cool because like that all your Cuis script logic is inside the runnable script itself.
