@@ -1,6 +1,6 @@
 **Problem**. You need to split a string into different parts. For example you may split a long text into lines or split the fields of a CSV line into records. You are probably looking around for something called **split**; it will not work, read on.
 
-**Solution**. The easiest fix is to use send aString a **findTokens:** message. It is just an unusual name for something most of programming languages call *split*. The following example show how to use **findTokens:** and its cousin **findTokens:keep:**.
+**Solution**. The easiest fix is to use send aString a **findTokens:** message. It is just an unusual name for something most of programming languages call *split*. The following example shows how to use **findTokens:** and its cousin **findTokens:keep:**.
 ```
 'hello world' findTokens: ' '.  " an OrderedCollection('hello' 'world') "
 'hello       world' findTokens: ' '.  " an OrderedCollection('hello' 'world') "
