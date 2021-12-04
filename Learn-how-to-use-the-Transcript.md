@@ -8,13 +8,17 @@ Let's go step by step:
 Transcript log: 'Hello world!'.
 ```
 and voilà, you get your output in the Transcript window.
-* Now, there are a few problems, try to load some larger text, say the first 2000 digits of Pi. you get this:
-XXX PIC 
+* Now, there are a few **problems**, try to load some larger text, for example the Wikipedia page for **Verona**
+```
+Feature require: 'WebClient'.
+url _ 'https://en.wikipedia.org/wiki/Verona'.
+Transcript show:  (WebClient httpGet: url) content. 
+```
 this is really not what you were looking for.
-* Besides the missing **wrapping**, the Transcript by default also misses **history** and you can't **copy** chunk of text from it. Would that be useful? Try to parse a webpage content then you will be convinved it is really important to be able to see properly long strings.
+* Besides the missing **wrapping**, the Transcript by default also misses **history** and you can't **copy** chunk of text from it. You may not even have **newlines** represented. Would that be useful? 
 * Here is the solution, just RightClick inside the *Transcript* and select **Workspace with contents**. That will open a Window where there is the same text available in the Transcript but the text behaves as you expect: line wrap, history, newlines.
 * **Why** then the Transcript behaves this way it does ?
-* Keeping the **Transcript** and the **Workspace - Trscript Contents** both open try to run this snippet in your Workspace
+* Keeping the **Transcript** and the **Workspace - Trscript Contents** both open try to run this snippet in your Workspace:
 ```
 1 to: 10 do: [ :i | i print. (Delay forSeconds: 0.2) wait ]
 ```
