@@ -11,4 +11,10 @@ XXX
 XXX PIC 
 this is really not what you were looking for.
 * Besides the missing **wrapping**, the Transcript by default also misses **history** and you can't **copy** chunk of text from it. Would that be useful? Try to parse a webpage content then you will be convinved it is really important to be able to see properly long strings.
-* Here is the solution, just click 
+* Here is the solution, just RightClick inside the *Transcript* and select **Workspace with contents**. That will open a Window where there is the same text available in the Transcript but the text behaves as you expect: line wrap, history, newlines.
+* **Why** then the Transcript behaves this way it does ?
+* Keeping the **Transcript** and the **Workspace - Trscript Contents** both open try to run this snippet in your Workspace
+```
+1 to: 10 do: [ :i | i print. (Delay forSeconds: 0.2) wait ]
+```
+* You will notice that in **Transcript** numbers appear immediately after *print* message is sent, in **Workspace - Trscript Contents** they appear where the whole loop is over. This because the latest is a Morphic Windows and get updated only after your snippet is over, since your snippet is running in the Morphic process. **Transcript** is not implemented in Morphic so it can print stuff even when you hanged the World, for any reason. Therefore we can conclude the *Transcript* is made to debug stuff but, to be lean and fast, it does not sport some of the niceties we are used to. 
