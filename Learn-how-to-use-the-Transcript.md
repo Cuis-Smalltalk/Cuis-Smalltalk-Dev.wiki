@@ -2,16 +2,16 @@ Let's go step by step:
 
 *   What is the most frequent command you ever type in a typical programming language? **printf** or one of its equivalent like **print**, **cout**, **format**, **puts**, **console.log** etc. Sure they are. It is the only (canonical) way you can get debug info while your program is running.
 *   In Smalltalk, you can survive for a while without the **print** because Smalltalk lets you live-inspect and modify your objects (data structures) and code, while the code itself is running; often this provides much better view on the data than a brutal _print_. But in the end, you will need to print out long strings sooner or later and the inspector/explorer will not help you there.
-*   What is the **equivalent of print** in Cuis-Smalltalk ? Well, you open a **Transcript** window with WorldClick -> Open -> Transcript, and then, from the Workspace you type: 
+*   What is the **equivalent of print** in Cuis-Smalltalk ? Well, you open a **Transcript** window with WorldClick -> Open -> Transcript, and then, from the Workspace you type:
 
-```
+```smalltalk
 Transcript log: 'Hello world!'.
 ```
 
-*    and voilà, you get your output in the Transcript window.
+*   and voilà, you get your output in the Transcript window.
 *   Now, there are a few **problems**, try to load some larger text, for example the Wikipedia page for **Verona**
 
-```
+```smalltalk
 Feature require: 'WebClient'.
 url _ 'https://en.wikipedia.org/wiki/Verona'.
 Transcript show:  (WebClient httpGet: url) content. 
@@ -23,7 +23,7 @@ Transcript show:  (WebClient httpGet: url) content.
 *   **Why** then the Transcript behaves this way it does ?
 *   Keeping the **Transcript** and the **Workspace - Trscript Contents** both open try to run this snippet in your Workspace:
 
-```
+```smalltalk
 1 to: 10 do: [ :i | i print. (Delay forSeconds: 0.2) wait ]
 ```
 
