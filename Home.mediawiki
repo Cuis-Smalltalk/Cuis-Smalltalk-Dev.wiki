@@ -231,6 +231,9 @@ your latest application.
 These are reminders for [NM] about things to do in the Cookbook
 
 * Page about ';' -- '::' -- 'yourself'.
+* Video about installation of Cuis, not so easy the first time
+* Video about updating Cuis, not obvious
+* Video about using the Transcript efficiently
 * Video about creation of a minimal GUI
 * Video about creation of a minimal application, runnable from Linux command line
 * Video about creation of a minimal application, runnable from Windows GUI
