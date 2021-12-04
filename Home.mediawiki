@@ -12,8 +12,6 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * **Exercises**. Authors are invited to leave a set of exercises at the end of  each page. Where it makes sense.
 
 
-= [[The Cuis Cookbook]] = 
-
 = Install, start up... Cuis and its environment = 
 
 == Installation and start up ==
