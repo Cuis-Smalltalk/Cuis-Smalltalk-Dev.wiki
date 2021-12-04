@@ -9,7 +9,7 @@ Transcript log: 'Hello world!'.
 ```
 
 *   and voilà, you get your output in the Transcript window.
-*   Now, there are a few **problems**, try to load some larger text, for example the Wikipedia page for **Verona**
+*   Now, there are a few **problems**, try to load some larger text, for example the Wikipedia page for **Verona** ...
 
 ```smalltalk
 Feature require: 'WebClient'.
@@ -17,7 +17,7 @@ url _ 'https://en.wikipedia.org/wiki/Verona'.
 Transcript show:  (WebClient httpGet: url) content. 
 ```
 
-*   this is really not what you were looking for.
+*   ... what you see in the Transcript is probably not what you were expecting.
 *   Besides the missing **wrapping**, the Transcript by default also misses **history** and you can't **copy** chunk of text from it. You may not even have **newlines** represented. Would that be useful?
 *   Here is the solution, just RightClick inside the _Transcript_ and select **Workspace with contents**. That will open a Window where there is the same text available in the Transcript but the text behaves as you expect: line wrap, history, newlines.
 *   **Why** then the Transcript behaves this way it does ?
@@ -38,3 +38,5 @@ Transcript logsToFile.                "returns boolean"
 Transcript logsToFile: aBoolean.
 Transcript filename.                   "=> transcript.txt'
 ```
+
+*   **NOTE.** Transcript is quite an interesting Class per se, if you go to read it in the Browser you will see it has zero code in the instance side. All of the behavior is in the class side.
