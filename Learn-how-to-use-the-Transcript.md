@@ -24,7 +24,17 @@ Transcript show:  (WebClient httpGet: url) content.
 *   Keeping the **Transcript** and the **Workspace - Trscript Contents** both open try to run this snippet in your Workspace:
 
 ```smalltalk
-1 to: 10 do: [ :i | i print. (Delay forSeconds: 0.2) wait ]
+1 to: 10 do: [ :i | i print. (Delay forSeconds: 0.2) wait ].
 ```
 
 *   You will notice that in **Transcript** numbers appear immediately after _print_ message is sent, in **Workspace - Transcript Contents** they appear where the whole loop is over. This because _Workspace - Transcript Contents_ is a _Morphic_ Window and gets updated only after your snippet execution is over, since your snippet is running in the _World Morphic_ process. **Transcript** is not implemented in _Morphic_ so it can print stuff even when you hanged the whole _World_, for any reason. Therefore we can conclude the _Transcript_ is made to debug stuff but also and preeminently, to be lean, fast and resilient, it does not sport some of the niceties we are used to.
+*   There is a way to let Transcript **log to a file** in your system. As of today 04-dec-2021 you can log to **stdout** or to a file named _transcript.txt_. Here follows the protocol :
+
+```smalltalk
+Transcript logsToStdout.              "returns boolean"
+Transcript logsToStdout: aBoolean.
+
+Transcript logsToFile.                "returns boolean"
+Transcript logsToFile: aBoolean.
+Transcript filename.                   "=> transcript.txt'
+```
