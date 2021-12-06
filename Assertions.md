@@ -5,7 +5,7 @@
 'a' assert: (1 = 2).       " this opens a debugger "
 ```
 
-*   Open now your Browser and go to check the assert is defined as an **Object** method.
+*   Open now your Browser and go to check that assert is defined as an **Object** method.
 *   You will often find assert sent to **self**, don't break the tradition if you don't have a very good reason.
 
 ```smalltalk
