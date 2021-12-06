@@ -6,8 +6,8 @@ Regex is large subject. For the moment I am going to put here just a list of exa
 Feature require: 'Regex'.
 ```
 
-*   Important, **matchesRegex** tries to match a full string, if you want to scan for a substring use **scan**.
-*   Does the string match a regex? 
+*   Important, **matchesRegex** tries to match a full string, if you want to scan for a substring use **search: .**
+*   Does the string match a regex?
 
 ```smalltalk
 'hello123' matchesRegex: 'he'.     " => false "
