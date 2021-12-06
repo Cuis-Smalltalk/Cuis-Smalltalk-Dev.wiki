@@ -42,7 +42,7 @@ Feature require: 'Regex'.
 " => 'AB cd AB' "
 ```
 
-*   Grouping in regex
+*   **Grouping** in regex
 
 ```smalltalk
 str _ 'Today is 05-Aug, it is about 09:34, and we are near Verona. ' . 
