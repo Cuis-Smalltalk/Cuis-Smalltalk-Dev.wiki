@@ -6,7 +6,7 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 
 * The content of this Wiki is **open**, in the sense that every article is **independent** and may be written by a different author. 
 
-* The CuisCookBook main developement has been moved on a separate repository to let [NM] try the most wild experiments in order to make the writing experience as sooth as possible. He can't ensure the tool he is using will be tolerant to user written markdown. The old release has been kept for reference [here](old-cuis-cookbook.md).
+* The CuisCookBook main developement has been moved on a separate repository to let [NM] try the most wild experiments in order to make the writing experience as sooth as possible. He can't ensure the tools he is trying will be tolerant to human written markdown. Here is a reference to [[CuisCookbook-old-main-page]].
 
 * Authors are invited to **sign** their document, at the end. Maybe to write also the date and the Cuis image the precedure was tested on.
 * Being all this **experimental** Nicola asks you not to change the chapter structure nor the articles order. This will be changed by Nicola or Hilaire, or Ken and whoever may want to do it, but let's agree about it in the mailing list. Chaos lurks behind the corner.
