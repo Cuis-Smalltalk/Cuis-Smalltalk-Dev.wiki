@@ -6,7 +6,7 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 
 * The content of this Wiki is <b>open</b>, in the sense that every article is <b>independent</b> and may be written by a different author. 
 
-* <b>The Cuis CookBook</b> <u>main developement has been moved</u> on a separate repository: <a href="https://github.com/nmingotti/The-Cuis-CookBook/wiki">here</a>  to let [NM] try the most wild experiments in order to make the writing experience as smooth as possible. He can't ensure the tools he is trying will be tolerant to human written markdown nor that they will be fixed in time. Here is a reference to [[CuisCookbook-old-main-page]].
+* <b>The Cuis CookBook</b> <u>main development has been moved</u>  <a href="https://github.com/nmingotti/The-Cuis-CookBook/wiki">HERE</a> to let [NM] try the most wild experiments in order to achieve the smoothest possible writing experience. He can't ensure the tools he is trying out will be tolerant to human written markdown nor that they will remain fixed in time. Here is a reference to [[CuisCookbook-old-main-page]].
 
 * [[Building the Virtual Machine]] 
 
