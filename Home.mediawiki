@@ -210,6 +210,12 @@ your latest application.
 * [[ Application. Convert a color image to black and white ]]
 * [[ Application. Show contours in an image ]]
 
+= The compiler =
+This notes are taken reading the wonderful document XXXX by XX
+* [[The Cuis scanner]]. 
+* [[The Cuis parser]].
+* [[See the compiled code]]. 
+
 = Virtual Machine=
 * [[Building the Virtual Machine]] 
 * Building the [[VectorGraphcis plugin]]
