@@ -211,7 +211,7 @@ your latest application.
 * [[ Application. Show contours in an image ]]
 
 = The compiler =
-This notes are taken reading the wonderful document XXXX by XX
+This notes are taken reading the wonderful document *The HitcHiker's guide to the Smalltalk Compiler* by *Vassili Bykov*, (here)[https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/HitchHikersCompiler.md].
 * [[The Cuis scanner]]. 
 * [[The Cuis parser]].
 * [[See the compiled code]]. 
