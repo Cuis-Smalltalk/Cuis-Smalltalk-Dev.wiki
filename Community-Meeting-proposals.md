@@ -1,0 +1,1 @@
+* [New continuous integration settings(CI) based on GitHub Actions](https://lists.cuis.st/mailman/archives/cuis-dev/2021-December/004587.html), Gastón Caruso
