@@ -1,6 +1,6 @@
 = Welcome to the Cuis-Smalltalk-Dev wiki!= 
 
-For a gentle and structured introduction to Cuis-Smalltalk, you should visit its [https://github.com/Cuis-Smalltalk/Learning-Cuis Learning-Cuis] web page and/or read [https://github.com/Cuis-Smalltalk/TheCuisBook The Cuis Book].
+
 
 * [[Community Meeting proposals]]
 
