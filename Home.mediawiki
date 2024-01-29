@@ -1,9 +1,7 @@
 = Welcome to the Cuis-Smalltalk-Dev wiki!= 
 
-
-
 * [[Community Meeting proposals]]
-
+* [[Wikipedia Cuis Entry]]
 
 
 == List of essays == 
