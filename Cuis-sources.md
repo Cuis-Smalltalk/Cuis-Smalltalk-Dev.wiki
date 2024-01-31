@@ -1,7 +1,7 @@
 Feel free to add references, articles, publications,  on Cuis. We will use them for sourcing in the Wikipedia article.
 
 * L. Notarfrancesco (2022), https://openreview.net/pdf?id=oIozVmVool, "Arrows: a Computer Algebra System in Smalltalk"
-* L. Caniglia, J Burroni (2022), https://openreview.net/pdf?id=oIozVmVool, "On Possible Extensions to the Smalltalk Syntax"
+* L. Caniglia, J Burroni (2022), https://openreview.net/pdf?id=oPQBinIjBt, "On Possible Extensions to the Smalltalk Syntax"
 * J. Vuletich (2022), https://openreview.net/pdf?id=c93fukpVINA, "Unicode support in Cuis Smalltalk"
 * M. De Sousa, A. Felisatti (2022), http://gestion.dc.uba.ar/media/academic/grade/thesis/Tesis-LiveTypingCollections-DeSousa-Felisatti.pdf "Anotación automática de tipos para colecciones en ambientes dinámicos"
 * F. Balboa (2022), http://gestion.dc.uba.ar/media/academic/grade/thesis/Informe_de_Tesis_-_Fernando_Balboa.pdf, "Implementación de refactorings automáticos en lenguajes con LiveTyping"
