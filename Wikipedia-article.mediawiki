@@ -208,7 +208,6 @@ The Cuis visual display is currently evolving toward scalable vector graphs with
 
 == References ==
 <!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
-N. Mingotti (2022), [https://nmingotti.medium.com/the-reasons-why-i-chose-cuis-smalltalk-d64ac9f201be "The reasons why I chose Cuis-Smalltalk"]
 
 
 <br />
