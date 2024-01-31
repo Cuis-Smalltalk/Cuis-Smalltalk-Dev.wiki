@@ -1,5 +1,11 @@
 Feel free to add references, articles, publications,  on Cuis. We will use them for sourcing in the Wikipedia article.
 
+* L. Notarfrancesco (2023), https://openreview.net/pdf?id=oIozVmVool, "Arrows: a Computer Algebra System in Smalltalk"
+* J. Vuletich (2023), https://openreview.net/pdf?id=c93fukpVINA, "Unicode support in Cuis Smalltalk"
+* M. De Sousa, A. Felisatti (2022), http://gestion.dc.uba.ar/media/academic/grade/thesis/Tesis-LiveTypingCollections-DeSousa-Felisatti.pdf "Anotación automática de tipos para colecciones en ambientes dinámicos"
+* F. Balboa (2022), http://gestion.dc.uba.ar/media/academic/grade/thesis/Informe_de_Tesis_-_Fernando_Balboa.pdf, "Implementación de refactorings automáticos en lenguajes con LiveTyping"
+* G. Fuentes (2022), http://gestion.dc.uba.ar/media/academic/grade/thesis/tesis-gfuentes.pdf, "Análisis de la evolución del aprendizaje y uso de TDD"
+* D. Mason (2022), https://ceur-ws.org/Vol-3325/regular2.pdf, "Design Principles for a High-Performance Smalltalk"
 *  N. Mingotti (2022), https://nmingotti.medium.com/the-reasons-why-i-chose-cuis-smalltalk-d64ac9f201be, "The reasons why I chose Cuis-Smalltalk"
 * C. Béra (2016), http://www.esug.org/data/ESUG2016/IWST/Papers/IWST_2016_paper_13.pdf, "A low Overhead Per Object Write Barrier for Smalltalk"
 * J. Vuletich (2013), https://www.researchgate.net/publication/267152327_Prefiltering_Antialiasing_for_General_Vector_Graphics "Prefiltering Antialiasing for General Vector Graphics" -------(comment by Juan: I don't think this is relevant here, as it doesn't name Cuis at all)
