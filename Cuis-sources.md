@@ -7,5 +7,8 @@ Feel free to add references, articles, publications,  on Cuis. We will use them 
 * G. Fuentes (2022), http://gestion.dc.uba.ar/media/academic/grade/thesis/tesis-gfuentes.pdf, "Análisis de la evolución del aprendizaje y uso de TDD"
 * D. Mason (2022), https://ceur-ws.org/Vol-3325/regular2.pdf, "Design Principles for a High-Performance Smalltalk"
 *  N. Mingotti (2022), https://nmingotti.medium.com/the-reasons-why-i-chose-cuis-smalltalk-d64ac9f201be, "The reasons why I chose Cuis-Smalltalk"
+* N. Garbezza (2021), https://ri.conicet.gov.ar/bitstream/handle/11336/207451/CONICET_Digital_Nro.fe560d06-55f4-49e5-b4d6-35186e6e858a_B.pdf?sequence=2&isAllowed=y, "MEJORANDO EL AMBIENTE DE PROGRAMACIÓN CUIS SMALLTALK CON REFACTORINGS ESENCIALES"
+* N. Garbezza (2020), https://ngarbezza.com.ar/proyectos/NahuelGarbezza-SeminarioFinal-LicenciaturaEnInformatica-UNQ-2020.12.14.pdf, "Mejorando el ambiente de programación Cuis Smalltalk con refactorings esenciales"
+* H. Wilkinson (2019), https://dl.acm.org/doi/10.1145/3328433.3328443 "VM support for live typing: automatic type annotation for dynamically typed languages"
 * C. Béra (2016), http://www.esug.org/data/ESUG2016/IWST/Papers/IWST_2016_paper_13.pdf, "A low Overhead Per Object Write Barrier for Smalltalk"
 * J. Vuletich (2013), https://www.researchgate.net/publication/267152327_Prefiltering_Antialiasing_for_General_Vector_Graphics "Prefiltering Antialiasing for General Vector Graphics" -------(comment by Juan: I don't think this is relevant here, as it doesn't name Cuis at all)
