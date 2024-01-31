@@ -2,7 +2,7 @@ Here the body of the article for Cuis Wikipedia entry. We collect the sources el
 
 ----
 
-Cuis-Smalltalk -- Cuis in the remaining of the article -- is a free [[Smalltalk]] whose main objectives are to provide state of the art vector graphics and to remain understandable to human. Complexity puts a limit to the level of understanding of the system a person might reach, and therefore limits the things that can be done with it. Reduction of complexity is an ideal which was enshrined in Design Principles Behind Smalltalk [2] and is featured as one of the main objective of the Cuis community.
+Cuis-Smalltalk -- Cuis in the remaining of the article -- is a free [[Smalltalk]] whose main objectives are to provide state of the art vector graphics and to remain understandable to human. Complexity puts a limit to the level of understanding of the system a person might reach, and therefore limits the things that can be done with it. Reduction of complexity is an ideal which was enshrined in Design Principles Behind Smalltalk and is featured as one of the main objective of the Cuis community.
 
 == Overview ==
 
