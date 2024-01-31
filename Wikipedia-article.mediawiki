@@ -7,7 +7,7 @@ Cuis-Smalltalk -- Cuis in the remaining of the article -- is a free [[Smalltalk]
 == Overview ==
 
 First version of Cuis was released in 2004 by Juan Vuletich. It was based on a forked version of Squeak 3.7 
-development image with several major changes : to make the IDE more comprehensible[1] and to remove legacy frameworks rarely used in development. The effort resulted in version Cuis 1.0 (2007) with 599 classes compared to 2321 classes in Squeak 3.8. This version also included high quality font rendering based on the Cuis' Vector Graphics framework
+development image with several major changes: to make the IDE more comprehensible and to remove legacy frameworks rarely used in software development. The effort resulted in version Cuis 1.0 (2007) with 599 classes compared to 2321 classes in Squeak 3.8. This version also included high quality font rendering based on the Cuis' Vector Graphics framework.
 
 == Key featrues ==
 
