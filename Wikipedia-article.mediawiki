@@ -24,7 +24,7 @@ development image with several major changes : to make the IDE more comprehensib
 
 ----
 
-# Ken's initial article
+== Ken's initial article ==
 
 {{AFC submission|t||ts=20200210232523|u=MikeFillmore|ns=118|demo=}}<!-- Important, do not remove this line before article has been created. -->
 
@@ -65,7 +65,7 @@ development image with several major changes : to make the IDE more comprehensib
 }}
 '''Cuis''' is an [[open source]] dialect of the [[programming language]] [[Smalltalk]].  It shares its cross-platform [[virtual machine]] with [[Squeak]], [[Pharo]], and [[NewSpeak]].  Cuis programs produced on one platform run on all major [[Operating System]] and [[CPU]] architectures.
 
-== Introduction ==
+=== Introduction ===
 Cuis began as a project to reduce the size of the Squeak 3.7 development image to make the IDE more comprehensible<ref>[https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/CuisHistory.md "A short history of Cuis"]</ref>. Complexity puts a limit to the level of understanding of the system a person might reach, and therefore limits the things that can be done with it. Reduction of complexity is an ideal which was enshrined in ''Design Principles Behind Smalltalk'' <ref> [http://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html "Design Principles Behind Smalltalk"] </ref>.
 
 The invocation to reduce complexity has led to a continual pruning of code in the base development image even as more features are added.  This pervasive influence has led over time to a significant divergence from siblings [[Squeak]] and [[Pharo]], a measure of which is the number of classes in the base development image.  
@@ -157,7 +157,7 @@ Cuis shares advanced [[Garbage collection (computer science)|garbage collector]]
 Cuis is used for satellite image processing <ref>[https://news.squeak.org/2017/05/24/satellogic-hyperspectral-cameras-geometric-and-spectral-processing-software-written-in-cuis-smalltalk "Satellogic hyperspectral cameras geometric and spectral processing software written in Cuis Smalltalk"]</ref>.
 The Cuis visual display is currently evolving toward scalable vector graphs with subpixel rendering <ref>[https://www.researchgate.net/publication/267152327_Prefiltering_Antialiasing_for_General_Vector_Graphics "Prefiltering Antialiasing for General Vector Graphics"]</ref> 
 
-== History ==
+=== History ===
 {| class="wikitable" style="margin-left: 1em;"
 !Version
 !Release date
@@ -189,12 +189,12 @@ The Cuis visual display is currently evolving toward scalable vector graphs with
 |}
 <ref>[https://cuis-smalltalk.org/CuisReleaseNotes.html "Cuis Release Notes"]</ref>
 
-== See also ==
+=== See also ===
 
 * {{cite journal|date=August 1981|title=Special Issue on Smalltalk|url=https://archive.org/details/byte-magazine-1981-08|journal=[[Byte (magazine)|Byte]]|publisher=McGraw-Hill|volume=6|issue=8|access-date=2013-10-18}}
 ** {{cite journal|last=Ingalls|first=Dan|author-link=Dan Ingalls|date=August 1981|title=Design Principles Behind Smalltalk|url=https://archive.org/stream/byte-magazine-1981-08/1981_08_BYTE_06-08_Smalltalk#page/n299/mode/2up|journal=[[Byte (magazine)|Byte]]|publisher=McGraw-Hill|volume=6|issue=8|access-date=2011-11-11}}
 
-== External links ==
+=== External links ===
 
 * [http://stephane.ducasse.free.fr/FreeBooks.html Free Online Smalltalk Books]
 * [https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev Cuis Smalltalk Development]
@@ -206,7 +206,7 @@ The Cuis visual display is currently evolving toward scalable vector graphs with
 {{Smalltalk programming language}}
 
 
-== References ==
+=== References ===
 <!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
 
 
