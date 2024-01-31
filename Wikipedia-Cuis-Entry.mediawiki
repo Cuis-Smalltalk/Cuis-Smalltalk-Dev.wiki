@@ -1,3 +1,5 @@
+DRAFT, to copy to [[Wikipedia article]]
+
 {{AFC submission|t||ts=20200210232523|u=MikeFillmore|ns=118|demo=}}<!-- Important, do not remove this line before article has been created. -->
 
 {{Use mdy dates|date = January 2020}}
