@@ -1,6 +1,12 @@
 = Welcome to the Cuis-Smalltalk-Dev wiki!= 
 
-* [[Wikipedia Cuis Entry]]
+== Wikipedia Cuis article ==
+We collect here the data for a good Wikipedia article presenting Cuis. It must come with good references, related to Smalltalk, but more importantly to Cuis-Smalltalk.
+
+* [[Wikipedia article]]
+* [[Cuis sources]]. Only articles, publications explicitly citing Cuis
+* [[Other references]], including Smalltalk and other sources
+
 
 
 
