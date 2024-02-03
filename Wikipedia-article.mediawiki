@@ -11,6 +11,15 @@ development image with several major changes: to make the IDE more comprehensibl
 
 == Key featrues ==
 
+=== Human understandable ===
+
+=== Packaging ===
+
+=== Morph 3 ===
+
+=== Vector Graphics ===
+
+
 == A vehicle to explore new ideas ==
 
 === Programming Language ===
