@@ -208,6 +208,10 @@ The Cuis visual display is currently evolving toward scalable vector graphs with
 |Cuis 5.0
 |November 11, 2016
 |Support original and new 32 bit and 64 bit object image formats; TrueType Fonts; Scalable Graphic Containment Rendering
+_
+|Cuis 6.0
+|December 31, 2021
+|VectorGraphics Engine; Morphic Refactor; Unicode text (UTF-8)
 |}
 <ref>[https://cuis-smalltalk.org/CuisReleaseNotes.html "Cuis Release Notes"]</ref>
 
