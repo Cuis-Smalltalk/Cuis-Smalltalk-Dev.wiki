@@ -127,12 +127,24 @@ The number of classes is obtained by evaluating '''Smalltalk allClasses size''' 
 |Pharo 6.0 (6388 Classes)
 |-
 |Cuis 5.0 (480 Classes)
-|
+|Squeak 5.3 (2737 Classes)
 |Pharo 7.0 (7867 Classes)
+|-
+|Cuis 6.0 (579 Classes)
+|Squeak 6.0 (2832 Classes)
+|Pharo 8.0 (9084 Classes)
+|-
+|Cuis 6.3 (677 Classes)
+|
+|Pharo 9.0 (10670 Classes)
 |-
 |
 |
-|Pharo 8.0 (9084 Classes)
+|Pharo 10.0 (9690 Classes)
+|-
+|
+|
+|Pharo 11.0 (9986 Classes)
 |}
 
 Cuis uses external version control systems. <ref>{{cite book
