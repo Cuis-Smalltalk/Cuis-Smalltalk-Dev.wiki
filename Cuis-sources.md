@@ -15,4 +15,4 @@ Feel free to add references, articles, publications,  on Cuis. We will use them 
 * C. Béra (2016), http://www.esug.org/data/ESUG2016/IWST/Papers/IWST_2016_paper_13.pdf, "A low Overhead Per Object Write Barrier for Smalltalk"
 * J. Vuletich (2013), https://www.researchgate.net/publication/267152327_Prefiltering_Antialiasing_for_General_Vector_Graphics "Prefiltering Antialiasing for General Vector Graphics" -------(comment by Juan: I don't think this is relevant here, as it doesn't name Cuis at all)
 * H. Fernandes with K. Dickey & J. Vuletich (2020), https://www.researchgate.net/publication/356567787_The_Cuis_Book, "The Cuis Book"
-* H. Fernandes with K. Dickey & J. Vuletich (2020) https://cuis-smalltalk.github.io/TheCuisBook, Historical-Context.html, "Historical Context (The Cuis Book)"
+* H. Fernandes with K. Dickey & J. Vuletich (2020) https://cuis-smalltalk.github.io/TheCuisBook/Historical-Context.html, "Historical Context (The Cuis Book)"
