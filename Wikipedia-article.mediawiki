@@ -13,12 +13,12 @@ development image with several major changes: to make the IDE more comprehensibl
 
 === Human understandable ===
 
-As a programming environment, language and libraries of classes, Cuis pretends to encourage personal media literacy (source on media literacy and/or dynamic media needed). It presents itself as ''a system to serve the creative spirit'' and ''be entirely comprehensible to a single individual'' with ''every component accessible to the user'' and ''in a meaningful way for observation and manipulation'' (Design principles behind Smalltalk, Cuis Book Historical Context 
+As a programming environment, language and libraries of classes, Cuis aspires to encourage personal media literacy (source on media literacy and/or dynamic media needed). It presents itself as ''a system to serve the creative spirit'' and ''be entirely comprehensible to a single individual'' with ''every component accessible to the user'' and ''in a meaningful way for observation and manipulation'' (Design principles behind Smalltalk, Cuis Book Historical Context 
 sources).
 
 To achieve these goals, Cuis features:
 
-* a small kernel Smalltalk (~ 600 classes)
+* a small kernel Smalltalk (~ 700 classes)
 * meta programming capabilities (source)
 * a set of tools to explore object: halo, inspector, explorer, debugger, workspace
 * live programming (source)
