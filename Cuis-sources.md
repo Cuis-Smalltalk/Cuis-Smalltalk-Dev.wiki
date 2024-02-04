@@ -16,3 +16,4 @@ Feel free to add references, articles, publications,  on Cuis. We will use them 
 * J. Vuletich (2013), https://www.researchgate.net/publication/267152327_Prefiltering_Antialiasing_for_General_Vector_Graphics "Prefiltering Antialiasing for General Vector Graphics" -------(comment by Juan: I don't think this is relevant here, as it doesn't name Cuis at all)
 * H. Fernandes with K. Dickey & J. Vuletich (2020), https://www.researchgate.net/publication/356567787_The_Cuis_Book, "The Cuis Book"
 * H. Fernandes with K. Dickey & J. Vuletich (2020) https://cuis-smalltalk.github.io/TheCuisBook/Historical-Context.html, "Historical Context (The Cuis Book)"
+* J. Vuletich, https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/CuisHistory.md, "A Short History of Cuis"
