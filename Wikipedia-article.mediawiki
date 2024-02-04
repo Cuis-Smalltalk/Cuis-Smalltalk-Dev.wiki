@@ -13,6 +13,11 @@ development image with several major changes: to make the IDE more comprehensibl
 
 === Human understandable ===
 
+As a programming environment, language and libraries of classes, Cuis aims is to encourage personal media literacy (source on media literacy and/or dynamic media needed). It presents itself as ''a system to serve the creative spirit'' and ''be entirely comprehensible to a single individual'' with ''every component accessible to the user'' and ''in a meaningful way for observation and manipulation'' (Design principles behind Smalltalk, Cuis Book Historical Context 
+sources).
+
+
+
 === Packaging ===
 
 === Morph 3 ===
