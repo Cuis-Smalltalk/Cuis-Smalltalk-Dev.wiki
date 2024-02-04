@@ -9,13 +9,22 @@ Cuis-Smalltalk -- Cuis in the remaining of the article -- is a free [[Smalltalk]
 First version of Cuis was released in 2004 by Juan Vuletich. It was based on a forked version of Squeak 3.7 
 development image with several major changes: to make the IDE more comprehensible and to remove legacy frameworks rarely used in software development. The effort resulted in version Cuis 1.0 (2007) with 599 classes compared to 2321 classes in Squeak 3.8. This version also included high quality font rendering based on the Cuis' Vector Graphics framework.
 
-== Key featrues ==
+== Key features ==
 
 === Human understandable ===
 
-As a programming environment, language and libraries of classes, Cuis aims is to encourage personal media literacy (source on media literacy and/or dynamic media needed). It presents itself as ''a system to serve the creative spirit'' and ''be entirely comprehensible to a single individual'' with ''every component accessible to the user'' and ''in a meaningful way for observation and manipulation'' (Design principles behind Smalltalk, Cuis Book Historical Context 
+As a programming environment, language and libraries of classes, Cuis pretends to encourage personal media literacy (source on media literacy and/or dynamic media needed). It presents itself as ''a system to serve the creative spirit'' and ''be entirely comprehensible to a single individual'' with ''every component accessible to the user'' and ''in a meaningful way for observation and manipulation'' (Design principles behind Smalltalk, Cuis Book Historical Context 
 sources).
 
+To achieve these goals, Cuis features:
+
+* a small kernel Smalltalk (~ 600 classes)
+* meta programming capabilities (source)
+* a set of tools to explore object: halo, inspector, explorer, debugger, workspace
+* live programming (source)
+* a library of packages to extend the system capabilities (source)
+
+(screenshot with a graphic component, its surrounding halo, inspector, browser on its class)
 
 
 === Packaging ===
