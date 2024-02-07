@@ -17,3 +17,4 @@ Feel free to add references, articles, publications,  on Cuis. We will use them 
 * H. Fernandes with K. Dickey & J. Vuletich (2020), https://www.researchgate.net/publication/356567787_The_Cuis_Book, "The Cuis Book"
 * H. Fernandes with K. Dickey & J. Vuletich (2020) https://cuis-smalltalk.github.io/TheCuisBook/Historical-Context.html, "Historical Context (The Cuis Book)"
 * J. Vuletich, https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/CuisHistory.md, "A Short History of Cuis"
+* Eliot Miranda, Clément Béra, Elisa Gonzalez Boix, and Dan Ingalls. 2018. Two decades of smalltalk VM development: live VM development through simulation tools. In Proceedings of the 10th ACM SIGPLAN International Workshop on Virtual Machines and Intermediate Languages (VMIL 2018). Association for Computing Machinery, New York, NY, USA, 57–66. https://doi.org/10.1145/3281287.3281295 _only a single mention of Cuis_
