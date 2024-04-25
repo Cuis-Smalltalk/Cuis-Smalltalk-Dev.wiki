@@ -1,4 +1,4 @@
-These are suggestion to help the Cuis-Smalltalk community.
+These are suggestions to help the Cuis-Smalltalk community, and have fun while you do it.
 
 # Beginner level
 * Read the Cuis book. Understand every detail. Do every exercise. Suggest corrections and improvements.
