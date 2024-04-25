@@ -18,7 +18,7 @@ These are suggestions to help the Cuis-Smalltalk community, and have fun while y
 * Take the SVG package and turn it into and end user Vector Graphics designer application. Like a baby Inkscape.
 * Review and update Sound and MIDI. Build a small music instrument.
 * Build something like the old PhotoSqueak based on Cuis ImageProcessing package.
-* Implement new GUI widgets for Cuis. A dropdown list, for instance. Or a multi column l
+* Implement new GUI widgets for Cuis. A dropdown list, for instance. Or a multi column list.
 * Find a way to assess and describe which community packages work with each Cuis release (6.2, 6.3)
 * Review and clean or update as needed the packages included in the main repo
 * Check and correct or eliminate CorePackages.pck.st and AllPackages.pck.st
