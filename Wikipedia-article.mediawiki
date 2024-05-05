@@ -28,6 +28,11 @@ To achieve these goals, Cuis features:
 
 
 === Packaging ===
+The Cuis packaging system does not depend on any specif [[Concurrent Versions System]]. The source code of a typical Cuis application or library all fit in a single source file with the extension .pck.st. Although it is possible to split it in several packages.
+
+Each package comes with a version number and a list of dependent packages and version numbers. To install a given package, Cuis is instructed by the Smalltalk code <code>Feature require: 'Cuis-NeoCSV'</code>, the dependents package will be searched and installed as well. It is also possible to install a package from the File List graphic tool.
+
+The Feature require: instruction may be inserted in user defined method for package installation on the fly.
 
 === Morph 3 ===
 
