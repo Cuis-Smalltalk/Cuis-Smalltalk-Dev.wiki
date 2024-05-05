@@ -5,3 +5,22 @@ The idea is to have a list of topics suggested by the community then during the 
 
 The meeting duration is from 30 min to 60 min and video recorded for later use.
 
+
+##  Managing code exception
+
+## You don't lose your work
+
+Pulling the plug on your computer or setting Smalltalk to `nil` is not something one recovers from in most other IDEs.
+
+Having a ChangeSet is all well and good, but when and how do you use it?
+
+What is the difference between a fileout and a change set?  When to use packages/changesets/fileouts?
+
+What about changing the shape (ivars) of the class?  How does this work?  What checks are in place?  What breaks things?
+
+How does one, in general, manage change?  What should one be aware of as one write code?
+
+What about repeatedly going back to an old image during "catastrophic debugging?"
+
+
+I find I under utilize ChangeSets, but when I need them, I really, really need them! 
