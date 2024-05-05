@@ -7,6 +7,7 @@ The meeting duration is from 30 min to 60 min and video recorded for later use.
 
 
 ##  Managing code exception
+[Discussion on this topic](https://lists.cuis.st/mailman/archives/cuis-dev/2024-April/008660.html)
 
 ## You don't lose your work
 Pulling the plug on your computer or setting Smalltalk to `nil` is not something one recovers from in most other IDEs.
