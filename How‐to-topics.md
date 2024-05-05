@@ -9,7 +9,6 @@ The meeting duration is from 30 min to 60 min and video recorded for later use.
 ##  Managing code exception
 
 ## You don't lose your work
-
 Pulling the plug on your computer or setting Smalltalk to `nil` is not something one recovers from in most other IDEs.
 
 Having a ChangeSet is all well and good, but when and how do you use it?
