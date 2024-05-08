@@ -25,3 +25,10 @@ What about repeatedly going back to an old image during "catastrophic debugging?
 
 
 I find I under utilize ChangeSets, but when I need them, I really, really need them! 
+
+## Halos and End User Apps
+Is there a *canonical* way to suppress the mouse button 3 action of showing a morph's halo? I am writing an application for end users – my lawyer – and I don't want her to open inspectors or explorers.
+
+Of course I know how to hack it, but I suppose others may have that problem, too.
+
+Therefore everyone should use the same solution.
