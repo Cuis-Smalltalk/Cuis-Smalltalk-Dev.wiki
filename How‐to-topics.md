@@ -27,7 +27,12 @@ How does one, in general, manage change?  What should one be aware of as one wri
 What about repeatedly going back to an old image during "catastrophic debugging?"
 
 
-I find I under utilize ChangeSets, but when I need them, I really, really need them! 
+I find I under utilize ChangeSets, but when I need them, I really, really need them!
+
+### A couple of questions
+I don't think we talked about the emergency evaluator, any tips on how to use it?
+
+fileOut arbitrary stuff from the command line? Is it a viable option as a last resource?
 
 ## Halos and End User Apps
 Is there a *canonical* way to suppress the mouse button 3 action of showing a morph's halo? I am writing an application for end users – my lawyer – and I don't want her to open inspectors or explorers.
