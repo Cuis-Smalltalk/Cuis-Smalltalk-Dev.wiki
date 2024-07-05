@@ -14,6 +14,8 @@ The meeting duration is from 30 min to 60 min and video recorded for later use.
 * [Documentation](http://www.lirmm.fr/~dony/postscript/exc-EHCOS11.pdf)
 
 ## You don't lose your work
+**-Partially DONE**. Visit http://cuis.st/community
+
 Pulling the plug on your computer or setting Smalltalk to `nil` is not something one recovers from in most other IDEs.
 
 Having a ChangeSet is all well and good, but when and how do you use it?
