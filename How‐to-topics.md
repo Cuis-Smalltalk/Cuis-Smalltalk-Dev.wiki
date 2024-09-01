@@ -6,7 +6,7 @@ The idea is to have a list of topics suggested by the community then during the 
 The meeting duration is from 30 min to 60 min and video recorded for later use.
 
 ## Involve University
-* How will get university and engineering schools involved in teaching Cuis-Smalltalk? 
+* How to get university and engineering schools involved in teaching Cuis-Smalltalk? 
 * How to have students involved in very precisely delimited projects in the Cuis community?
 
 ##  Managing code exception
