@@ -13,6 +13,9 @@ The meeting duration is from 30 min to 60 min and video recorded for later use.
 * [Discussion on this topic](https://lists.cuis.st/mailman/archives/cuis-dev/2024-April/008660.html)
 * [Documentation](http://www.lirmm.fr/~dony/postscript/exc-EHCOS11.pdf)
 
+## Persistence as Object
+What are the options to save/load a tree of Cuis objects to a file?
+
 ## You don't lose your work
 **-Partially DONE**. Visit http://cuis.st/community
 
