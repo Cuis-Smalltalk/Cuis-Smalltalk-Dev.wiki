@@ -13,7 +13,7 @@ Wether you are experiencing an error, an unexpected behaviour, or just a doubt, 
 Either pass the `-u` option or use one of the `runCuis...` shell scripts, or do it by hand via the menu, or by evaluating `ChangeSet installNewUpdates`.
 
 ### Built-in Cuis Help
-If you cannot find what you are looking for by the usual means, e.g. browsers, debuggers, searches; just in case, review some of the built-in help: World menu -> Help.
+If you cannot find what you are looking for by the usual means, i.e. browsers, debuggers, searches; just in case, review some of the built-in help: World menu -> Help.
 #### The Terse Guide to Cuis
 #### Class comment browser (currently broken)
 #### Useful expressions
