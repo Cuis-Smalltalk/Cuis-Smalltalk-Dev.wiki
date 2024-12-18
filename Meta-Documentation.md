@@ -1,0 +1,59 @@
+# A systematic self-help guide to look for particular information about anything related to Cuis Smalltalk
+
+_Nota bene: I am writing this guide for [myself](https://github/stormwatch) but I believe it will also help others. The main goal is for us, cuisers, to be able to find information faster, and relieve us from the burden of repeating ourselves. A secondary goal is to amend, remove or emphasise discrepancies, inaccuracies and redundancy._
+
+_I am writing in the wiki in the hope that this document can be improved by others, and maybe at some point, moved to some place in the main documentation or to the web site._
+
+## Cuis itself
+
+### Use the latest version
+Wether you are experiencing an error, an unexpected behaviour, or just a doubt, try to look first within the latest development source code, or at least within the latest release. An easy way to achieve this is to run [clonePackageRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/clonePackageRepos.sh) or [pullAllRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/pullAllRepos.sh).
+
+### Ensure that the latest changes are applied in the image
+Either pass the `-u` option or use one of the `runCuis...` shell scripts, or do it by hand via the menu, or by evaluating `ChangeSet installNewUpdates`.
+
+### Built-in Cuis Help
+If you cannot find what you are looking for by the usual means, e.g. browsers, debuggers, searches; just in case, review some of the built-in help: World menu -> Help.
+#### The Terse Guide to Cuis
+#### Class comment browser (currently broken)
+#### Useful expressions
+#### VM Statistics
+#### Space left
+
+### Erudite “books”
+
+## GitHub
+Include `org:Cuis-Smalltalk` with your search terms to look within the whole GitHub organization. If you need to filter further, read GitHub's help page on searching. E.g. to search only in markdown files, include `org:Cuis-Smalltalk AND language:Markdown`.
+
+Alternatively use ripgrep or grep if you prefer to search within your local copy.
+
+### The [Documentation directory](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/tree/master/Documentation) in the Git repository
+This is the main project documentation, according to the official web site.
+
+GitHub filter: `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev path:/^Documentation\//`.  
+
+### Cuis [Wiki](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/wiki/) at GitHub
+GitHub filter: Include `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev` with your search terms. Then click on the “wiki” results link.
+
+### Learning Cuis
+GitHub filter: `repo:Cuis-Smalltalk/Learning-Cuis`.
+
+### [The Cuis Cookbook](https://github.com/nmingotti/The-Cuis-CookBook/wiki)
+GitHub filter: `repo:nmingotti/The-Cuis-CookBook`.
+Dr. Nicola Mingotti's recipes:
+>A programming language cookbook is something like StackOverflow, without the digging part and the try&pray experience. For a gentle and structured introduction to Cuis-Smalltalk, you should start with the The Cuis Book and Learning-Cuis more about this on the [References](https://github.com/nmingotti/The-Cuis-CookBook/wiki/References).
+
+## Mailing List Archives
+Include: `site:cuis.st OR site:jvuletich.org` in your Google Seach query. Alternatively use `site:https://lists.cuis.st/mailman/archives/cuis-dev/ OR http://jvuletich.org/pipermail/cuis_jvuletich.org/` if you want to only search the mailing list archives instead of whole sites.
+
+## Community [meetings archive](https://cuis.st/community#meetings-archive)
+### Check the [YouTube playlist](https://www.youtube.com/playlist?list=PL8jfzXKiS6Xin_VUpK_QaUn_MGH2S-oPd)
+### Also check [Cuisme's videos](https://www.youtube.com/@cuisme2986/videos) and inform any discrepancies
+
+## The Cuis Book
+GitHub filter: `repo:Cuis-Smalltalk/TheCuisBook`.
+
+## Official web site [documentation page](https://cuis.st/documentation)
+This is listed last because we assume we have already read it, but sometimes something may slip from our memory.
+
+## Ask a question in the mailing list
