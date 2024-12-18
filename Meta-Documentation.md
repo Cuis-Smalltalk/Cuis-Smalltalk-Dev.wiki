@@ -1,13 +1,13 @@
 # A systematic self-help guide to look for particular information about anything related to Cuis Smalltalk
 
-_Nota bene: I am writing this guide for [myself](https://github/stormwatch) but I believe it will also help others. The main goal is for us, cuisers, to be able to find information faster, and relieve us from the burden of repeating ourselves. A secondary goal is to amend, remove or emphasise discrepancies, inaccuracies and redundancy._
+_Nota bene: I am writing this guide for [myself](https://github/stormwatch), but I believe it will also help others. The main goal is for us, cuisers, to be able to find information faster, and relieve us from the burden of repeating ourselves. A secondary goal is to amend, remove or emphasise discrepancies, inaccuracies and redundancy._
 
 _I am writing in the wiki in the hope that this document can be improved by others, and maybe at some point, moved to some place in the main documentation or to the web site._
 
 ## Cuis itself
 
 ### Use the latest version
-Wether you are experiencing an error, an unexpected behaviour, or just a doubt, try to look first within the latest development version, or at least within the latest release. An easy way to achieve this is to run [clonePackageRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/clonePackageRepos.sh) or [pullAllRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/pullAllRepos.sh).
+Whether you are experiencing an error, an unexpected behaviour, or just a doubt, try to look first within the latest development version, or at least within the latest release. An easy way to achieve this is to run [clonePackageRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/clonePackageRepos.sh) or [pullAllRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/pullAllRepos.sh).
 
 ### Ensure that the latest changes are applied in the image
 Either pass the `-u` option or use one of the `runCuis...` shell scripts, or do it by hand via the menu, or by evaluating `ChangeSet installNewUpdates`.
@@ -59,6 +59,8 @@ This is listed last because we assume we have already read it, but sometimes som
 ## Other YouTube content
 
 ### TODO: Add tutorials
+
+[Mark Volkmann's blog pages](https://mvolkmann.github.io/blog/topics/#/blog/smalltalk/01-quick-introduction/)
 
 ### FAST YouTube channel
 [Fundación Argentina de Smalltalk](https://www.fast.org.ar) keeps its [YouTube channel](https://www.youtube.com/@FASTFoundation) updated. This includes the yearly Smalltalks conference, workshops, meetings, etc. Many things directly related to Cuis Smalltalk.
