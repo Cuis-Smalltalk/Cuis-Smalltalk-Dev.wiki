@@ -7,7 +7,7 @@ _I am writing in the wiki in the hope that this document can be improved by othe
 ## Cuis itself
 
 ### Use the latest version
-Wether you are experiencing an error, an unexpected behaviour, or just a doubt, try to look first within the latest development source code, or at least within the latest release. An easy way to achieve this is to run [clonePackageRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/clonePackageRepos.sh) or [pullAllRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/pullAllRepos.sh).
+Wether you are experiencing an error, an unexpected behaviour, or just a doubt, try to look first within the latest development version, or at least within the latest release. An easy way to achieve this is to run [clonePackageRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/clonePackageRepos.sh) or [pullAllRepos.sh](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/pullAllRepos.sh).
 
 ### Ensure that the latest changes are applied in the image
 Either pass the `-u` option or use one of the `runCuis...` shell scripts, or do it by hand via the menu, or by evaluating `ChangeSet installNewUpdates`.
