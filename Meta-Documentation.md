@@ -48,12 +48,19 @@ Include: `site:cuis.st OR site:jvuletich.org` in your Google Seach query. Altern
 
 ## Community [meetings archive](https://cuis.st/community#meetings-archive)
 ### Check the [YouTube playlist](https://www.youtube.com/playlist?list=PL8jfzXKiS6Xin_VUpK_QaUn_MGH2S-oPd)
-### Also check [Cuisme's videos](https://www.youtube.com/@cuisme2986/videos) and inform any discrepancies
+### Also check [Cuisme's videos](https://www.youtube.com/@cuisme2986/videos) and inform any discrepancies  
 
 ## The Cuis Book
 GitHub filter: `repo:Cuis-Smalltalk/TheCuisBook`.
 
 ## Official web site [documentation page](https://cuis.st/documentation)
 This is listed last because we assume we have already read it, but sometimes something may slip from our memory.
+
+## Other YouTube content
+
+### TODO: Add tutorials
+
+### FAST YouTube channel
+[Fundación Argentina de Smalltalk](https://www.fast.org.ar) keeps its [YouTube channel](https://www.youtube.com/@FASTFoundation) updated. This includes the yearly Smalltalks conference, workshops, meetings, etc. Many things directly related to Cuis Smalltalk.
 
 ## Ask a question in the mailing list
