@@ -23,7 +23,7 @@ If you cannot find what you are looking for by the usual means, i.e. browsers, d
 ### Erudite “books”
 
 ## GitHub
-Include `org:Cuis-Smalltalk` with your search terms to look within the whole GitHub organization. If you need to filter further, read GitHub's help page on searching. E.g. to search only in markdown files, include `org:Cuis-Smalltalk AND language:Markdown`.
+Include `org:Cuis-Smalltalk` with your search terms to look within the whole GitHub organization. If you need to narrow it down, read GitHub's help page on searching. E.g. to search only in markdown files, include `org:Cuis-Smalltalk AND language:Markdown`. If you need to widen it up, just include something like `Smalltalk AND Cuis`.
 
 Alternatively use ripgrep or grep if you prefer to search within your local copy.
 
