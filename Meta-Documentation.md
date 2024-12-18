@@ -32,11 +32,11 @@ This is the main project documentation, according to the official web site.
 
 GitHub filter: `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev path:/^Documentation\//`.  
 
-### Cuis [Wiki](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/wiki/) at GitHub
-GitHub filter: Include `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev` with your search terms. Then click on the “wiki” results link.
-
 ### Learning Cuis
 GitHub filter: `repo:Cuis-Smalltalk/Learning-Cuis`.
+
+### Cuis [Wiki](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/wiki/) at GitHub
+GitHub filter: Include `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev` with your search terms. Then click on the “wiki” results link.
 
 ### [The Cuis Cookbook](https://github.com/nmingotti/The-Cuis-CookBook/wiki)
 GitHub filter: `repo:nmingotti/The-Cuis-CookBook`.
