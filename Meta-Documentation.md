@@ -60,9 +60,12 @@ This is listed last because we assume we have already read it, but sometimes som
 
 ### TODO: Add tutorials
 
-[Mark Volkmann's blog pages](https://mvolkmann.github.io/blog/topics/#/blog/smalltalk/01-quick-introduction/)
-
 ### FAST YouTube channel
 [Fundación Argentina de Smalltalk](https://www.fast.org.ar) keeps its [YouTube channel](https://www.youtube.com/@FASTFoundation) updated. This includes the yearly Smalltalks conference, workshops, meetings, etc. Many things directly related to Cuis Smalltalk.
+
+## Mark Volkmann's blog pages
+Mark wrote a series blog posts on Smalltalk with a focus on Cuis, the starting point is [Quick Introduction to Smalltalk](https://mvolkmann.github.io/blog/topics/#/blog/smalltalk/01-quick-introduction/) but there are many more separated by topic.
+
+Github filter: `repo:mvolkmann/blog path:/^src\/smalltalk\//` 
 
 ## Ask a question in the mailing list
