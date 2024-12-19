@@ -1,4 +1,4 @@
-# A self-help guide to look for particular information about anything related to Cuis Smalltalk in a systematic fashion
+# A self-help guide to look for particular information about anything related to Cuis Smalltalk in a more or less systematic fashion
 
 _Nota bene: I am writing this guide for [myself](https://github/stormwatch), but I believe it will also help others. The main goal is for us, cuisers, to be able to find information faster, and relieve us from the burden of repeating ourselves. A secondary goal is to amend, remove or emphasise discrepancies, inaccuracies and redundancy._
 
