@@ -56,7 +56,10 @@ GitHub filter: `repo:Cuis-Smalltalk/TheCuisBook`.
 ## Official web site [documentation page](https://cuis.st/documentation)
 This is listed last because we assume we have already read it, but sometimes something may slip from our memory.
 
-## Other YouTube content
+## Other video content
+
+### Aprendiendo Smalltalk en época del COVID-19
+A series of [Eleven videos](https://www.youtube.com/live/blj7itWxk2Y?si=kHP4x5TATSOgDh7M) in Spanish by Hernán Wilkinson. From the very basics to the internals of the VM. Uses Cuis almost exclusively, and a little of Gemstone/S
 
 ### TODO: Add tutorials
 
