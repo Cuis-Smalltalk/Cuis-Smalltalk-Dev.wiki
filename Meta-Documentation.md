@@ -20,6 +20,9 @@ If you cannot find what you are looking for by the usual means, i.e. browsers, d
 #### VM Statistics
 #### Space left
 
+### Require Tests
+Some Packages include tests but usually Cuis maintainers keep them separate in a sibling package. Even the base image! They are often a great starting point when you need to figure how something works, or why something doesn't.
+
 ### Erudite “books”
 
 ## GitHub
