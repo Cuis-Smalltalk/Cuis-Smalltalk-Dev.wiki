@@ -57,6 +57,7 @@ Include: `site:cuis.st OR site:jvuletich.org` in your Google Seach query. Altern
 
 ## The Cuis Smalltalk Book
 GitHub filter: `repo:Cuis-Smalltalk/TheCuisBook`.
+[The Cuis Smalltalk Book](https://cuis-smalltalk.github.io/TheCuisBook/) is sort of finished in structure and scope, but a work in progress in another. It gets updated and amended frequently, so maybe what you're looking for was added since the last time you've checked.
 
 ## Official web site [documentation page](https://cuis.st/documentation)
 This is listed last because we assume we have already read it, but sometimes something may slip from our memory.
