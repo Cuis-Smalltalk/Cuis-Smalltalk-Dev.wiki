@@ -76,4 +76,5 @@ Mark wrote a series blog posts on Smalltalk with a focus on Cuis, the starting p
 
 Github filter: `repo:mvolkmann/blog path:/^src\/smalltalk\//` 
 
-## Ask a question in the mailing list
+## Write to the [mailing list](mailto:cuis-dev@lists.cuis.st)
+After conducting your research, don't hesitate to ask your questions and/or share your insights with the community.
