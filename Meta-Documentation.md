@@ -2,6 +2,8 @@
 
 _Nota bene: I am writing this guide for [myself](https://github/stormwatch), but I believe it will also help others. The main goal is for us, cuisers, to be able to find information faster, and relieve us from the burden of repeating ourselves. A secondary goal is to amend, remove or emphasise discrepancies, inaccuracies and redundancy._
 
+_The order in which resources appear matter, and is based on what I'd do if I remembered every one of them. If you believe that anyone is misplaced just move it to wherever you think fits best, but please add a note in the “edit message” dialog box, below._
+
 _I am writing in the wiki in the hope that this document can be improved by others, and maybe at some point, moved to some place in the main documentation or to the web site. On the other hand its use case overlaps with [How can I make X: Learn to fish in Smalltalk](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-can-I-make-X-%3F-Learn-to-fish-in-Smalltalk). The difference is that this document is more focused on listing resources_
 
 ## Cuis itself
