@@ -42,13 +42,13 @@ GitHub filter: `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev path:/^Documentation\//`.
 ### Learning Cuis
 GitHub filter: `repo:Cuis-Smalltalk/Learning-Cuis`.
 
-### Cuis [Wiki](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/wiki/) at GitHub
-GitHub filter: Include `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev` with your search terms. Then click on the “wiki” results link.
-
 ### [The Cuis Cookbook](https://github.com/nmingotti/The-Cuis-CookBook/wiki)
 GitHub filter: `repo:nmingotti/The-Cuis-CookBook`.
 Dr. Nicola Mingotti's recipes:
 >A programming language cookbook is something like StackOverflow, without the digging part and the try&pray experience. For a gentle and structured introduction to Cuis-Smalltalk, you should start with the The Cuis Book and Learning-Cuis more about this on the [References](https://github.com/nmingotti/The-Cuis-CookBook/wiki/References).
+
+### Cuis [Wiki](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/wiki/) at GitHub
+GitHub filter: Include `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev` with your search terms. Then click on the “wiki” results link.
 
 ## Mailing List Archives
 Include: `site:cuis.st OR site:jvuletich.org` in your Google Seach query. Alternatively use `site:https://lists.cuis.st/mailman/archives/cuis-dev/ OR http://jvuletich.org/pipermail/cuis_jvuletich.org/` if you want to only search the mailing list archives instead of whole sites.
