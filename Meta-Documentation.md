@@ -50,8 +50,26 @@ Dr. Nicola Mingotti's recipes:
 ### Cuis [Wiki](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/wiki/) at GitHub
 GitHub filter: Include `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev` with your search terms. Then click on the “wiki” results link.
 
-## Mailing List Archives
+## Mailing Lists
+
+### Mailing Lists Archives
+
+#### From May 2012 until December 2015
+The original mailing list was called _Cuis_ and its archive is still hosted at [jvuletich.org](https://jvuletich.org/pipermail/cuis_jvuletich.org/). It run from May 2012 until December 2015, but it kept receiving occasional messages until June 2020.
+
+#### From December 2015 to April 2019
+The original mailing list moved to _Cuis-dev_ at cuis-smalltalk.org due to technical issues. The archives of this list seem lost, but Juan Vuletich uploaded [a backup of his e-mail inbox](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/MailList/cuis-dev_cuis-smalltalk.org.txt.zip) spanning from May 2016 until July 2020.
+
+#### Since April 2019
+
+Current active mailing list hosted at [cuis.st](https://lists.cuis.st/mailman/archives/cuis-dev/).
+
+### Searching the mailing lists
+
 Include: `site:cuis.st OR site:jvuletich.org` in your Google Seach query. Alternatively use `site:https://lists.cuis.st/mailman/archives/cuis-dev/ OR http://jvuletich.org/pipermail/cuis_jvuletich.org/` if you want to only search the mailing list archives instead of whole sites.
+
+### TODO Merge the mailling lists archives
+**If you know how to merge the archives of the three mailing lists and make them searchable with something like HyperKitten, please step up, your help is very much appreciated!**
 
 ## Community [meetings archive](https://cuis.st/community#meetings-archive)
 ### Check the [YouTube playlist](https://www.youtube.com/playlist?list=PL8jfzXKiS6Xin_VUpK_QaUn_MGH2S-oPd)
