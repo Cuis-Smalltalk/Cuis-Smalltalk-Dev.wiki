@@ -69,7 +69,7 @@ Current active mailing list hosted at [cuis.st](https://lists.cuis.st/mailman/ar
 Include: `site:cuis.st OR site:jvuletich.org` in your Google Seach query. Alternatively use `site:https://lists.cuis.st/mailman/archives/cuis-dev/ OR http://jvuletich.org/pipermail/cuis_jvuletich.org/` if you want to only search the mailing list archives instead of whole sites.
 
 ### TODO Merge the mailling lists archives
-**If you know how to merge the archives of the three mailing lists and make them searchable with something like HyperKitten, please step up, your help is very much appreciated!**
+**If you know how to merge the archives of the three mailing lists and make them searchable with something like HyperKitty, please step up, your help is very much appreciated!**
 
 ## Community [meetings archive](https://cuis.st/community#meetings-archive)
 ### Check the [YouTube playlist](https://www.youtube.com/playlist?list=PL8jfzXKiS6Xin_VUpK_QaUn_MGH2S-oPd)
