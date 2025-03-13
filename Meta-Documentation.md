@@ -52,7 +52,7 @@ GitHub filter: Include `repo:Cuis-Smalltalk/Cuis-Smalltalk-Dev` with your search
 
 ## Mailing Lists
 
-### Mailing Lists Archives
+### Cuis Mailing Lists Archives
 
 #### From May 2012 until December 2015
 The original mailing list was called _Cuis_ and its archive is still hosted at [jvuletich.org](https://jvuletich.org/pipermail/cuis_jvuletich.org/). It run from May 2012 until December 2015, but it kept receiving occasional messages until June 2020.
@@ -70,6 +70,9 @@ Include: `site:cuis.st OR site:jvuletich.org` in your Google Seach query. Altern
 
 ### TODO Merge the mailling lists archives
 **If you know how to merge the archives of the three mailing lists and make them searchable with something like HyperKitty, please step up, your help is very much appreciated!**
+
+### Squeak Mailing Lists Archives
+You can search all or some of Squeak's mailing lists in a single consolidated view at https://lists.squeakfoundation.org/archives/
 
 ## Community [meetings archive](https://cuis.st/community#meetings-archive)
 ### Check the [YouTube playlist](https://www.youtube.com/playlist?list=PL8jfzXKiS6Xin_VUpK_QaUn_MGH2S-oPd)
