@@ -25,7 +25,5 @@ These are suggestions to help the Cuis-Smalltalk community, and have fun while y
 * Check and correct AdditionalPackagesForCuis.md. Assess quality and upToDate-ness.ist.
 
 # Advanced+ level
-* Design and build a framework for extensible and user configurable tool menus and keyboard shortcuts
-* Ephemerons (VM support is there)
-* Non-blocking FFI (VM suppoort is there)
-* Unicode collation 
+* Unicode collation.
+* Improve the visual positioning of diacritical marks.
